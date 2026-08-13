@@ -1,0 +1,6 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_32_ranked_linear.vhd,1786556005,vhdl2008,,,,ben_xormap_32_ranked_linear,,,,,,,,
+/home/arthur/xormapverilog/vivado/tb_behavior.v,1786555960,verilog,,,,tb_behavior,,,,DUT_TOP=Ben_xormap_32_ranked_linear;XORMAP_K=32,,,,

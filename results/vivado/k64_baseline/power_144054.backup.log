@@ -1,0 +1,68 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Aug 12 18:36:07 2026
+# Process ID         : 144054
+# Current directory  : /home/arthur/xormapverilog/results/vivado/k64_baseline/sim
+# Command line       : vivado -mode batch -notrace -tempDir ../vivado_tmp -journal ../power.jou -log ../power.log -source /home/arthur/xormapverilog/vivado/annotate_power.tcl -tclargs ../routed.dcp ../timing_clean.saif ..
+# Log file           : /home/arthur/xormapverilog/results/vivado/k64_baseline/sim/../power.log
+# Journal file       : /home/arthur/xormapverilog/results/vivado/k64_baseline/sim/../power.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 3957.941 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 115366 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /home/arthur/xormapverilog/vivado/annotate_power.tcl -notrace
+Command: open_checkpoint /home/arthur/xormapverilog/results/vivado/k64_baseline/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.03 . Memory (MB): peak = 1551.484 ; gain = 0.000 ; free physical = 1669 ; free virtual = 109741
+INFO: [Device 21-403] Loading part xc7z007sclg225-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1739.172 ; gain = 0.000 ; free physical = 1509 ; free virtual = 109581
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 1836.797 ; gain = 0.000 ; free physical = 1404 ; free virtual = 109476
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 920 ; free virtual = 108992
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 920 ; free virtual = 108991
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 920 ; free virtual = 108991
+Read placeStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 920 ; free virtual = 108991
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 920 ; free virtual = 108991
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 920 ; free virtual = 108991
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 920 ; free virtual = 108991
+Restored from archive | CPU: 0.050000 secs | Memory: 1.286713 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 2410.328 ; gain = 8.906 ; free physical = 920 ; free virtual = 108991
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2410.328 ; gain = 0.000 ; free physical = 921 ; free virtual = 108993
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
+open_checkpoint: Time (s): cpu = 00:00:15 ; elapsed = 00:00:09 . Memory (MB): peak = 2410.363 ; gain = 858.879 ; free physical = 921 ; free virtual = 108993
+ERROR: [Power 33-34] File /home/arthur/xormapverilog/results/vivado/k64_baseline/timing_clean.saif does not exist.
+Resolution: Please specify a valid SAIF file.
+INFO: [Power 33-26] Design nets matched = 1 of 282
+ERROR: [Common 17-39] 'read_saif' failed due to earlier errors.
+
+    while executing
+"read_saif -strip_path tb_post/dut \
+    -out_file [file join $outdir unmatched_saif.rpt] $saif"
+    (file "/home/arthur/xormapverilog/vivado/annotate_power.tcl" line 13)
+INFO: [Common 17-206] Exiting Vivado at Wed Aug 12 18:36:18 2026...

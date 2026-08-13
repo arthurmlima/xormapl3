@@ -1,0 +1,310 @@
+
+\documentclass[a4paper,journal]{IEEEtran}
+\usepackage{amsmath,amsfonts,amssymb,amsthm}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+% just for review
+\usepackage{cite}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,citecolor=blue,linkcolor=black,urlcolor=black]{hyperref}
+\renewcommand{\citeleft}{{\color{blue}[}}
+\renewcommand{\citeright}{{\color{blue}]}}
+\renewcommand{\citepunct}{{\color{blue},}}
+\renewcommand{\citedash}{{\color{blue}--}}
+%-------------
+%\usepackage{cite}
+%\usepackage{xcolor}
+%\usepackage[colorlinks=true,citecolor=black,linkcolor=black,urlcolor=black]{hyperref}
+
+
+\usepackage{orcidlink}
+\usepackage{tikz}
+\usetikzlibrary{matrix}
+\usetikzlibrary{calc, arrows.meta, decorations.pathreplacing}
+
+% Theorem Environments
+\newtheorem{definition}{Definition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{theorem}{Theorem}
+\newtheorem{remark}{Remark}
+
+% =====================================================================
+%  CUSTOMISE: Colours
+% =====================================================================
+\definecolor{diaggray}{RGB}{180,180,180}
+\definecolor{upperblue}{RGB}{200,220,255}
+\definecolor{lowerorange}{RGB}{255,225,190}
+\definecolor{mirrorarrow}{RGB}{180,60,60}
+\definecolor{adcol1}{RGB}{230,80,80}
+\definecolor{adcol2}{RGB}{230,150,50}
+\definecolor{adcol3}{RGB}{80,160,80}
+\definecolor{adcol4}{RGB}{160,40,180}
+\definecolor{adcolL}{RGB}{60,60,200}
+\definecolor{xorgreen}{RGB}{0,120,50}
+
+\hyphenation{op-tical net-works semi-conduc-tor IEEE-Xplore}
+
+\begin{document}
+
+\title{A Carry-Free Nonlinear PRNG via Rank-Completed Windowed Anti-Diagonal Reduction}
+
+\input{authors}
+% The paper headers
+%\markboth{Journal of \LaTeX\ Class Files,~Vol.~14, No.~8, August~2021}%
+%{Shell \MakeLowercase{\textit{et al.}}: A Sample Article Using IEEEtran.cls for IEEE Journals}
+
+%\IEEEpubid{0000--0000/00\$00.00~\copyright~2021 IEEE}
+% Remember, if you use this you must call \IEEEpubidadjcol in the second
+% column for its text to clear the IEEEpubid mark.
+
+\maketitle
+
+\begin{abstract}
+Chaos-based pseudo-random number generators (PRNGs) are attractive for their sensitivity to initial conditions, yet their digital implementation on finite-precision hardware may require substantial arithmetic and structural complexity. This paper introduces a compact nonlinear PRNG derived directly at the Boolean level. A cross-complement product array is reduced by collapsing every anti-diagonal strictly modulo~2, eliminating both multiplication and carry propagation. The resulting windowed network is retained unchanged and followed by two sparse operations: a minimum rank completion requiring exactly \(k-\operatorname{rank}(\mathbf A_k)\) raw-state XOR connections, and a three-bit quadratic \(\chi_3\) permutation centred on the longest anti-diagonal. Their composition gives a degree-two permutation of the complete \(k\)-bit state space while preserving the regular carry-free front-end. The construction is generated programmatically for every integer word length from 4 to 256 bits and requires at most two completion connections over this range. Post-route implementations on a Xilinx Zynq-7007S use no DSPs or block memories. At 256 bits, the design occupies 493 Slice LUTs and 256 flip-flops, reaches an estimated 108.2~MHz, and incurs 7.61~pJ/bit under routed timing activity at 100~MHz.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Chaos, nonlinear Boolean map, pseudo-random number generator, FPGA, computer arithmetic.
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Random-like sequences in digital systems originate from physical entropy sources or deterministic computational procedures. The former defines true random number generators, the latter pseudo-random number generators (PRNGs). PRNGs remain central in secure digital architectures due to reproducibility, controllability, and direct hardware integration \cite{Robson.2014,Acar.2020,Demir.2019,Gunay.2020,Souza.2025,Li.2023}. Chaos-based approaches are widely explored in this context, since chaotic dynamics combine deterministic evolution with sensitivity to initial conditions and non-periodic behaviour, both desirable in pseudo-random sequence generation.
+
+A persistent difficulty, however, is that many chaotic systems of practical interest are originally formulated over the real field. When such models are implemented in finite-precision digital platforms, their trajectories are no longer governed by the ideal continuous dynamics, but by quantised arithmetic subject to truncation and rounding. This change may introduce dynamical degradation, alter orbit structure, and reduce the randomness-related properties expected from the original system \cite{Lima.2025,Chen.2023,Bao.2023,Jie.2024}. From the viewpoint of circuit and system design, this issue is not merely theoretical, it directly affects whether a chaos-based generator can be implemented with statistical quality, architectural regularity, and hardware efficiency.
+
+A substantial part of the recent literature addresses this limitation by adopting more elaborate formulations. One direction is based on continuous-time chaotic systems and their digital realisations, often with modified dynamics or additional mechanisms intended to preserve suitable behaviour after implementation. For example, \cite{Lima.2025} explored finite-precision error between natural interval extensions of the Chua circuit, while \cite{Chen.2023} employed a modified Lorenz system for high-throughput random number generation. Another direction considers higher-dimensional or hyperchaotic constructions, as in \cite{Jie.2024}, with the expectation that additional state variables or richer dynamics may improve the resulting sequences. Related approaches have also introduced auxiliary nonlinear transformations and perturbation mechanisms to counteract degradation effects \cite{Bao.2023}. These contributions are relevant and have advanced the field, but they also reveal a recurrent design tendency: when degradation becomes a concern, a common response is to add dynamical, structural, or implementation complexity.
+
+This tendency deserves closer examination in hardware-oriented scenarios. In applications constrained by area, energy, or timing, the relevant question is not only whether a generator can produce statistically acceptable sequences, but also how much architectural cost is required to do so. In this respect, continuous-time models often inherit the burden of numerical discretisation and arithmetic overhead, which may complicate datapaths and limit efficiency. By contrast, discrete chaotic maps are attractive because they can lead to simpler digital realisations, especially when the map structure is compatible with direct logic-level implementation \cite{Rezk.2020}. Yet simplicity alone is not sufficient. Reduced architectures may remain vulnerable to finite-precision effects, and lightweight implementations must still be analysed carefully if they are to provide useful pseudo-random behaviour.
+
+This brief examines a different design perspective. Rather than pursuing increasingly elaborate chaotic constructions, the interest here is in understanding how a compact and structured implementation can be exploited in PRNG design. We begin with a carry-free architecture derived from the logistic map \cite{Nepomuceno.2019} and develop an analytical formulation of its multiplier structure, showing that the carry chain inherent to shift-add multiplication can be discarded by collapsing each anti-diagonal to a single parity bit. This front-end is then embedded in a nonlinear state transition without changing its cross-complement pairs, its parity reductions, or its central output window. A minimum sparse completion first produces a full-rank transition using the fewest possible raw-state XOR connections. A local \(\chi_3\) layer then introduces algebraic degree two through only three parallel AND--XOR functions. The resulting construction retains the regular multiplier- and DSP-free datapath, scales to 256-bit words, and provides a permutation of the complete finite state space.
+
+\section{Preliminary Concepts: Digital Chaotic System}
+
+\begin{figure}[!t]
+    \centering
+    \input{Figure_m}
+      \caption{Cross-complement product array \(M\), showing mirrored off-diagonal terms \(\overline b_r b_c\), the null diagonal, and representative anti-diagonals indexed by \(\ell\).}    
+      \label{fig:xorpair}
+\end{figure}
+
+
+To implement the logistic map $x_{n+1}=rx_{n}(1-x_{n})$ efficiently in hardware, Minimal Digital Chaotic System (MDCS) \cite{Nepomuceno.2019} designs utilise a fractional fixed-point binary representation. Let $x_{2,n}=0.b_{1}b_{2}\ldots{}b_{k}$ be a $k$-bit fractional binary number bounded by $x_{2,n} \in [0,1]$. Its digit complement (bitwise NOT) is defined as $x_{2,n}^{dc}=0.\overline{b}_{1}\overline{b}_{2}\ldots \overline{b}_{k}$.
+
+Because the sum of a fractional binary number and its digit complement is $x_{2,n}+x_{2,n}^{dc}=1_{2}-\mathrm{ulp}$ (where \(\mathrm{ulp}\) is the unit in the last place), the approximation $1-x_{2,n}\approx x_{2,n}^{dc}$ becomes highly accurate for sufficiently large $k$. Consequently, the standard logistic map can be rewritten:
+\begin{equation}
+x_{2,n+1}=r_2x_{2,n}x_{2,n}^{dc}
+\label{equ:logisticmap}
+\end{equation}
+
+Fixing the bifurcation parameter to $r=4$ to ensure fully chaotic behaviour, the multiplication by $r_2$ is executed as a cost-free 2-bit left shift. The output is then truncated to maintain the necessary bit width.
+
+
+However, the key observation here is the symmetry inherent in the cross-multiplication of a number and its complement that yields partial products as logical XOR operations (e.g., $\overline b_1 b_2+ \overline b_2 b_1$). For the two-bit case ($k=2$), the logistic map can be written as:
+\begin{equation}
+x_{2,n+1} = r \cdot (b_1 \oplus b_2)
+\label{eq:mdcs}
+\end{equation}
+
+\section{Matrix Formulation and Anti-Diagonal Reduction}
+
+
+
+Building upon the hardware architecture described in the previous section, let \(\mathbf b=[b_1,b_2,\ldots,b_k]^T\in\{0,1\}^k\) be the binary state vector, and let \(\overline{\mathbf b}=\mathbf 1-\mathbf b\) denote its element-wise digit complement.
+
+\begin{definition}[Cross-Complement Product Array]
+	Let \(\mathbf b=[b_1,b_2,\ldots,b_k]^T\in\{0,1\}^k\), let \(\overline{\mathbf b}=\mathbf 1-\mathbf b=[\overline b_1,\overline b_2,\ldots,\overline b_k]^T\), and define \(\mathbf M=(m_{r,c})\in\{0,1\}^{k\times k}\) by \(\mathbf M=\overline{\mathbf b}\,\mathbf b^{\,T}\), i.e., \(m_{r,c}=\overline b_r b_c\) for \(1\le r,c\le k\). In particular, \(m_{r,r}=\overline b_r b_r=0\).
+\end{definition}
+
+\begin{lemma}[Mirrored Cross-Complement Identity]
+	For every \(r<c\), the entries of \(\mathbf M\) mirrored across the main diagonal satisfy \(m_{r,c}+m_{c,r}=\overline b_r b_c+\overline b_c b_r=b_r\oplus b_c\).
+\end{lemma}
+
+\begin{proof}
+	Since \(b_r,b_c\in\{0,1\}\), the terms \(\overline b_r b_c\) and \(\overline b_c b_r\) are mutually exclusive, hence their arithmetic sum equals their logical OR. This is \(1\) exactly when \(b_r\neq b_c\), that is, \(b_r\oplus b_c\).
+\end{proof}
+
+\begin{remark}
+	Thus, the diagonal of \(\mathbf M\) is null, and each mirrored pair \((m_{r,c},m_{c,r})\), with \(r<c\), reduces to the single XOR term \(b_r\oplus b_c\).
+\end{remark}
+
+The relevant grouping is determined by binary weight. Since the term \(\overline b_r b_c\) has weight \(2^{-(r+c)}\), all pairs with the same index sum \(r+c\) contribute to the same binary position.
+
+\begin{definition}[XOR Anti-Diagonals]
+For each \(\ell\in\{1,\ldots,2k-3\}\), the anti-diagonal \(\mathcal D_\ell=\{(r,c):1\le r<c\le k,\ r+c=\ell+2\}\) groups all pairs of common binary weight \(2^{-(\ell+2)}\), and the anti-diagonal sum \(q_\ell=\sum_{(r,c)\in\mathcal D_\ell}(b_r\oplus b_c)\) aggregates their XOR contributions at that position.
+\end{definition}
+
+
+\begin{theorem}[Shift-Add Reduction of the XOR Anti-Diagonals]\label{thm:shiftadd}
+Let the carry sequence be defined recursively by \(\zeta_{2k-2}=0\), \(t_\ell=q_\ell+\zeta_{\ell+1}\), \(s_\ell=t_\ell\bmod 2\), and \(\zeta_\ell=\lfloor t_\ell/2\rfloor\), evaluated in the order \(\ell=2k-3,2k-4,\ldots,1\). Then the bits \(s_1,s_2,\ldots,s_{2k-3}\) give the MDCS output from the most significant position (\(\ell=1\)) to the least significant one (\(\ell=2k-3\)). Moreover, \(\zeta_1=0\), so no carry escapes the most significant column.
+\end{theorem}
+
+\begin{proof}
+For each \(\ell\), the integer \(q_\ell\) counts how many XOR terms occur at binary weight \(2^{-(\ell+2)}\). Adding the incoming carry from the less significant column gives \(t_\ell=q_\ell+\zeta_{\ell+1}\). Standard binary reduction decomposes \(t_\ell\) uniquely as \(t_\ell=s_\ell+2\zeta_\ell\), where \(s_\ell\in\{0,1\}\) remains in the current column and \(\zeta_\ell\) is propagated to the next more significant column. Repeating this from \(\ell=2k-3\) up to \(\ell=1\) yields exactly the shift-add accumulation implemented by the digital circuit.
+
+For carry termination, observe that \(x_{2,n}\,x_{2,n}^{dc}=x_{2,n}(1-x_{2,n}-\mathit{ulp})\le \tfrac{1}{4}\), with equality unreachable in finite precision. Hence the product is strictly less than \(2^{-2}\), so the bit at weight \(2^{-2}\) (i.e., the carry \(\zeta_1\) that would propagate out of \(\ell=1\)) must be zero. The recursion therefore closes without residual carry.
+\end{proof}
+
+\begin{corollary}[Arithmetic Form]
+If \(x_{2,n}=\sum_{c=1}^k b_c\,2^{-c}\) and \(x_{2,n}^{dc}=\sum_{r=1}^k \overline b_r\,2^{-r}\), then \(x_{2,n}x_{2,n}^{dc}=\sum_{r=1}^k\sum_{c=1}^k \overline b_r\,b_c\,2^{-(r+c)}=\sum_{1\le r<c\le k}(b_r\oplus b_c)\,2^{-(r+c)}=\sum_{\ell=1}^{2k-3} q_\ell\,2^{-(\ell+2)}\).
+\end{corollary}
+
+\begin{remark}
+The multiplier is therefore obtained algebraically in three steps: remove the null diagonal, replace each mirrored cross-complement pair by one XOR term, and reduce the anti-diagonal sums by binary carry propagation.
+\end{remark}
+
+\begin{remark}
+The overall system is given by Equation \ref{equ:logisticmap} with the term $r_2=4$. This is directly formulated in the matrix shown in Fig. \ref{fig:xorpair}.
+\end{remark}
+
+\begin{equation}
+4 \cdot x_{2,n}x_{2,n}^{dc}= \sum_{\ell=1}^{2k-3} q_\ell\,2^{-(\ell)} 
+\label{equ:logisticmap_cruzado}
+\end{equation}
+
+\section{PRNG}
+
+\begin{figure}[!t]
+      \centering
+      \input{Figure_rtl_chi3}
+      \caption{Rank-completed \(\chi_3\) PRNG. The unchanged anti-diagonal network produces \(\mathbf y_n\); \(d_k\) raw-state taps produce full-rank \(\mathbf u_n\), and \(\chi_3\) transforms three central bits before feedback.}
+      \label{fig:rtl}
+\end{figure}
+
+\begin{table*}[!t]
+\centering
+\caption{Post-route results for the rank-completed \(\chi_3\) PRNG. Dynamic power and energy are obtained from routed timing activity at 100~MHz.}
+\label{tab:hardware}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}c c r r r r r r r r@{}}
+\toprule
+\(k\) & \(d_k\) & Slice LUTs & FFs & DSPs & Data path (ns) & Est. \(f_{\max}\) (MHz) & Throughput (Gbps) & \(P_{\mathrm{dyn}}\) (mW) & Energy (pJ/bit) \\
+\midrule
+64  & 1 & 125 & 64  & 0 & 5.938 & 168.407 & 10.778 & 21.325  & 3.332 \\
+96  & 2 & 188 & 96  & 0 & 7.263 & 137.684 & 13.218 & 41.865  & 4.361 \\
+128 & 1 & 242 & 128 & 0 & 8.077 & 123.808 & 15.847 & 74.112  & 5.790 \\
+160 & 1 & 305 & 160 & 0 & 8.871 & 112.727 & 18.036 & 103.477 & 6.467 \\
+192 & 2 & 367 & 192 & 0 & 9.258 & 108.015 & 20.739 & 135.247 & 7.044 \\
+224 & 1 & 440 & 224 & 0 & 9.098 & 109.914 & 24.621 & 169.231 & 7.555 \\
+256 & 1 & 493 & 256 & 0 & 9.239 & 108.237 & 27.709 & 194.800 & 7.609 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+In the previous section, we presented the complete Boolean formulation of the MDCS in Equation \ref{equ:logisticmap_cruzado}, whose output is a one-dimensional discrete chaotic logistic map. In this section, we build on that formulation to derive an efficient PRNG.
+
+The key insight is to remove the carry that would otherwise be propagated through the circuit. Instead, we obtain only the parity of the XOR terms at each anti-diagonal, which is given by:
+ 
+\begin{equation}
+      p_\ell=q_\ell\bmod 2
+\end{equation}
+
+Fig.~\ref{fig:xorpair} shows that the central anti-diagonals, particularly \(\mathcal D_{k-1}\), contain the largest number of XOR terms, indicating a higher concentration of mixing and, therefore, a natural region of greater sensitivity. To exploit these longer anti-diagonals, the output is extracted from a window centred on this maximum at \(\ell=k\!-\!1\), namely \(\mathcal W_k=\{\mathcal D_\ell:\,k\!-\!L\le \ell\le k\!+\!R\}\). For even \(k\), \(L=\frac{k}{2}+1\) and \(R=\frac{k}{2}-2\), giving \(L+R+1=k\) output bits; for odd \(k\), the window is balanced with \(L=R=\frac{k-1}{2}\), again yielding \(k\) bits. Accordingly, the \(n\)-th output word is formed from the bits associated with these anti-diagonals.
+
+
+\begin{equation}
+\begin{aligned}
+\mathbf y_n &= [\,p_{k-L},p_{k-L+1},\ldots,p_{k+R}\,]^T,\\
+y_n(i) &= p_{k-L+i-1}, \qquad i=1,\ldots,k.
+\end{aligned}
+\label{equ:window}
+\end{equation}
+
+
+Since each element of \(\mathbf y_n\) is obtained as the parity of one anti-diagonal \(\mathcal D_\ell\), the front-end remains purely combinational and has no carry propagation. Fig.~\ref{fig:rtl} shows this part of the architecture, in which each intermediate bit is produced by XORing the terms of the corresponding \(\mathcal D_\ell\in\mathcal W_k\).
+
+This combinational architecture is promising for hardware implementation and can be parametrised programmatically with general-purpose programming languages. In the construction developed next, the cross-complement array, the anti-diagonal reductions, and the window \(\mathcal W_k\) are retained without modification.
+
+\subsection{Sparse Nonlinear State Update}
+
+Let \(\mathbf A_k\in\mathbb F_2^{k\times k}\) denote the binary matrix implemented by the anti-diagonal front-end, such that \(\mathbf y_n=\mathbf A_k\mathbf b_n\). Before closing the state recursion, a sparse completion is introduced at the output of this network. Define
+\begin{equation}
+d_k=k-\operatorname{rank}_{\mathbb F_2}(\mathbf A_k)
+\label{equ:rankdef}
+\end{equation}
+and select index pairs \((i_t,j_t)\), \(t=1,\ldots,d_k\), such that
+\begin{equation}
+\mathbf B_k=\mathbf A_k\oplus
+\bigoplus_{t=1}^{d_k}\mathbf e_{i_t}\mathbf e_{j_t}^{T},
+\qquad \operatorname{rank}_{\mathbb F_2}(\mathbf B_k)=k,
+\label{equ:rankcompletion}
+\end{equation}
+where \(\mathbf e_i\) is the \(i\)-th standard basis vector. In hardware, each term in the summation is only one raw-state connection XORed into one intermediate bit. Thus, \(\mathbf u_n=\mathbf B_k\mathbf b_n\) is realised as
+\begin{equation}
+u_n(i)=y_n(i)\oplus
+\bigoplus_{\{t:i_t=i\}}b_n(j_t),\qquad i=1,\ldots,k.
+\label{equ:sparsecompletion}
+\end{equation}
+
+\begin{theorem}[Minimum Sparse Completion]\label{thm:rankcompletion}
+The construction in \eqref{equ:rankcompletion} requires exactly \(d_k\) raw-state XOR connections, which is the minimum number sufficient to obtain a full-rank \(k\)-bit transition.
+\end{theorem}
+
+\begin{proof}
+Starting with \(\mathbf B=\mathbf A_k\), choose \(\mathbf e_i\) outside the column space of \(\mathbf B\) and \(\mathbf e_j\) outside its row space. The rank-one update \(\mathbf B\leftarrow\mathbf B\oplus\mathbf e_i\mathbf e_j^T\) increases the rank by one. Repeating this operation reaches rank \(k\) after \(d_k\) updates. Conversely, one rank-one update can increase matrix rank by at most one; hence fewer than \(k-\operatorname{rank}(\mathbf A_k)\) connections cannot reach full rank.
+\end{proof}
+
+The index pairs are found automatically by binary row reduction when the VHDL is generated. For the word lengths evaluated in this paper, \(d_k=1\) for \(k\in\{64,128,160,224,256\}\), whereas \(d_k=2\) for \(k\in\{96,192\}\). More generally, an exhaustive generator sweep over every integer \(4\le k\le256\) required no more than two connections.
+
+Nonlinearity is then introduced locally around the longest anti-diagonal. Since \(\mathcal D_{k-1}\) occupies position \(L\) in \(\mathbf y_n\), define \(\mathcal C=\{c_0,c_1,c_2\}=\{L-1,L,L+1\}\). The final output is
+\begin{equation}
+\begin{aligned}
+v_n(c_t)&=u_n(c_t)\oplus
+\left(\overline{u_n(c_{t+1})}\,u_n(c_{t+2})\right),
+&&t\in\{0,1,2\},\\
+v_n(i)&=u_n(i), &&i\notin\mathcal C,
+\end{aligned}
+\label{equ:chi3}
+\end{equation}
+where the subscripts of \(c_t\) are evaluated modulo three. The state recursion is closed by \(\mathbf b_{n+1}=\mathbf v_n\). This cyclic \(\chi_3\) layer modifies only three central bits and consists of three parallel AND--XOR functions.
+
+\begin{corollary}[Nonlinear State Permutation]\label{cor:chi3}
+The completed update \(\mathbf b_{n+1}=\chi_3(\mathbf B_k\mathbf b_n)\) is a degree-two permutation of the \(2^k\) binary states.
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:rankcompletion}, \(\mathbf B_k\) is nonsingular and therefore permutes the \(k\)-bit state space. Direct evaluation of the eight possible inputs to \eqref{equ:chi3} gives eight distinct three-bit outputs, so the local \(\chi_3\) mapping is also a permutation. Its AND terms have algebraic degree two. The composition is consequently a degree-two permutation, while all bits outside \(\mathcal C\) pass through unchanged from \(\mathbf u_n\).
+\end{proof}
+
+At \(k=16\), exhaustive enumeration of all \(2^{16}\) states confirms the permutation property and gives eight disjoint cycles. The largest contains 55,936 states, or 85.35\% of the complete state space. The all-zero state remains fixed and is therefore excluded from the seed set.
+
+\section{Hardware Implementation and Performance}
+
+
+
+The proposed rank-completed \(\chi_3\) PRNG was described in VHDL and implemented using Vivado 2025.2 for the Xilinx Zynq-7007S device on the MiniZed platform. All word lengths use the window in \eqref{equ:window}, a 10-ns clock constraint, and identical out-of-context synthesis, placement, and routing directives. Switching activity was obtained from post-route SDF timing simulation using one deterministic non-zero seed, 100 warm-up cycles, and a common measurement interval of 1,000 cycles. Every SAIF file matched 100\% of the implemented design nets and produced a High confidence power estimate in Vivado. This method includes routed glitch activity and is applied uniformly to all reported configurations.
+
+\subsection{Scalability Analysis}
+
+Table~\ref{tab:hardware} reports the complete proposed generator at every evaluated word length. The LUT count grows from 125 to 493 while the word length increases fourfold, and the number of state registers remains exactly \(k\). Neither the one- nor the two-tap completion cases require a DSP or block memory. The two additional completion points at \(k=96\) and \(k=192\) therefore introduce no visible discontinuity in the implementation trend.
+
+One update produces \(k\) output bits per clock, so the estimated throughput is \(k f_{\max}\). It rises from 10.778~Gbps at \(k=64\) to 27.709~Gbps at \(k=256\), despite the increase in data-path delay from 5.938 to 9.239~ns. The dynamic energy is calculated as \(P_{\mathrm{dyn}}/(k\times100~\mathrm{MHz})\), giving 3.332--7.609~pJ/bit across the sweep. The frequency values are post-route critical-path estimates, whereas the power values use the common 100-MHz activity window; they should not be interpreted as simultaneous measurements at \(f_{\max}\).
+
+\subsection{Comparison}
+
+Recent FPGA PRNGs obtain rich dynamics through coupled maps, perturbation mechanisms, or higher-dimensional systems, often retaining multipliers or DSP blocks \cite{Li.2023,Yang.2023,Nguyen.2022,Abdelkrim.2025}. Shift-based and discrete-algebraic designs reduce this arithmetic burden \cite{Rezk.2020,Luo.2024a,Mebenga.2023,Souza.2025,Liu.2026}. The present construction follows the latter hardware objective but retains a one-cycle \(k\)-bit update: its 256-bit instance provides an estimated 27.709~Gbps using 493 Slice LUTs, 256 registers, and no DSPs or block memories.
+
+Absolute power rankings across these works would be misleading because device families, operating frequencies, activity assumptions, and inclusion of static or processor-system power differ. Accordingly, the principal comparison supported here is architectural: the proposed nonlinear permutation preserves a carry-free, multiplier-free datapath and scales over the complete evaluated width range. Its activity-aware 7.609~pJ/bit result at \(k=256\) is reported as a reproducible within-flow measurement rather than as a direct replacement for values obtained with different power methodologies.
+
+
+\section{Conclusion and Outlook}
+This brief presented a nonlinear PRNG that retains the cross-complement pairs, parity-only anti-diagonal reductions, and central output window of the carry-free architecture. A minimum sparse completion uses \(d_k\) raw-state XOR connections, after which a local \(\chi_3\) layer transforms three central bits. The completed update is a degree-two permutation and requires at most two completion connections for every generated integer width \(4\le k\le256\).
+
+Post-route results for the Zynq-7007S show 125--493 Slice LUTs, exactly \(k\) registers, and no DSPs or block memories over the 64- to 256-bit sweep. The 256-bit implementation reaches an estimated 108.237~MHz and 27.709~Gbps, with 7.609~pJ/bit obtained from fully annotated routed timing activity at 100~MHz. Exhaustive enumeration at \(k=16\) confirms the state-permutation property and gives a largest cycle containing 85.35\% of the state space. Future work will extend cycle analysis and large-sample statistical evaluation to the target widths, and investigate alternative local nonlinear layers while retaining the same anti-diagonal front-end.
+
+
+
+\bibliographystyle{IEEEtran}
+\bibliography{references_filtered}
+
+
+
+
+
+\end{document}

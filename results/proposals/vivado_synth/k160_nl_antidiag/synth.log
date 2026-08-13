@@ -1,0 +1,718 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Aug 13 13:50:38 2026
+# Process ID         : 721802
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/vivado_tmp -journal /home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/synth.jou -log /home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/synth.log -source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -tclargs /home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd Ben_xormap_160_nl_antidiag /home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag 10 xc7z007sclg225-1
+# Log file           : /home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/synth.log
+# Journal file       : /home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/synth.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 4300.014 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 105276 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -notrace
+Command: synth_design -top Ben_xormap_160_nl_antidiag -part xc7z007sclg225-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg225-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 721853
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2223.008 ; gain = 484.156 ; free physical = 11648 ; free virtual = 98862
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Ben_xormap_160_nl_antidiag' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:21]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b0' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19480]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b1' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19483]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b2' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19486]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b3' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19489]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b4' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19492]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b5' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19495]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b6' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19498]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b7' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19501]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b8' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19504]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b9' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19507]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b10' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19510]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b11' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19513]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b12' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19516]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b13' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19519]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b14' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19522]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b15' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19525]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b16' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19528]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b17' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19531]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b18' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19534]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b19' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19537]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b20' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19540]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b21' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19543]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b22' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19546]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b23' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19549]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b24' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19552]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b25' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19555]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b26' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19558]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b27' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19561]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b28' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19564]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b29' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19567]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b30' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19570]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b31' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19573]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b32' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19576]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b33' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19579]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b34' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19582]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b35' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19585]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b36' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19588]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b37' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19591]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b38' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19594]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b39' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19597]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b40' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19600]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b41' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19603]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b42' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19606]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b43' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19609]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b44' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19612]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b45' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19615]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b46' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19618]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b47' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19621]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b48' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19624]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b49' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19627]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b50' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19630]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b51' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19633]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b52' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19636]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b53' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19639]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b54' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19642]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b55' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19645]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b56' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19648]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b57' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19651]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b58' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19654]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b59' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19657]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b60' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19660]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b61' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19663]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b62' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19666]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b63' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19669]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b64' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19672]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b65' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19675]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b66' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19678]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b67' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19681]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b68' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19684]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b69' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19687]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b70' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19690]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b71' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19693]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b72' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19696]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b73' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19699]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b74' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19702]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b75' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19705]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b76' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19708]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b77' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19711]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b78' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19714]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b79' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19717]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b80' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19720]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b81' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19723]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b82' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19726]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b83' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19729]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b84' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19732]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b85' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19735]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b86' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19738]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b87' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19741]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b88' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19744]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b89' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19747]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b90' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19750]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b91' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19753]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b92' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19756]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b93' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19759]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b94' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19762]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b95' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19765]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b96' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19768]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b97' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19771]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b98' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19774]
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b99' to cell 'LUT3' [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:19777]
+INFO: [Common 17-14] Message 'Synth 8-113' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+	Parameter INIT bound to: 8'b01101010 
+INFO: [Synth 8-256] done synthesizing module 'Ben_xormap_160_nl_antidiag' (0#1) [/home/arthur/xormapverilog/Matlab/generated/proposals/nl_antidiag/Ben_xormap_160_nl_antidiag.vhd:21]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2535.117 ; gain = 796.266 ; free physical = 8410 ; free virtual = 95669
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2544.023 ; gain = 805.172 ; free physical = 8128 ; free virtual = 95395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2544.023 ; gain = 805.172 ; free physical = 8128 ; free virtual = 95395
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2546.992 ; gain = 0.000 ; free physical = 7600 ; free virtual = 94866
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/core_clock.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2632.793 ; gain = 0.000 ; free physical = 12042 ; free virtual = 99319
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2644.715 ; gain = 0.000 ; free physical = 11986 ; free virtual = 99263
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2644.715 ; gain = 905.863 ; free physical = 9435 ; free virtual = 96738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg225-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2652.719 ; gain = 913.867 ; free physical = 9435 ; free virtual = 96738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2652.719 ; gain = 913.867 ; free physical = 9429 ; free virtual = 96732
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2652.719 ; gain = 913.867 ; free physical = 9122 ; free virtual = 96445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	  24 Input      1 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 43    
+	  35 Input      1 Bit         XORs := 2     
+	   5 Input      1 Bit         XORs := 18    
+	   8 Input      1 Bit         XORs := 4     
+	   9 Input      1 Bit         XORs := 4     
+	   7 Input      1 Bit         XORs := 6     
+	  10 Input      1 Bit         XORs := 5     
+	   3 Input      1 Bit         XORs := 28    
+	   4 Input      1 Bit         XORs := 18    
+	  47 Input      1 Bit         XORs := 4     
+	  13 Input      1 Bit         XORs := 4     
+	  11 Input      1 Bit         XORs := 4     
+	  42 Input      1 Bit         XORs := 10    
+	  72 Input      1 Bit         XORs := 2     
+	  58 Input      1 Bit         XORs := 3     
+	  17 Input      1 Bit         XORs := 5     
+	  55 Input      1 Bit         XORs := 4     
+	  18 Input      1 Bit         XORs := 5     
+	   6 Input      1 Bit         XORs := 6     
+	  34 Input      1 Bit         XORs := 3     
+	  86 Input      1 Bit         XORs := 1     
+	  20 Input      1 Bit         XORs := 2     
+	  22 Input      1 Bit         XORs := 1     
+	  88 Input      1 Bit         XORs := 1     
+	  23 Input      1 Bit         XORs := 1     
+	  90 Input      1 Bit         XORs := 1     
+	  92 Input      1 Bit         XORs := 1     
+	  26 Input      1 Bit         XORs := 1     
+	  54 Input      1 Bit         XORs := 4     
+	  44 Input      1 Bit         XORs := 7     
+	  36 Input      1 Bit         XORs := 3     
+	  40 Input      1 Bit         XORs := 9     
+	  37 Input      1 Bit         XORs := 3     
+	  38 Input      1 Bit         XORs := 6     
+	  41 Input      1 Bit         XORs := 6     
+	  16 Input      1 Bit         XORs := 2     
+	  51 Input      1 Bit         XORs := 6     
+	  53 Input      1 Bit         XORs := 3     
+	  66 Input      1 Bit         XORs := 2     
+	  14 Input      1 Bit         XORs := 3     
+	  63 Input      1 Bit         XORs := 2     
+	  39 Input      1 Bit         XORs := 4     
+	  19 Input      1 Bit         XORs := 3     
+	  59 Input      1 Bit         XORs := 4     
+	  64 Input      1 Bit         XORs := 2     
+	  62 Input      1 Bit         XORs := 1     
+	  60 Input      1 Bit         XORs := 2     
+	  57 Input      1 Bit         XORs := 4     
+	  46 Input      1 Bit         XORs := 6     
+	  45 Input      1 Bit         XORs := 4     
+	  49 Input      1 Bit         XORs := 1     
+	  48 Input      1 Bit         XORs := 5     
+	  56 Input      1 Bit         XORs := 5     
+	  12 Input      1 Bit         XORs := 2     
+	 156 Input      1 Bit         XORs := 1     
+	  61 Input      1 Bit         XORs := 1     
+	  52 Input      1 Bit         XORs := 4     
+	  50 Input      1 Bit         XORs := 7     
+	  43 Input      1 Bit         XORs := 3     
+	 116 Input      1 Bit         XORs := 1     
+	  94 Input      1 Bit         XORs := 1     
+	  67 Input      1 Bit         XORs := 1     
+	  81 Input      1 Bit         XORs := 2     
+	  15 Input      1 Bit         XORs := 1     
+	  79 Input      1 Bit         XORs := 1     
+	  75 Input      1 Bit         XORs := 1     
+	  21 Input      1 Bit         XORs := 1     
+	  74 Input      1 Bit         XORs := 1     
+	  31 Input      1 Bit         XORs := 1     
+	  27 Input      1 Bit         XORs := 1     
++---Muxes : 
+	   2 Input  160 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:42 . Memory (MB): peak = 2656.805 ; gain = 917.953 ; free physical = 6153 ; free virtual = 93535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+Reading /home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/vivado_tmp/.Xil_arthur/Vivado-721802-arthur-Precision-5820-Tower-X-Series/realtime/Ben_xormap_160_nl_antidiag_synth.xdc
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:08 ; elapsed = 00:00:48 . Memory (MB): peak = 2660.723 ; gain = 921.871 ; free physical = 6160 ; free virtual = 93569
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:12 ; elapsed = 00:00:52 . Memory (MB): peak = 2660.723 ; gain = 921.871 ; free physical = 5811 ; free virtual = 93240
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:12 ; elapsed = 00:00:53 . Memory (MB): peak = 2660.723 ; gain = 921.871 ; free physical = 5804 ; free virtual = 93233
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:16 ; elapsed = 00:00:56 . Memory (MB): peak = 2746.617 ; gain = 1007.766 ; free physical = 4626 ; free virtual = 92073
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:16 ; elapsed = 00:00:56 . Memory (MB): peak = 2746.617 ; gain = 1007.766 ; free physical = 4625 ; free virtual = 92072
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:16 ; elapsed = 00:00:56 . Memory (MB): peak = 2746.617 ; gain = 1007.766 ; free physical = 4625 ; free virtual = 92072
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:16 ; elapsed = 00:00:56 . Memory (MB): peak = 2746.617 ; gain = 1007.766 ; free physical = 4637 ; free virtual = 92084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:16 ; elapsed = 00:00:57 . Memory (MB): peak = 2746.617 ; gain = 1007.766 ; free physical = 4637 ; free virtual = 92084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:16 ; elapsed = 00:00:57 . Memory (MB): peak = 2746.617 ; gain = 1007.766 ; free physical = 4636 ; free virtual = 92083
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |    38|
+|2     |LUT3 |   529|
+|3     |LUT4 |    39|
+|4     |LUT5 |    69|
+|5     |LUT6 |   135|
+|6     |FDRE |   159|
+|7     |FDSE |     1|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:16 ; elapsed = 00:00:57 . Memory (MB): peak = 2746.617 ; gain = 1007.766 ; free physical = 4635 ; free virtual = 92083
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:13 ; elapsed = 00:00:55 . Memory (MB): peak = 2750.531 ; gain = 910.988 ; free physical = 9280 ; free virtual = 96735
+Synthesis Optimization Complete : Time (s): cpu = 00:01:16 ; elapsed = 00:00:58 . Memory (MB): peak = 2750.531 ; gain = 1011.680 ; free physical = 9379 ; free virtual = 96835
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2750.531 ; gain = 0.000 ; free physical = 11837 ; free virtual = 99293
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k160_nl_antidiag/core_clock.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2797.609 ; gain = 0.000 ; free physical = 13859 ; free virtual = 101319
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 5af19096
+INFO: [Common 17-83] Releasing license: Synthesis
+115 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:22 ; elapsed = 00:01:03 . Memory (MB): peak = 2797.645 ; gain = 1221.238 ; free physical = 13833 ; free virtual = 101295
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 7217.245; main = 1671.493; forked = 5705.225
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 16618.434; main = 2797.613; forked = 13961.625
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 13 13:51:50 2026...

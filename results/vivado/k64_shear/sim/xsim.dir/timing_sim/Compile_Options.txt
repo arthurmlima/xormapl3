@@ -1,0 +1,1 @@
+--debug "typical" --maxdelay --transport_int_delays --nolog -L "simprims_ver" -L "secureip" -s "timing_sim" "timinglib.tb_post" "timinglib.glbl" 

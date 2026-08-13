@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Aug 12 18:42:12 2026
+# Process ID         : 176413
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/vivado/k64_shear/vivado_tmp -journal /home/arthur/xormapverilog/results/vivado/k64_shear/power.jou -log /home/arthur/xormapverilog/results/vivado/k64_shear/power.log -source /home/arthur/xormapverilog/vivado/annotate_power.tcl -tclargs /home/arthur/xormapverilog/results/vivado/k64_shear/routed.dcp /home/arthur/xormapverilog/results/vivado/k64_shear/timing_clean.saif /home/arthur/xormapverilog/results/vivado/k64_shear
+# Log file           : /home/arthur/xormapverilog/results/vivado/k64_shear/power.log
+# Journal file       : /home/arthur/xormapverilog/results/vivado/k64_shear/power.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 1526.529 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 115516 MB
+#-----------------------------------------------------------
+source /home/arthur/xormapverilog/vivado/annotate_power.tcl -notrace

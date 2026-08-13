@@ -1,0 +1,6 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/arthur/xormapverilog/Matlab/generated/proposals/chi/Ben_xormap_64_chi.vhd,1786623653,vhdl2008,,,,ben_xormap_64_chi,,,,,,,,
+/home/arthur/xormapverilog/vivado/tb_behavior.v,1786623881,verilog,,,,tb_behavior,,,,DUT_TOP=Ben_xormap_64_chi;XORMAP_K=64,,,,

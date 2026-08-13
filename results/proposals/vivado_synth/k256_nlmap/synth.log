@@ -1,0 +1,954 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Aug 13 14:03:03 2026
+# Process ID         : 737228
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/vivado_tmp -journal /home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/synth.jou -log /home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/synth.log -source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -tclargs /home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd Ben_xormap_256_nlmap /home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap 10 xc7z007sclg225-1
+# Log file           : /home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/synth.log
+# Journal file       : /home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/synth.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 4299.986 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 104041 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -notrace
+Command: synth_design -top Ben_xormap_256_nlmap -part xc7z007sclg225-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg225-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 737360
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2222.676 ; gain = 485.594 ; free physical = 12079 ; free virtual = 98901
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Ben_xormap_256_nlmap' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:21]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b0' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49576]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b1' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49579]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b2' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49582]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b3' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49585]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b4' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49588]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b5' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49591]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b6' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49594]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b7' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49597]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b8' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49600]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b9' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49603]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b10' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49606]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b11' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49609]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b12' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49612]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b13' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49615]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b14' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49618]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b15' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49621]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b16' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49624]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b17' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49627]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b18' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49630]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b19' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49633]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b20' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49636]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b21' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49639]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b22' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49642]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b23' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49645]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b24' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49648]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b25' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49651]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b26' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49654]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b27' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49657]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b28' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49660]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b29' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49663]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b30' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49666]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b31' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49669]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b32' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49672]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b33' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49675]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b34' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49678]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b35' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49681]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b36' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49684]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b37' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49687]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b38' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49690]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b39' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49693]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b40' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49696]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b41' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49699]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b42' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49702]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b43' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49705]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b44' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49708]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b45' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49711]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b46' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49714]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b47' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49717]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b48' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49720]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b49' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49723]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b50' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49726]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b51' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49729]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b52' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49732]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b53' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49735]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b54' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49738]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b55' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49741]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b56' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49744]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b57' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49747]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b58' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49750]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b59' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49753]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b60' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49756]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b61' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49759]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b62' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49762]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b63' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49765]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b64' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49768]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b65' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49771]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b66' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49774]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b67' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49777]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b68' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49780]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b69' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49783]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b70' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49786]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b71' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49789]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b72' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49792]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b73' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49795]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b74' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49798]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b75' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49801]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b76' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49804]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b77' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49807]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b78' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49810]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b79' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49813]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b80' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49816]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b81' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49819]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b82' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49822]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b83' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49825]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b84' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49828]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b85' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49831]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b86' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49834]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b87' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49837]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b88' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49840]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b89' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49843]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b90' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49846]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b91' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49849]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b92' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49852]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b93' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49855]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b94' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49858]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b95' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49861]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b96' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49864]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b97' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49867]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b98' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49870]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'tri_l1_b99' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:49873]
+INFO: [Common 17-14] Message 'Synth 8-113' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-256] done synthesizing module 'Ben_xormap_256_nlmap' (0#1) [/home/arthur/xormapverilog/Matlab/generated/proposals/nlmap/Ben_xormap_256_nlmap.vhd:21]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2876.027 ; gain = 1138.945 ; free physical = 10838 ; free virtual = 97749
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2876.027 ; gain = 1138.945 ; free physical = 10543 ; free virtual = 97462
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2876.027 ; gain = 1138.945 ; free physical = 10543 ; free virtual = 97462
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.26 ; elapsed = 00:00:00.26 . Memory (MB): peak = 2876.027 ; gain = 0.000 ; free physical = 10344 ; free virtual = 97324
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/core_clock.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2956.859 ; gain = 0.000 ; free physical = 10300 ; free virtual = 97255
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.29 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2968.781 ; gain = 0.000 ; free physical = 10285 ; free virtual = 97244
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2968.781 ; gain = 1231.699 ; free physical = 13379 ; free virtual = 100371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg225-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2976.785 ; gain = 1239.703 ; free physical = 13379 ; free virtual = 100371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2976.785 ; gain = 1239.703 ; free physical = 13362 ; free virtual = 100353
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:56 ; elapsed = 00:00:57 . Memory (MB): peak = 2980.871 ; gain = 1243.789 ; free physical = 5110 ; free virtual = 92198
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 64    
+	   4 Input      1 Bit         XORs := 26    
+	 112 Input      1 Bit         XORs := 3     
+	  13 Input      1 Bit         XORs := 6     
+	  14 Input      1 Bit         XORs := 8     
+	   3 Input      1 Bit         XORs := 39    
+	   7 Input      1 Bit         XORs := 14    
+	  12 Input      1 Bit         XORs := 7     
+	   5 Input      1 Bit         XORs := 16    
+	   9 Input      1 Bit         XORs := 9     
+	  17 Input      1 Bit         XORs := 4     
+	  75 Input      1 Bit         XORs := 4     
+	  15 Input      1 Bit         XORs := 4     
+	  71 Input      1 Bit         XORs := 10    
+	  82 Input      1 Bit         XORs := 5     
+	  28 Input      1 Bit         XORs := 2     
+	  20 Input      1 Bit         XORs := 3     
+	  39 Input      1 Bit         XORs := 5     
+	  32 Input      1 Bit         XORs := 1     
+	 114 Input      1 Bit         XORs := 3     
+	  92 Input      1 Bit         XORs := 1     
+	  25 Input      1 Bit         XORs := 4     
+	  51 Input      1 Bit         XORs := 3     
+	  26 Input      1 Bit         XORs := 2     
+	 131 Input      1 Bit         XORs := 1     
+	  70 Input      1 Bit         XORs := 5     
+	 132 Input      1 Bit         XORs := 1     
+	  48 Input      1 Bit         XORs := 2     
+	  68 Input      1 Bit         XORs := 4     
+	  93 Input      1 Bit         XORs := 1     
+	  49 Input      1 Bit         XORs := 4     
+	 136 Input      1 Bit         XORs := 3     
+	 118 Input      1 Bit         XORs := 1     
+	 137 Input      1 Bit         XORs := 1     
+	  81 Input      1 Bit         XORs := 3     
+	 138 Input      1 Bit         XORs := 1     
+	  42 Input      1 Bit         XORs := 1     
+	 139 Input      1 Bit         XORs := 1     
+	  76 Input      1 Bit         XORs := 9     
+	   8 Input      1 Bit         XORs := 10    
+	  62 Input      1 Bit         XORs := 3     
+	  69 Input      1 Bit         XORs := 7     
+	 124 Input      1 Bit         XORs := 2     
+	  53 Input      1 Bit         XORs := 5     
+	  45 Input      1 Bit         XORs := 2     
+	  50 Input      1 Bit         XORs := 8     
+	  43 Input      1 Bit         XORs := 3     
+	  52 Input      1 Bit         XORs := 4     
+	  47 Input      1 Bit         XORs := 3     
+	  55 Input      1 Bit         XORs := 5     
+	  73 Input      1 Bit         XORs := 6     
+	  78 Input      1 Bit         XORs := 3     
+	  59 Input      1 Bit         XORs := 6     
+	  10 Input      1 Bit         XORs := 7     
+	  57 Input      1 Bit         XORs := 4     
+	  66 Input      1 Bit         XORs := 3     
+	 110 Input      1 Bit         XORs := 1     
+	  22 Input      1 Bit         XORs := 2     
+	  85 Input      1 Bit         XORs := 4     
+	  83 Input      1 Bit         XORs := 5     
+	  94 Input      1 Bit         XORs := 1     
+	  84 Input      1 Bit         XORs := 2     
+	 125 Input      1 Bit         XORs := 1     
+	   6 Input      1 Bit         XORs := 9     
+	 141 Input      1 Bit         XORs := 1     
+	  29 Input      1 Bit         XORs := 1     
+	  37 Input      1 Bit         XORs := 2     
+	  67 Input      1 Bit         XORs := 3     
+	  72 Input      1 Bit         XORs := 5     
+	  54 Input      1 Bit         XORs := 2     
+	  77 Input      1 Bit         XORs := 4     
+	  56 Input      1 Bit         XORs := 4     
+	  79 Input      1 Bit         XORs := 6     
+	  58 Input      1 Bit         XORs := 4     
+	  60 Input      1 Bit         XORs := 7     
+	  80 Input      1 Bit         XORs := 3     
+	  74 Input      1 Bit         XORs := 4     
+	  64 Input      1 Bit         XORs := 15    
+	  65 Input      1 Bit         XORs := 10    
+	  21 Input      1 Bit         XORs := 1     
+	  88 Input      1 Bit         XORs := 3     
+	  34 Input      1 Bit         XORs := 1     
+	 181 Input      1 Bit         XORs := 1     
+	 178 Input      1 Bit         XORs := 1     
+	 177 Input      1 Bit         XORs := 1     
+	 175 Input      1 Bit         XORs := 1     
+	 174 Input      1 Bit         XORs := 1     
+	 172 Input      1 Bit         XORs := 1     
+	 170 Input      1 Bit         XORs := 1     
+	 156 Input      1 Bit         XORs := 1     
+	 191 Input      1 Bit         XORs := 1     
+	  61 Input      1 Bit         XORs := 3     
+	  86 Input      1 Bit         XORs := 2     
+	 169 Input      1 Bit         XORs := 2     
+	 162 Input      1 Bit         XORs := 1     
+	  44 Input      1 Bit         XORs := 1     
+	  18 Input      1 Bit         XORs := 1     
+	  63 Input      1 Bit         XORs := 2     
+	  41 Input      1 Bit         XORs := 1     
+	 128 Input      1 Bit         XORs := 1     
+	  27 Input      1 Bit         XORs := 3     
+	 164 Input      1 Bit         XORs := 1     
+	  23 Input      1 Bit         XORs := 1     
+	 122 Input      1 Bit         XORs := 1     
+	  16 Input      1 Bit         XORs := 2     
+	  30 Input      1 Bit         XORs := 1     
+	 105 Input      1 Bit         XORs := 1     
+	 121 Input      1 Bit         XORs := 1     
+	 113 Input      1 Bit         XORs := 1     
+	 116 Input      1 Bit         XORs := 1     
+	 109 Input      1 Bit         XORs := 2     
+	  24 Input      1 Bit         XORs := 1     
+	  11 Input      1 Bit         XORs := 1     
+	  98 Input      1 Bit         XORs := 1     
+	 100 Input      1 Bit         XORs := 1     
+	 101 Input      1 Bit         XORs := 1     
+	  89 Input      1 Bit         XORs := 1     
+	  87 Input      1 Bit         XORs := 1     
++---Muxes : 
+	   2 Input  256 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:08 ; elapsed = 00:01:09 . Memory (MB): peak = 2980.871 ; gain = 1243.789 ; free physical = 6688 ; free virtual = 93834
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+Reading /home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/vivado_tmp/.Xil_arthur/Vivado-737228-arthur-Precision-5820-Tower-X-Series/realtime/Ben_xormap_256_nlmap_synth.xdc
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:45 ; elapsed = 00:01:18 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 5421 ; free virtual = 92605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:57 ; elapsed = 00:01:30 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 3825 ; free virtual = 91150
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:57 ; elapsed = 00:01:30 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 3472 ; free virtual = 90799
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:01 ; elapsed = 00:01:34 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 2107 ; free virtual = 89372
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:01 ; elapsed = 00:01:34 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 2091 ; free virtual = 89356
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:01 ; elapsed = 00:01:34 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 2059 ; free virtual = 89324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:01 ; elapsed = 00:01:34 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 2051 ; free virtual = 89316
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:01 ; elapsed = 00:01:34 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 2036 ; free virtual = 89301
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:01 ; elapsed = 00:01:34 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 2032 ; free virtual = 89298
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |    48|
+|2     |LUT3 |   306|
+|3     |LUT4 |   107|
+|4     |LUT5 |   639|
+|5     |LUT6 |   173|
+|6     |FDRE |   255|
+|7     |FDSE |     1|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:01 ; elapsed = 00:01:34 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 2032 ; free virtual = 89298
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:55 ; elapsed = 00:01:30 . Memory (MB): peak = 2984.789 ; gain = 1154.953 ; free physical = 11369 ; free virtual = 98646
+Synthesis Optimization Complete : Time (s): cpu = 00:02:01 ; elapsed = 00:01:36 . Memory (MB): peak = 2984.789 ; gain = 1247.707 ; free physical = 11361 ; free virtual = 98638
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2984.789 ; gain = 0.000 ; free physical = 11293 ; free virtual = 98570
+WARNING: [Netlist 29-101] Netlist 'Ben_xormap_256_nlmap' is not ideal for floorplanning, since the cellview 'Ben_xormap_256_nlmap' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k256_nlmap/core_clock.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3028.895 ; gain = 0.000 ; free physical = 10950 ; free virtual = 98235
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a63dee39
+INFO: [Common 17-83] Releasing license: Synthesis
+115 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:07 ; elapsed = 00:01:42 . Memory (MB): peak = 3028.930 ; gain = 1411.480 ; free physical = 10868 ; free virtual = 98151
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 7514.433; main = 1871.160; forked = 5673.589
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 16941.750; main = 3028.898; forked = 13960.875
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 13 14:04:53 2026...

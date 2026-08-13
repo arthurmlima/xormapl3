@@ -1,0 +1,2069 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Aug 13 12:46:07 2026
+# Process ID         : 630910
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir results/vivado/k256_nlctr_lut6/vivado_tmp -journal results/vivado/k256_nlctr_lut6/route.jou -log results/vivado/k256_nlctr_lut6/route.log -source vivado/route_core.tcl -tclargs Matlab/generated/Ben_xormap_256_nlctr.vhd Ben_xormap_256_nlctr results/vivado/k256_nlctr_lut6 10 xc7z007sclg225-1
+# Log file           : /home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/route.log
+# Journal file       : /home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/route.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 4300.004 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 113988 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source vivado/route_core.tcl -notrace
+Command: synth_design -top Ben_xormap_256_nlctr -part xc7z007sclg225-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg225-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 630957
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2222.922 ; gain = 486.156 ; free physical = 5629 ; free virtual = 107391
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Ben_xormap_256_nlctr' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:21]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_0' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49578]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_1' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49581]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_2' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49584]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_3' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49587]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_4' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49590]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_5' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49593]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_6' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49596]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_7' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49599]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_8' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49602]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_9' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49605]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_10' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49608]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_11' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49611]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_12' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49614]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_13' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49617]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_14' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49620]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_15' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49623]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_16' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49626]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_17' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49629]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_18' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49632]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_19' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49635]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_20' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49638]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_21' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49641]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_22' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49644]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_23' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49647]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_24' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49650]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_25' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49653]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_26' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49656]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_27' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49659]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_28' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49662]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_29' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49665]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_30' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49668]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_31' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49671]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_32' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49674]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_33' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49677]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_34' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49680]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_35' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49683]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_36' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49686]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_37' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49689]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_38' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49692]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_39' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49695]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_40' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49698]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_41' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49701]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_42' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49704]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_43' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49707]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_44' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49710]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_45' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49713]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_46' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49716]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_47' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49719]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_48' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49722]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_49' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49725]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_50' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49728]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_51' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49731]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_52' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49734]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_53' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49737]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_54' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49740]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_55' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49743]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_56' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49746]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_57' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49749]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_58' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49752]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_59' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49755]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_60' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49758]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_61' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49761]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_62' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49764]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_63' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49767]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_64' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49770]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_65' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49773]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_66' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49776]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_67' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49779]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_68' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49782]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_69' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49785]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_70' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49788]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_71' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49791]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_72' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49794]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_73' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49797]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_74' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49800]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_75' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49803]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_76' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49806]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_77' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49809]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_78' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49812]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_79' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49815]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_80' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49818]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_81' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49821]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_82' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49824]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_83' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49827]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_84' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49830]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_85' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49833]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_86' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49836]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_87' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49839]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_88' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49842]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_89' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49845]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_90' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49848]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_91' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49851]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_92' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49854]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_93' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49857]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_94' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49860]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_95' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49863]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_96' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49866]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_97' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49869]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_98' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49872]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_99' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:49875]
+INFO: [Common 17-14] Message 'Synth 8-113' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-256] done synthesizing module 'Ben_xormap_256_nlctr' (0#1) [/home/arthur/xormapverilog/Matlab/generated/Ben_xormap_256_nlctr.vhd:21]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2877.305 ; gain = 1140.539 ; free physical = 4903 ; free virtual = 106750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2877.305 ; gain = 1140.539 ; free physical = 4898 ; free virtual = 106757
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2877.305 ; gain = 1140.539 ; free physical = 4898 ; free virtual = 106757
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.27 ; elapsed = 00:00:00.27 . Memory (MB): peak = 2877.305 ; gain = 0.000 ; free physical = 4847 ; free virtual = 106719
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/core_clock.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2954.137 ; gain = 0.000 ; free physical = 4880 ; free virtual = 106764
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.27 ; elapsed = 00:00:00.17 . Memory (MB): peak = 2966.059 ; gain = 0.000 ; free physical = 4877 ; free virtual = 106762
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 2966.059 ; gain = 1229.293 ; free physical = 3002 ; free virtual = 104914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg225-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:35 ; elapsed = 00:00:35 . Memory (MB): peak = 2974.062 ; gain = 1237.297 ; free physical = 2998 ; free virtual = 104910
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:35 ; elapsed = 00:00:36 . Memory (MB): peak = 2974.062 ; gain = 1237.297 ; free physical = 2909 ; free virtual = 104821
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:50 ; elapsed = 00:00:50 . Memory (MB): peak = 2978.148 ; gain = 1241.383 ; free physical = 802 ; free virtual = 101549
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   4 Input      1 Bit         XORs := 13    
+	   2 Input      1 Bit         XORs := 144   
+	  15 Input      1 Bit         XORs := 7     
+	  14 Input      1 Bit         XORs := 1     
+	  28 Input      1 Bit         XORs := 7     
+	   5 Input      1 Bit         XORs := 14    
+	   3 Input      1 Bit         XORs := 35    
+	  26 Input      1 Bit         XORs := 2     
+	   7 Input      1 Bit         XORs := 8     
+	  84 Input      1 Bit         XORs := 2     
+	  69 Input      1 Bit         XORs := 9     
+	  43 Input      1 Bit         XORs := 2     
+	  21 Input      1 Bit         XORs := 8     
+	 100 Input      1 Bit         XORs := 3     
+	  45 Input      1 Bit         XORs := 1     
+	  34 Input      1 Bit         XORs := 1     
+	  46 Input      1 Bit         XORs := 7     
+	 122 Input      1 Bit         XORs := 1     
+	  12 Input      1 Bit         XORs := 7     
+	  74 Input      1 Bit         XORs := 4     
+	  37 Input      1 Bit         XORs := 4     
+	   6 Input      1 Bit         XORs := 12    
+	   8 Input      1 Bit         XORs := 11    
+	  80 Input      1 Bit         XORs := 2     
+	  10 Input      1 Bit         XORs := 4     
+	  29 Input      1 Bit         XORs := 4     
+	  50 Input      1 Bit         XORs := 4     
+	  17 Input      1 Bit         XORs := 4     
+	  40 Input      1 Bit         XORs := 8     
+	  76 Input      1 Bit         XORs := 4     
+	  62 Input      1 Bit         XORs := 6     
+	 126 Input      1 Bit         XORs := 2     
+	  32 Input      1 Bit         XORs := 1     
+	  27 Input      1 Bit         XORs := 4     
+	  79 Input      1 Bit         XORs := 4     
+	  64 Input      1 Bit         XORs := 2     
+	  42 Input      1 Bit         XORs := 6     
+	  35 Input      1 Bit         XORs := 2     
+	 102 Input      1 Bit         XORs := 4     
+	  94 Input      1 Bit         XORs := 4     
+	 104 Input      1 Bit         XORs := 2     
+	  47 Input      1 Bit         XORs := 9     
+	 141 Input      1 Bit         XORs := 1     
+	  70 Input      1 Bit         XORs := 7     
+	  23 Input      1 Bit         XORs := 5     
+	  57 Input      1 Bit         XORs := 4     
+	  48 Input      1 Bit         XORs := 12    
+	  19 Input      1 Bit         XORs := 3     
+	  24 Input      1 Bit         XORs := 5     
+	  68 Input      1 Bit         XORs := 5     
+	  67 Input      1 Bit         XORs := 6     
+	  25 Input      1 Bit         XORs := 2     
+	  54 Input      1 Bit         XORs := 7     
+	  39 Input      1 Bit         XORs := 3     
+	  18 Input      1 Bit         XORs := 5     
+	   9 Input      1 Bit         XORs := 4     
+	  33 Input      1 Bit         XORs := 4     
+	  22 Input      1 Bit         XORs := 1     
+	  30 Input      1 Bit         XORs := 1     
+	  66 Input      1 Bit         XORs := 6     
+	  63 Input      1 Bit         XORs := 1     
+	  92 Input      1 Bit         XORs := 3     
+	  44 Input      1 Bit         XORs := 2     
+	 178 Input      1 Bit         XORs := 1     
+	  16 Input      1 Bit         XORs := 5     
+	  77 Input      1 Bit         XORs := 5     
+	  38 Input      1 Bit         XORs := 1     
+	  13 Input      1 Bit         XORs := 2     
+	  36 Input      1 Bit         XORs := 1     
+	  49 Input      1 Bit         XORs := 2     
+	  75 Input      1 Bit         XORs := 4     
+	 124 Input      1 Bit         XORs := 1     
+	 108 Input      1 Bit         XORs := 1     
+	 204 Input      1 Bit         XORs := 1     
+	  53 Input      1 Bit         XORs := 4     
+	  59 Input      1 Bit         XORs := 3     
+	  58 Input      1 Bit         XORs := 3     
+	  60 Input      1 Bit         XORs := 4     
+	  71 Input      1 Bit         XORs := 4     
+	  72 Input      1 Bit         XORs := 1     
+	  65 Input      1 Bit         XORs := 6     
+	  55 Input      1 Bit         XORs := 5     
+	  52 Input      1 Bit         XORs := 3     
+	  82 Input      1 Bit         XORs := 2     
+	  78 Input      1 Bit         XORs := 1     
+	  51 Input      1 Bit         XORs := 1     
+	  83 Input      1 Bit         XORs := 3     
+	  11 Input      1 Bit         XORs := 3     
+	 105 Input      1 Bit         XORs := 1     
+	 103 Input      1 Bit         XORs := 1     
+	  97 Input      1 Bit         XORs := 2     
+	 101 Input      1 Bit         XORs := 1     
+	  98 Input      1 Bit         XORs := 2     
+	  96 Input      1 Bit         XORs := 1     
+	  93 Input      1 Bit         XORs := 1     
+	  91 Input      1 Bit         XORs := 3     
+	  90 Input      1 Bit         XORs := 2     
+	  86 Input      1 Bit         XORs := 3     
+	  88 Input      1 Bit         XORs := 2     
+	  85 Input      1 Bit         XORs := 1     
+	  81 Input      1 Bit         XORs := 3     
+	  73 Input      1 Bit         XORs := 1     
+	  20 Input      1 Bit         XORs := 1     
+	 157 Input      1 Bit         XORs := 2     
+	 183 Input      1 Bit         XORs := 4     
+	 186 Input      1 Bit         XORs := 2     
+	 185 Input      1 Bit         XORs := 1     
+	 133 Input      1 Bit         XORs := 1     
+	  56 Input      1 Bit         XORs := 1     
+	 110 Input      1 Bit         XORs := 1     
+	 135 Input      1 Bit         XORs := 1     
+	  99 Input      1 Bit         XORs := 1     
+	  61 Input      1 Bit         XORs := 2     
+	 138 Input      1 Bit         XORs := 2     
+	  31 Input      1 Bit         XORs := 1     
++---Registers : 
+	               64 Bit    Registers := 1     
++---Muxes : 
+	   2 Input  256 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:02 ; elapsed = 00:01:02 . Memory (MB): peak = 2978.148 ; gain = 1241.383 ; free physical = 672 ; free virtual = 101294
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+Reading results/vivado/k256_nlctr_lut6/vivado_tmp/.Xil_arthur/Vivado-630910-arthur-Precision-5820-Tower-X-Series/realtime/Ben_xormap_256_nlctr_synth.xdc
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:36 ; elapsed = 00:01:09 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 1232 ; free virtual = 101915
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:49 ; elapsed = 00:01:22 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 1082 ; free virtual = 101835
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:49 ; elapsed = 00:01:22 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 1080 ; free virtual = 101834
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:53 ; elapsed = 00:01:26 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 992 ; free virtual = 101764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:53 ; elapsed = 00:01:26 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 992 ; free virtual = 101764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:53 ; elapsed = 00:01:26 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 991 ; free virtual = 101764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:53 ; elapsed = 00:01:26 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 993 ; free virtual = 101766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:53 ; elapsed = 00:01:26 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 992 ; free virtual = 101765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:53 ; elapsed = 00:01:26 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 992 ; free virtual = 101765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |    66|
+|2     |LUT3 |   256|
+|3     |LUT4 |   134|
+|4     |LUT5 |   119|
+|5     |LUT6 |   674|
+|6     |FDRE |   319|
+|7     |FDSE |     1|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:53 ; elapsed = 00:01:26 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 991 ; free virtual = 101764
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:47 ; elapsed = 00:01:22 . Memory (MB): peak = 2982.066 ; gain = 1156.547 ; free physical = 5989 ; free virtual = 106771
+Synthesis Optimization Complete : Time (s): cpu = 00:01:53 ; elapsed = 00:01:28 . Memory (MB): peak = 2982.066 ; gain = 1245.301 ; free physical = 5989 ; free virtual = 106771
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2982.066 ; gain = 0.000 ; free physical = 6001 ; free virtual = 106783
+WARNING: [Netlist 29-101] Netlist 'Ben_xormap_256_nlctr' is not ideal for floorplanning, since the cellview 'Ben_xormap_256_nlctr' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/core_clock.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3026.172 ; gain = 0.000 ; free physical = 6078 ; free virtual = 106871
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: dc3cb10
+INFO: [Common 17-83] Releasing license: Synthesis
+115 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:58 ; elapsed = 00:01:34 . Memory (MB): peak = 3026.207 ; gain = 1409.074 ; free physical = 6087 ; free virtual = 106882
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 7806.310; main = 2368.890; forked = 5907.341
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 16940.062; main = 3026.176; forked = 13961.910
+INFO: [Vivado 12-4761] HD.CLK_SRC property is set on port clk. The net connecting to the port drives either clock PIN or hierarchical black box. Use the create_clock constraint to create a clock on this port prior to setting HD.CLK_SRC. 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6115 ; free virtual = 106931
+INFO: [Common 17-1381] The checkpoint '/home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/post_synth.dcp' has been generated.
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z007s'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:00.52 ; elapsed = 00:00:00.29 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6089 ; free virtual = 106908
+
+Starting Cache Timing Information Task
+Ending Cache Timing Information Task | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6105 ; free virtual = 106924
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106989
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106989
+Phase 1 Initialization | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106989
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106989
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106989
+Phase 2 Timer Update And Timing Data Collection | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106989
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106989
+Retarget | Checksum: 1bfd9f8de
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 0 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106989
+Constant propagation | Checksum: 1bfd9f8de
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106989
+Phase 5 Sweep | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106988
+Sweep | Checksum: 1bfd9f8de
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106990
+BUFG optimization | Checksum: 1bfd9f8de
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106990
+Shift Register Optimization | Checksum: 1bfd9f8de
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106990
+Post Processing Netlist | Checksum: 1bfd9f8de
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106989
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106990
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106990
+Phase 9 Finalization | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106990
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               0  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6163 ; free virtual = 106990
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106989
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 1bfd9f8de
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106989
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6162 ; free virtual = 106989
+INFO: [Common 17-83] Releasing license: Implementation
+140 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z007s'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 8 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6143 ; free virtual = 106979
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 1b2162dce
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6143 ; free virtual = 106979
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6142 ; free virtual = 106978
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 1f1856eb5
+
+Time (s): cpu = 00:00:00.28 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3058.188 ; gain = 0.000 ; free physical = 6139 ; free virtual = 106974
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 2cf34399e
+
+Time (s): cpu = 00:00:00.9 ; elapsed = 00:00:00.36 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6185 ; free virtual = 107021
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 2cf34399e
+
+Time (s): cpu = 00:00:00.9 ; elapsed = 00:00:00.36 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6185 ; free virtual = 107021
+Phase 1 Placer Initialization | Checksum: 2cf34399e
+
+Time (s): cpu = 00:00:00.91 ; elapsed = 00:00:00.37 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6185 ; free virtual = 107022
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 2e2e6e4a6
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.49 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6199 ; free virtual = 107036
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 1ff06488c
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.59 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6216 ; free virtual = 107054
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 1ff06488c
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.59 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6216 ; free virtual = 107054
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 2b1f30368
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:02 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6262 ; free virtual = 107106
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 26a5b5592
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:02 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6260 ; free virtual = 107105
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 107 LUTNM shape to break, 0 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 39, two critical 68, total 107, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 107 nets or LUTs. Breaked 107 LUTs, combined 0 existing LUT and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1401] No candidate cells found for Shift Register optimization.
+INFO: [Physopt 32-677] No candidate cells for Shift Register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6258 ; free virtual = 107104
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |          107  |              0  |                   107  |           0  |           1  |  00:00:00  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |          107  |              0  |                   107  |           0  |           9  |  00:00:00  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 23bcb24b2
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6256 ; free virtual = 107103
+Phase 2.5 Global Place Phase2 | Checksum: 2ad9f56fa
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6251 ; free virtual = 107095
+Phase 2 Global Placement | Checksum: 2ad9f56fa
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6254 ; free virtual = 107098
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 2066827fe
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6248 ; free virtual = 107093
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 2c760adc5
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6232 ; free virtual = 107078
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 29c239e08
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6231 ; free virtual = 107077
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 2d694ed27
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6231 ; free virtual = 107077
+
+Phase 3.5 Fast Optimization
+Phase 3.5 Fast Optimization | Checksum: 20e57b2a5
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:05 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6209 ; free virtual = 107058
+
+Phase 3.6 Small Shape Detail Placement
+Phase 3.6 Small Shape Detail Placement | Checksum: 2347ee735
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:05 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6095 ; free virtual = 106959
+
+Phase 3.7 Re-assign LUT pins
+Phase 3.7 Re-assign LUT pins | Checksum: 25db0684b
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:05 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6095 ; free virtual = 106960
+
+Phase 3.8 Pipeline Register Optimization
+Phase 3.8 Pipeline Register Optimization | Checksum: 2223fab2a
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:05 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6095 ; free virtual = 106960
+
+Phase 3.9 Fast Optimization
+Phase 3.9 Fast Optimization | Checksum: 20d0503ad
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6177 ; free virtual = 107038
+Phase 3 Detail Placement | Checksum: 20d0503ad
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6177 ; free virtual = 107038
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1ef199a5d
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 8 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.106 | TNS=-480.995 |
+Phase 1 Physical Synthesis Initialization | Checksum: 15175f2ca
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6217 ; free virtual = 107078
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 13faa4bc6
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6217 ; free virtual = 107078
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1ef199a5d
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6217 ; free virtual = 107078
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-1.027. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 22f3c8518
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107257
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107257
+Phase 4.1 Post Commit Optimization | Checksum: 22f3c8518
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107257
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 22f3c8518
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107257
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                1x1|
+|___________|___________________|___________________|
+|      South|                1x1|                1x1|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 22f3c8518
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107257
+Phase 4.3 Placer Reporting | Checksum: 22f3c8518
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107259
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6320 ; free virtual = 107257
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107257
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 238894822
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107256
+Ending Placer Task | Checksum: 207cc0cbf
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107256
+177 Infos, 4 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:00:35 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 39.043 ; free physical = 6320 ; free virtual = 107256
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z007s'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:00.52 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6320 ; free virtual = 107257
+INFO: [Vivado_Tcl 4-1435] PhysOpt_Tcl_Interface Runtime Before Starting Physical Synthesis Task | CPU: 0.54s |  WALL: 0.11s
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6320 ; free virtual = 107257
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 8 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.952 | TNS=-147.083 |
+Phase 1 Physical Synthesis Initialization | Checksum: e259a1b5
+
+Time (s): cpu = 00:00:00.24 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6320 ; free virtual = 107258
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.952 | TNS=-147.083 |
+
+Phase 2 DSP Register Optimization
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Phase 2 DSP Register Optimization | Checksum: e259a1b5
+
+Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.13 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6320 ; free virtual = 107258
+
+Phase 3 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.952 | TNS=-147.083 |
+INFO: [Physopt 32-702] Processed net s[135]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net s[61].  Re-placed instance x_reg_reg[61]
+INFO: [Physopt 32-735] Processed net s[61]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.950 | TNS=-147.383 |
+INFO: [Physopt 32-81] Processed net s[61]. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net s[61]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.945 | TNS=-146.989 |
+INFO: [Physopt 32-702] Processed net s[59]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_135.  Re-placed instance nl2_lut_135
+INFO: [Physopt 32-735] Processed net x_nl2_135. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.931 | TNS=-146.961 |
+INFO: [Physopt 32-702] Processed net s[185]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_185. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.917 | TNS=-146.878 |
+INFO: [Physopt 32-702] Processed net x_nl2_135. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_133. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.905 | TNS=-146.715 |
+INFO: [Physopt 32-702] Processed net s[183]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_183.  Re-placed instance nl2_lut_183
+INFO: [Physopt 32-735] Processed net x_nl2_183. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.902 | TNS=-146.698 |
+INFO: [Physopt 32-702] Processed net s[184]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_184.  Re-placed instance nl2_lut_184
+INFO: [Physopt 32-735] Processed net x_nl2_184. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.901 | TNS=-146.687 |
+INFO: [Physopt 32-702] Processed net s[191]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_191.  Re-placed instance nl2_lut_191
+INFO: [Physopt 32-735] Processed net x_nl2_191. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.894 | TNS=-146.520 |
+INFO: [Physopt 32-702] Processed net s[211]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_211. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.894 | TNS=-146.376 |
+INFO: [Physopt 32-702] Processed net s[147]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_147.  Re-placed instance nl2_lut_147
+INFO: [Physopt 32-735] Processed net x_nl2_147. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.893 | TNS=-146.211 |
+INFO: [Physopt 32-702] Processed net s[241]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_241. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.891 | TNS=-146.188 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 6 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_184. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.888 | TNS=-145.996 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 6 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_183. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.885 | TNS=-145.847 |
+INFO: [Physopt 32-702] Processed net s[159]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_159.  Re-placed instance nl2_lut_159
+INFO: [Physopt 32-735] Processed net x_nl2_159. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.879 | TNS=-145.765 |
+INFO: [Physopt 32-702] Processed net s[230]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_230.  Re-placed instance nl2_lut_230
+INFO: [Physopt 32-735] Processed net x_nl2_230. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.874 | TNS=-145.705 |
+INFO: [Physopt 32-702] Processed net s[161]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_161.  Re-placed instance nl2_lut_161
+INFO: [Physopt 32-735] Processed net x_nl2_161. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.870 | TNS=-145.555 |
+INFO: [Physopt 32-702] Processed net s[179]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_179. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 19 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_179. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.870 | TNS=-145.533 |
+INFO: [Physopt 32-702] Processed net x_nl2_241. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl1_236.  Re-placed instance nl1_lut_236
+INFO: [Physopt 32-735] Processed net x_nl1_236. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.869 | TNS=-145.726 |
+INFO: [Physopt 32-702] Processed net s[137]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_137.  Re-placed instance nl2_lut_137
+INFO: [Physopt 32-735] Processed net x_nl2_137. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.862 | TNS=-145.526 |
+INFO: [Physopt 32-702] Processed net s[213]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 27 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_213. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.861 | TNS=-145.389 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 19 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_179. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.860 | TNS=-145.284 |
+INFO: [Physopt 32-702] Processed net s[232]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_232.  Re-placed instance nl2_lut_232
+INFO: [Physopt 32-735] Processed net x_nl2_232. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.854 | TNS=-145.169 |
+INFO: [Physopt 32-702] Processed net s[177]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_177.  Re-placed instance nl2_lut_177
+INFO: [Physopt 32-735] Processed net x_nl2_177. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.853 | TNS=-145.164 |
+INFO: [Physopt 32-702] Processed net s[224]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_224. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.852 | TNS=-144.895 |
+INFO: [Physopt 32-702] Processed net s[201]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_201.  Re-placed instance nl2_lut_201
+INFO: [Physopt 32-735] Processed net x_nl2_201. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.852 | TNS=-144.656 |
+INFO: [Physopt 32-702] Processed net s[250]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_250.  Re-placed instance nl2_lut_250
+INFO: [Physopt 32-735] Processed net x_nl2_250. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.849 | TNS=-144.464 |
+INFO: [Physopt 32-702] Processed net x_nl2_177. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl1_177.  Re-placed instance nl1_lut_177
+INFO: [Physopt 32-735] Processed net x_nl1_177. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.849 | TNS=-144.400 |
+INFO: [Physopt 32-702] Processed net s[139]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_139. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.848 | TNS=-144.339 |
+INFO: [Physopt 32-702] Processed net x_nl2_185. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl1_180.  Re-placed instance nl1_lut_180
+INFO: [Physopt 32-735] Processed net x_nl1_180. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.846 | TNS=-144.502 |
+INFO: [Physopt 32-702] Processed net s[140]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net s[59]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_140.  Re-placed instance nl2_lut_140
+INFO: [Physopt 32-735] Processed net x_nl2_140. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.846 | TNS=-144.301 |
+INFO: [Physopt 32-702] Processed net s[151]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_151.  Re-placed instance nl2_lut_151
+INFO: [Physopt 32-735] Processed net x_nl2_151. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.846 | TNS=-144.132 |
+INFO: [Physopt 32-702] Processed net s[149]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_149. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl1_146.  Re-placed instance nl1_lut_146
+INFO: [Physopt 32-735] Processed net x_nl1_146. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.846 | TNS=-144.002 |
+INFO: [Physopt 32-702] Processed net s[241]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_241. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_241. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.845 | TNS=-143.876 |
+INFO: [Physopt 32-702] Processed net s[225]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 27 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_225. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.844 | TNS=-143.815 |
+INFO: [Physopt 32-663] Processed net x_nl1_149.  Re-placed instance nl1_lut_149
+INFO: [Physopt 32-735] Processed net x_nl1_149. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.843 | TNS=-143.730 |
+INFO: [Physopt 32-702] Processed net s[141]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_141. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.843 | TNS=-143.692 |
+INFO: [Physopt 32-702] Processed net s[231]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_231. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.840 | TNS=-143.609 |
+INFO: [Physopt 32-702] Processed net s[167]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_167. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_166. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.840 | TNS=-143.404 |
+INFO: [Physopt 32-702] Processed net s[179]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_179. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_178. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.835 | TNS=-143.337 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.835 | TNS=-143.337 |
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6416 ; free virtual = 107362
+Phase 3 Critical Path Optimization | Checksum: 271fee36e
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:03 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6416 ; free virtual = 107362
+
+Phase 4 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.835 | TNS=-143.337 |
+INFO: [Physopt 32-702] Processed net s[251]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net s[59]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_251. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.835 | TNS=-143.312 |
+INFO: [Physopt 32-702] Processed net s[185]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_185. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net x_nl1_180. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net x_nl1_180. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.832 | TNS=-143.079 |
+INFO: [Physopt 32-702] Processed net s[142]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_142.  Re-placed instance nl2_lut_142
+INFO: [Physopt 32-735] Processed net x_nl2_142. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.830 | TNS=-143.025 |
+INFO: [Physopt 32-663] Processed net s[61].  Re-placed instance x_reg_reg[61]
+INFO: [Physopt 32-735] Processed net s[61]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.829 | TNS=-142.864 |
+INFO: [Physopt 32-702] Processed net s[171]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_171. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl1_168.  Re-placed instance nl1_lut_168
+INFO: [Physopt 32-735] Processed net x_nl1_168. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.828 | TNS=-142.911 |
+INFO: [Physopt 32-702] Processed net s[135]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_135. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-81] Processed net x_nl1_132. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net x_nl1_132. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.827 | TNS=-142.772 |
+INFO: [Physopt 32-663] Processed net x_nl1_170.  Re-placed instance nl1_lut_170
+INFO: [Physopt 32-735] Processed net x_nl1_170. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.825 | TNS=-142.766 |
+INFO: [Physopt 32-702] Processed net s[129]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_129. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.821 | TNS=-142.698 |
+INFO: [Physopt 32-81] Processed net x_nl1_170. Replicated 1 times.
+INFO: [Physopt 32-735] Processed net x_nl1_170. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.819 | TNS=-142.705 |
+INFO: [Physopt 32-702] Processed net s[230]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_230.  Re-placed instance nl2_lut_230
+INFO: [Physopt 32-735] Processed net x_nl2_230. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.819 | TNS=-142.565 |
+INFO: [Physopt 32-702] Processed net s[241]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net s[59]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_241. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_236. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.816 | TNS=-142.314 |
+INFO: [Physopt 32-702] Processed net s[171]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_171. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 15 pins.
+INFO: [Physopt 32-735] Processed net x_nl1_170. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.813 | TNS=-142.282 |
+INFO: [Physopt 32-702] Processed net s[239]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_239. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.810 | TNS=-142.169 |
+INFO: [Physopt 32-702] Processed net s[249]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 19 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_249. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.810 | TNS=-142.097 |
+INFO: [Physopt 32-702] Processed net s[251]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_251. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.808 | TNS=-141.975 |
+INFO: [Physopt 32-702] Processed net s[205]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_205.  Re-placed instance nl2_lut_205
+INFO: [Physopt 32-735] Processed net x_nl2_205. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.805 | TNS=-141.841 |
+INFO: [Physopt 32-702] Processed net s[141]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 24 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_141. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.804 | TNS=-141.830 |
+INFO: [Physopt 32-702] Processed net s[145]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net x_nl2_145. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl1_142.  Re-placed instance nl1_lut_142
+INFO: [Physopt 32-735] Processed net x_nl1_142. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.803 | TNS=-141.765 |
+INFO: [Physopt 32-702] Processed net s[212]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net x_nl2_212.  Re-placed instance nl2_lut_212
+INFO: [Physopt 32-735] Processed net x_nl2_212. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.803 | TNS=-141.700 |
+INFO: [Physopt 32-702] Processed net s[159]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net x_nl2_159. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.802 | TNS=-141.597 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.802 | TNS=-141.597 |
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6412 ; free virtual = 107369
+Phase 4 Critical Path Optimization | Checksum: 15caadfca
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6414 ; free virtual = 107371
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6414 ; free virtual = 107371
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-0.802 | TNS=-141.597 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  DSP Register   |          0.000  |          0.000  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Critical Path  |          0.150  |          5.486  |            4  |              0  |                    59  |           0  |           2  |  00:00:05  |
+|  Total          |          0.150  |          5.486  |            4  |              0  |                    59  |           0  |           3  |  00:00:05  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6413 ; free virtual = 107370
+Ending Physical Synthesis Task | Checksum: 183ce9f8f
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6413 ; free virtual = 107370
+INFO: [Common 17-83] Releasing license: Implementation
+432 Infos, 4 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z007s'
+INFO: [DRC 23-27] Running DRC with 8 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 8 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 4509ef11 ConstDB: 0 ShapeSum: 7ae83983 RouteDB: a5dfeff8
+WARNING: [Route 35-198] Port "en" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "en". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "load" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "load". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "rst" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "rst". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[254]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[254]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[255]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[255]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[74]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[74]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[75]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[75]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[76]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[76]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[77]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[77]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[78]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[78]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[79]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[79]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[250]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[250]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[251]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[251]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[252]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[252]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[253]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[253]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[70]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[70]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[71]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[71]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[72]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[72]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[73]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[73]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[80]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[80]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[81]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[81]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[94]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[94]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[95]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[95]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[82]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[82]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[83]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[83]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[98]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[98]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[99]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[99]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[234]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[234]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[235]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[235]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[236]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[236]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[237]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[237]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[238]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[238]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[239]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[239]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[248]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[248]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[249]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[249]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[86]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[86]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[87]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[87]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[92]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[92]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[93]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[93]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[84]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[84]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[85]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[85]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[96]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[96]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[97]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[97]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[228]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[228]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[229]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[229]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[242]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[242]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[243]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[243]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[230]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[230]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[231]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[231]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[68]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[68]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[69]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[69]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[90]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[90]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[91]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[91]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[102]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[102]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[103]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[103]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[104]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[104]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[105]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[105]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[150]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[150]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[151]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[151]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[154]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[154]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[155]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[155]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[240]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[240]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[241]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[241]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[232]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[232]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[233]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[233]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[246]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[246]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[247]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[247]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[88]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[88]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[89]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[89]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[66]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[66]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[67]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[67]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[100]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[100]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[101]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[101]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[156]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[156]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[157]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[157]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[158]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[158]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[159]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[159]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[244]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[244]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[245]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[245]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[226]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[226]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[227]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[227]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[222]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[222]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[223]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[223]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[64]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[64]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[65]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[65]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[108]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[108]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[109]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[109]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[148]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[148]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[149]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[149]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[160]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[160]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[161]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[161]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[152]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[152]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[153]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[153]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[224]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[224]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[225]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[225]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[54]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[54]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[61]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[61]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[63]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[63]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[55]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[55]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+WARNING: [Route 35-198] Port "a[57]" does not have an associated HD.PARTPIN_LOCS, which will prevent the partial routing of the signal "a[57]". Without this partial route, timing analysis to/from this port will not be accurate, and no routing information for this port can be exported.
+INFO: [Common 17-14] Message 'Route 35-198' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Constraints 18-8777] Unable to split tiles. All required files are not available.
+Post Restoration Checksum: NetGraph: fa4888ea | NumContArr: 62564646 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 2e1f0c46a
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6269 ; free virtual = 107276
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 2e1f0c46a
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6269 ; free virtual = 107276
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 2e1f0c46a
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6269 ; free virtual = 107276
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 334b1a57c
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6254 ; free virtual = 107267
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.399 | TNS=-48.257| WHS=-0.118 | THS=-4.068 |
+
+
+Phase 2.4 Soft Constraint Pins - Fast Budgeting
+Phase 2.4 Soft Constraint Pins - Fast Budgeting | Checksum: 329b15379
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6241 ; free virtual = 107251
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 1317
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 1317
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 329b15379
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6242 ; free virtual = 107252
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 329b15379
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6241 ; free virtual = 107252
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 253f4ea17
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6244 ; free virtual = 107253
+Phase 4 Initial Routing | Checksum: 253f4ea17
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6244 ; free virtual = 107253
+INFO: [Route 35-580] Design has 29 pins with tight setup and hold constraints.
+
+The top 5 pins with tight setup and hold constraints:
+
++====================+===================+=================+
+| Launch Setup Clock | Launch Hold Clock | Pin             |
++====================+===================+=================+
+| clk                | clk               | x_reg_reg[59]/D |
+| clk                | clk               | x_reg_reg[23]/D |
+| clk                | clk               | x_reg_reg[29]/D |
+| clk                | clk               | x_reg_reg[21]/D |
+| clk                | clk               | x_reg_reg[58]/D |
++--------------------+-------------------+-----------------+
+
+File with complete list of pins: tight_setup_hold_pins.txt
+
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 1910
+ Number of Nodes with overlaps = 1447
+ Number of Nodes with overlaps = 1126
+ Number of Nodes with overlaps = 799
+ Number of Nodes with overlaps = 456
+ Number of Nodes with overlaps = 296
+ Number of Nodes with overlaps = 162
+ Number of Nodes with overlaps = 74
+ Number of Nodes with overlaps = 32
+ Number of Nodes with overlaps = 17
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.809 | TNS=-264.667| WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 1b19d6b64
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:16 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6132 ; free virtual = 107183
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 672
+ Number of Nodes with overlaps = 481
+ Number of Nodes with overlaps = 352
+ Number of Nodes with overlaps = 103
+ Number of Nodes with overlaps = 47
+ Number of Nodes with overlaps = 21
+ Number of Nodes with overlaps = 9
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.632 | TNS=-181.077| WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 2c599f91b
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:20 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6171 ; free virtual = 107225
+
+Phase 5.3 Global Iteration 2
+ Number of Nodes with overlaps = 1043
+ Number of Nodes with overlaps = 582
+ Number of Nodes with overlaps = 424
+ Number of Nodes with overlaps = 135
+ Number of Nodes with overlaps = 78
+ Number of Nodes with overlaps = 24
+ Number of Nodes with overlaps = 21
+ Number of Nodes with overlaps = 15
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.532 | TNS=-206.313| WHS=N/A    | THS=N/A    |
+
+Phase 5.3 Global Iteration 2 | Checksum: 1be2080d7
+
+Time (s): cpu = 00:01:13 ; elapsed = 00:00:27 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6119 ; free virtual = 107206
+
+Phase 5.4 Global Iteration 3
+ Number of Nodes with overlaps = 1255
+Phase 5.4 Global Iteration 3 | Checksum: 2247aa1a6
+
+Time (s): cpu = 00:01:21 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6149 ; free virtual = 107250
+Phase 5 Rip-up And Reroute | Checksum: 2247aa1a6
+
+Time (s): cpu = 00:01:21 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6149 ; free virtual = 107250
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 28ea256ea
+
+Time (s): cpu = 00:01:21 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6150 ; free virtual = 107250
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.417 | TNS=-177.772| WHS=N/A    | THS=N/A    |
+
+ Number of Nodes with overlaps = 0
+Phase 6.1 Delay CleanUp | Checksum: 1e283e9a9
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6137 ; free virtual = 107241
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 1e283e9a9
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6137 ; free virtual = 107241
+Phase 6 Delay and Skew Optimization | Checksum: 1e283e9a9
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6137 ; free virtual = 107241
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.355 | TNS=-164.623| WHS=0.166  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 1f59863c0
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6149 ; free virtual = 107253
+Phase 7 Post Hold Fix | Checksum: 1f59863c0
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6149 ; free virtual = 107253
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 1.09994 %
+  Global Horizontal Routing Utilization  = 1.52964 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+
+--GLOBAL Congestion:
+Utilization threshold used for congestion level computation: 0.85
+Congestion Report
+North Dir 1x1 Area, Max Cong = 45.045%, No Congested Regions.
+South Dir 1x1 Area, Max Cong = 42.3423%, No Congested Regions.
+East Dir 1x1 Area, Max Cong = 63.2353%, No Congested Regions.
+West Dir 1x1 Area, Max Cong = 58.8235%, No Congested Regions.
+
+------------------------------
+Reporting congestion hotspots
+------------------------------
+Direction: North
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: South
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: East
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: West
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+
+Phase 8 Route finalize | Checksum: 1f59863c0
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6146 ; free virtual = 107250
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 1f59863c0
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6145 ; free virtual = 107249
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 2357b7d64
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6160 ; free virtual = 107264
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 2357b7d64
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6163 ; free virtual = 107268
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-1.355 | TNS=-164.623| WHS=0.166  | THS=0.000  |
+
+WARNING: [Route 35-328] Router estimated timing not met.
+Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
+Phase 12 Post Router Timing | Checksum: 2357b7d64
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6163 ; free virtual = 107267
+Total Elapsed time in route_design: 29.91 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 11977d3d2
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6162 ; free virtual = 107267
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 11977d3d2
+
+Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6162 ; free virtual = 107267
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+448 Infos, 107 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:01:22 ; elapsed = 00:00:30 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6164 ; free virtual = 107268
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6161 ; free virtual = 107266
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6161 ; free virtual = 107266
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6161 ; free virtual = 107266
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6160 ; free virtual = 107266
+Wrote PlaceStorage: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6159 ; free virtual = 107265
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6159 ; free virtual = 107265
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6160 ; free virtual = 107267
+Write Physdb Complete: Time (s): cpu = 00:00:00.2 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3097.230 ; gain = 0.000 ; free physical = 6160 ; free virtual = 107268
+INFO: [Common 17-1381] The checkpoint '/home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/routed.dcp' has been generated.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+Command: report_power -file /home/arthur/xormapverilog/results/vivado/k256_nlctr_lut6/power_vectorless.rpt
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+455 Infos, 107 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 13 12:48:56 2026...

@@ -1,0 +1,9 @@
+K,Mode,Vectors,XSIM_Result
+4,chi3,16,PASS
+32,baseline,256,PASS
+32,ranked_linear,256,PASS
+32,shear,256,PASS
+32,chi3,256,PASS
+32,chi,256,PASS
+96,chi3,128,PASS
+256,chi3,64,PASS

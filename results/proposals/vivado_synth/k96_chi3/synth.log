@@ -1,0 +1,280 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Aug 13 13:35:41 2026
+# Process ID         : 709111
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/vivado_tmp -journal /home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/synth.jou -log /home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/synth.log -source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -tclargs /home/arthur/xormapverilog/Matlab/generated/proposals/chi3/Ben_xormap_96_chi3.vhd Ben_xormap_96_chi3 /home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3 10 xc7z007sclg225-1
+# Log file           : /home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/synth.log
+# Journal file       : /home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/synth.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 4332.288 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 113080 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -notrace
+Command: synth_design -top Ben_xormap_96_chi3 -part xc7z007sclg225-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg225-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 709175
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2222.734 ; gain = 484.594 ; free physical = 641 ; free virtual = 106466
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Ben_xormap_96_chi3' [/home/arthur/xormapverilog/Matlab/generated/proposals/chi3/Ben_xormap_96_chi3.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'Ben_xormap_96_chi3' (0#1) [/home/arthur/xormapverilog/Matlab/generated/proposals/chi3/Ben_xormap_96_chi3.vhd:18]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2392.703 ; gain = 654.562 ; free physical = 479 ; free virtual = 106320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2410.516 ; gain = 672.375 ; free physical = 483 ; free virtual = 106325
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2410.516 ; gain = 672.375 ; free physical = 483 ; free virtual = 106325
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2410.516 ; gain = 0.000 ; free physical = 482 ; free virtual = 106325
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/core_clock.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2505.316 ; gain = 0.000 ; free physical = 484 ; free virtual = 106333
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2505.352 ; gain = 0.000 ; free physical = 486 ; free virtual = 106335
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2505.352 ; gain = 767.211 ; free physical = 558 ; free virtual = 106430
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg225-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2513.320 ; gain = 775.180 ; free physical = 558 ; free virtual = 106430
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2513.320 ; gain = 775.180 ; free physical = 557 ; free virtual = 106429
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2513.320 ; gain = 775.180 ; free physical = 544 ; free virtual = 106422
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 25    
+	  10 Input      1 Bit         XORs := 6     
+	  11 Input      1 Bit         XORs := 2     
+	   7 Input      1 Bit         XORs := 4     
+	  20 Input      1 Bit         XORs := 3     
+	  21 Input      1 Bit         XORs := 3     
+	   4 Input      1 Bit         XORs := 6     
+	  14 Input      1 Bit         XORs := 2     
+	  16 Input      1 Bit         XORs := 5     
+	   8 Input      1 Bit         XORs := 5     
+	  12 Input      1 Bit         XORs := 2     
+	  36 Input      1 Bit         XORs := 5     
+	  13 Input      1 Bit         XORs := 3     
+	  40 Input      1 Bit         XORs := 4     
+	   9 Input      1 Bit         XORs := 1     
+	   3 Input      1 Bit         XORs := 11    
+	  25 Input      1 Bit         XORs := 3     
+	  27 Input      1 Bit         XORs := 3     
+	   5 Input      1 Bit         XORs := 5     
+	  28 Input      1 Bit         XORs := 1     
+	  23 Input      1 Bit         XORs := 2     
+	   6 Input      1 Bit         XORs := 5     
+	  17 Input      1 Bit         XORs := 1     
+	  18 Input      1 Bit         XORs := 4     
+	  31 Input      1 Bit         XORs := 8     
+	  33 Input      1 Bit         XORs := 7     
+	  34 Input      1 Bit         XORs := 3     
+	  19 Input      1 Bit         XORs := 3     
+	  72 Input      1 Bit         XORs := 1     
+	  15 Input      1 Bit         XORs := 1     
+	  30 Input      1 Bit         XORs := 3     
+	  29 Input      1 Bit         XORs := 2     
+	  48 Input      1 Bit         XORs := 3     
+	  44 Input      1 Bit         XORs := 1     
+	  53 Input      1 Bit         XORs := 1     
+	  46 Input      1 Bit         XORs := 2     
+	  43 Input      1 Bit         XORs := 2     
+	  45 Input      1 Bit         XORs := 2     
+	  76 Input      1 Bit         XORs := 1     
+	  42 Input      1 Bit         XORs := 1     
+	  41 Input      1 Bit         XORs := 3     
+	  50 Input      1 Bit         XORs := 1     
+	  63 Input      1 Bit         XORs := 1     
+	  39 Input      1 Bit         XORs := 3     
+	  38 Input      1 Bit         XORs := 1     
+	  37 Input      1 Bit         XORs := 3     
+	  35 Input      1 Bit         XORs := 3     
+	  32 Input      1 Bit         XORs := 4     
+	  73 Input      1 Bit         XORs := 3     
+	  57 Input      1 Bit         XORs := 1     
+	  56 Input      1 Bit         XORs := 1     
++---Muxes : 
+	   2 Input   96 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2513.320 ; gain = 775.180 ; free physical = 538 ; free virtual = 106433
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+Reading /home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/vivado_tmp/.Xil_arthur/Vivado-709111-arthur-Precision-5820-Tower-X-Series/realtime/Ben_xormap_96_chi3_synth.xdc
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 2513.320 ; gain = 775.180 ; free physical = 482 ; free virtual = 106396
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:24 . Memory (MB): peak = 2587.086 ; gain = 848.945 ; free physical = 409 ; free virtual = 106337
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:24 . Memory (MB): peak = 2587.086 ; gain = 848.945 ; free physical = 413 ; free virtual = 106340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.867 ; gain = 997.727 ; free physical = 437 ; free virtual = 106190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.867 ; gain = 997.727 ; free physical = 437 ; free virtual = 106190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.867 ; gain = 997.727 ; free physical = 437 ; free virtual = 106190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.867 ; gain = 997.727 ; free physical = 437 ; free virtual = 106190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.867 ; gain = 997.727 ; free physical = 437 ; free virtual = 106190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.867 ; gain = 997.727 ; free physical = 436 ; free virtual = 106189
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |    21|
+|2     |LUT3 |    19|
+|3     |LUT4 |    43|
+|4     |LUT5 |    62|
+|5     |LUT6 |    84|
+|6     |FDRE |    96|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.867 ; gain = 997.727 ; free physical = 435 ; free virtual = 106188
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 2735.867 ; gain = 902.891 ; free physical = 437 ; free virtual = 106190
+Synthesis Optimization Complete : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 2735.875 ; gain = 997.727 ; free physical = 437 ; free virtual = 106190
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2735.875 ; gain = 0.000 ; free physical = 437 ; free virtual = 106191
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k96_chi3/core_clock.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2791.895 ; gain = 0.000 ; free physical = 599 ; free virtual = 106358
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 270b72d
+INFO: [Common 17-83] Releasing license: Synthesis
+14 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:35 ; elapsed = 00:00:33 . Memory (MB): peak = 2791.930 ; gain = 1174.422 ; free physical = 598 ; free virtual = 106359
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2153.484; main = 2153.484; forked = 342.955
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3507.297; main = 2791.898; forked = 993.973
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 13 13:36:22 2026...

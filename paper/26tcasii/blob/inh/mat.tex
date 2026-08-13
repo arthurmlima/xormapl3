@@ -1,0 +1,440 @@
+% Preamble:
+% \usepackage{tikz}
+% \usepackage{cancel}
+% \usepackage{xcolor}
+
+% Usage: \XorBMatrix{8}
+\newcommand{\XorBMatrix}[1]{%
+\begingroup
+\pgfmathtruncatemacro{\K}{#1}%
+\pgfmathsetmacro{\Kminus}{\K-1}%
+
+\begin{tikzpicture}[
+  baseline=(current bounding box.center),
+  x=3.5em,
+  y=1.5em,
+  every node/.style={font=\small, inner sep=0pt, outer sep=0pt}
+]
+  % entries:
+  %   r=c   : printed + \cancel in red
+  %   r>c   : printed in white (below diagonal)
+  %   r<c   : normal
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\r=\c
+        \node at ({\c-1},{-(\r-1)}) {$\textcolor{red}{\cancel{b_{\r}\!\oplus\! b_{\c}}}$};
+      \else\ifnum\r>\c
+        \node at ({\c-1},{-(\r-1)}) {$\textcolor{white}{b_{\r}\!\oplus\! b_{\c}}$};
+      \else
+        \node at ({\c-1},{-(\r-1)}) {$b_{\r}\!\oplus\! b_{\c}$};
+      \fi\fi
+    }%
+  }%
+
+  %========================================================
+  % Aux diagonals:
+  %   - Define slope by border element center S and innermost element E
+  %   - Extend OUTSIDE by shifting the start along (+1,+1) (same line)
+  %========================================================
+  \pgfmathsetmacro{\BorderOut}{0.35} % <-- OUTSIDE extension in "cell units"
+  \def\LabelOff{6pt}                % label offset (TeX points)
+
+  \newcount\diaglab
+  \diaglab=1\relax
+
+  % -------------------------
+  % Starts on TOP border (border element center is S=(i,0))
+  % End E is the innermost element before main diagonal:
+  %   tend = ceil(i/2)-1,  E = (i-tend, -tend)
+  % Extend outside along (+1,+1): Sout = (i+BorderOut, 0+BorderOut)
+  % -------------------------
+  \foreach \i in {1,...,\Kminus}{%
+    \pgfmathtruncatemacro{\tend}{ceil(\i/2)-1}%
+    \pgfmathsetmacro{\xe}{\i-\tend}%
+    \pgfmathsetmacro{\ye}{-\tend}%
+    \pgfmathsetmacro{\xs}{\i+\BorderOut}%
+    \pgfmathsetmacro{\ys}{0+\BorderOut}%
+    \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+    \node[anchor=south, yshift=\LabelOff] at (\xs,\ys) {\scriptsize (\the\diaglab)};
+    \advance\diaglab by 1\relax
+  }%
+
+  % -------------------------
+  % Starts on RIGHT border (border element center is S=(K-1,-j))
+  % End E:
+  %   tend = ceil((K-1-j)/2)-1,  E=(K-1-tend, -j-tend)
+  % Extend outside along (+1,+1): Sout = (K-1+BorderOut, -j+BorderOut)
+  % -------------------------
+  \foreach \j in {1,...,\Kminus}{%
+    \pgfmathtruncatemacro{\tend}{ceil((\Kminus-\j)/2)-1}%
+    \pgfmathsetmacro{\xe}{\Kminus-\tend}%
+    \pgfmathsetmacro{\ye}{-\j-\tend}%
+    \pgfmathsetmacro{\xs}{\Kminus+\BorderOut}%
+    \pgfmathsetmacro{\ys}{-\j+\BorderOut}%
+    \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+    \node[anchor=west, xshift=\LabelOff] at (\xs,\ys) {\scriptsize (\the\diaglab)};
+    \advance\diaglab by 1\relax
+  }%
+
+\end{tikzpicture}%
+\endgroup
+}
+
+% Usage: \XorBMatrixBar{8}
+\newcommand{\XorBMatrixBar}[1]{%
+\begingroup
+\pgfmathtruncatemacro{\K}{#1}%
+
+\begin{tikzpicture}[
+  baseline=(current bounding box.center),
+  x=3em,
+  y=2em,
+  every node/.style={font=\small, inner sep=0pt, outer sep=0pt}
+]
+  % entries:
+  %   r=c : print and cancel in red
+  %   r>c : \overline{b_r} b_c
+  %   c>r : b_c \overline{b_r}
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\r=\c
+        \node at ({\c-1},{-(\r-1)}) {$\textcolor{red}{\cancel{b_{\r}b_{\c}}}$};
+      \else\ifnum\r>\c
+        \node at ({\c-1},{-(\r-1)}) {$\overline{b_{\r}}\,b_{\c}$};
+      \else
+        \node at ({\c-1},{-(\r-1)}) {$b_{\c}\,\overline{b_{\r}}$};
+      \fi\fi
+    }%
+  }%
+\end{tikzpicture}%
+\endgroup
+}
+
+\newcommand{\XorBPair}[1]{%
+\begingroup
+\pgfmathtruncatemacro{\K}{#1}%
+\pgfmathsetmacro{\Kminus}{\K-1}%
+\pgfmathsetmacro{\Sep}{(\Kminus)+0.5}% horizontal separation in "cell units"
+
+\begin{tikzpicture}[
+  baseline=(current bounding box.center),
+  every node/.style={font=\small, inner sep=0pt, outer sep=0pt}
+]
+
+%========================
+% LEFT MATRIX: Bar version
+%========================
+\begin{scope}[x=3em, y=1.5em]
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\r=\c
+        \node at ({\c-1},{-(\r-1)}) {\cancel{b_{\r}b_{\c}}};
+      \else\ifnum\r>\c
+        \node at ({\c-1},{-(\r-1)}) {$\overline{b_{\r}}\,b_{\c}$};
+      \else
+        \node at ({\c-1},{-(\r-1)}) {$b_{\c}\,\overline{b_{\r}}$};
+      \fi\fi
+    }%
+  }%
+\end{scope}
+
+%========================
+% RIGHT MATRIX: XOR + diagonals
+%========================
+\begin{scope}[shift={(\Sep,0)}, x=3.5em, y=1.5em]
+  % entries
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\r=\c
+        \node at ({\c-1},{-(\r-1)}) ;
+      \else\ifnum\r>\c
+        \node at ({\c-1},{-(\r-1)}) ;
+      \else
+        \node at ({\c-1},{-(\r-1)}) {$b_{\r}\!\oplus\! b_{\c}$};
+      \fi\fi
+    }%
+  }%
+
+  % Aux diagonals (same as your latest)
+\pgfmathsetmacro{\BorderOut}{0.35}
+\def\LabelOff{6pt}
+
+% TOP-start diagonals: labels 1..(K-1)
+\foreach \i [evaluate=\i as \lab using int(\i)] in {1,...,\Kminus}{%
+  \pgfmathtruncatemacro{\tend}{ceil(\i/2)-1}%
+  \pgfmathsetmacro{\xe}{\i-\tend}%
+  \pgfmathsetmacro{\ye}{-\tend}%
+  \pgfmathsetmacro{\xs}{\i+\BorderOut}%
+  \pgfmathsetmacro{\ys}{0+\BorderOut}%
+  \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+  \node[anchor=south, yshift=\LabelOff] at (\xs,\ys)
+    {\scriptsize (\pgfmathprintnumber{\lab})};
+}%
+
+% RIGHT-start diagonals: labels (K)..(2K-2)  [LAST ONE REMOVED]
+\foreach \j [evaluate=\j as \lab using int(\Kminus+\j)] in {1,...,\Kminus}{%
+  \ifnum\j<\Kminus % <-- skip the last one (j = K-1)
+    \pgfmathtruncatemacro{\tend}{ceil((\Kminus-\j)/2)-1}%
+    \pgfmathsetmacro{\xe}{\Kminus-\tend}%
+    \pgfmathsetmacro{\ye}{-\j-\tend}%
+    \pgfmathsetmacro{\xs}{\Kminus+\BorderOut}%
+    \pgfmathsetmacro{\ys}{-\j+\BorderOut}%
+    \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+    \node[anchor=west, xshift=\LabelOff] at (\xs,\ys)
+      {\scriptsize (\pgfmathprintnumber{\lab})};
+  \fi
+}%
+\end{scope}
+
+\end{tikzpicture}%
+\endgroup
+}
+
+\newcommand{\XorBPairGeneric}{%
+\begin{tikzpicture}[
+  baseline=(current bounding box.center),
+  every node/.style={font=\small, inner sep=0pt, outer sep=0pt}
+]
+%========================
+% LEFT MATRIX: Bar version
+%========================
+\begin{scope}[x=3.2em, y=1.6em]
+  % Row 1
+  \node at (0, 0) {$\cancel{b_{1}b_{1}}$};
+  \node at (1, 0) {$b_{2}\,\overline{b_{1}}$};
+  \node at (2, 0) {$\cdots$};
+  \node at (3, 0) {$b_{k}\,\overline{b_{1}}$};
+  % Row 2
+  \node at (0,-1) {$\overline{b_{2}}\,b_{1}$};
+  \node at (1,-1) {$\cancel{b_{2}b_{2}}$};
+  \node at (2,-1) {$\cdots$};
+  \node at (3,-1) {$b_{k}\,\overline{b_{2}}$};
+  % Vdots row
+  \node at (0,-2) {$\vdots$};
+  \node at (1,-2) {$\vdots$};
+  \node at (2,-2) {$\ddots$};
+  \node at (3,-2) {$\vdots$};
+  % Row k
+  \node at (0,-3) {$\overline{b_{k}}\,b_{1}$};
+  \node at (1,-3) {$\overline{b_{k}}\,b_{2}$};
+  \node at (2,-3) {$\cdots$};
+  \node at (3,-3) {$\cancel{b_{k}b_{k}}$};
+\end{scope}
+
+%========================
+% RIGHT MATRIX: XOR version
+%========================
+\begin{scope}[shift={(5.5,0)}, x=3.5em, y=1.6em]
+  % Row 1
+  \node at (0, 0) {$\textcolor{white}{\cancel{b_{1}\!\oplus\! b_{1}}}$};
+  \node at (1, 0) {$b_{1}\!\oplus\! b_{2}$};
+  \node at (2, 0) {$\cdots$};
+  \node at (3, 0) {$b_{1}\!\oplus\! b_{k}$};
+  % Row 2
+  \node at (0,-1) {$\textcolor{white}{b_{2}\!\oplus\! b_{1}}$};
+  \node at (1,-1) {$\textcolor{white}{\cancel{b_{2}\!\oplus\! b_{2}}}$};
+  \node at (2,-1) {$\cdots$};
+  \node at (3,-1) {$b_{2}\!\oplus\! b_{k}$};
+  % Vdots row
+  \node at (0,-2) {$\vdots$};
+  \node at (1,-2) {$\vdots$};
+  \node at (2,-2) {$\ddots$};
+  \node at (3,-2) {$\vdots$};
+  % Row k
+  \node at (0,-3) {$\textcolor{white}{b_{k}\!\oplus\! b_{1}}$};
+  \node at (1,-3) {$\textcolor{white}{b_{k}\!\oplus\! b_{2}}$};
+  \node at (2,-3) {$\cdots$};
+  \node at (3,-3) {$\textcolor{white}{\cancel{b_{k}\!\oplus\! b_{k}}}$};
+
+  % Diagonal labels
+  \def\BorderOut{0.35}
+  \def\LabelOff{6pt}
+  % Top diagonals: (1) and (2) then dots
+  \draw[line width=0.6pt] (1+\BorderOut, \BorderOut) -- (1, 0);
+  \node[anchor=south, yshift=\LabelOff] at (1+\BorderOut, \BorderOut) {\scriptsize (1)};
+
+  \draw[line width=0.6pt] (2+\BorderOut, \BorderOut) -- (1.5, -0.5);
+  \node[anchor=south, yshift=\LabelOff] at (2+\BorderOut, \BorderOut) {\scriptsize (2)};
+
+  \node[anchor=south, yshift=\LabelOff] at (3+\BorderOut, \BorderOut) {\scriptsize $\cdots$};
+
+  % Right-side diagonal: (k) then dots
+  \draw[line width=0.6pt] (3+\BorderOut, -1+\BorderOut) -- (3, -1);
+  \node[anchor=west, xshift=\LabelOff] at (3+\BorderOut, -1+\BorderOut) {\scriptsize ($k$)};
+
+  \node[anchor=west, xshift=\LabelOff] at (3+\BorderOut, -2+\BorderOut) {\scriptsize $\vdots$};
+\end{scope}
+\end{tikzpicture}%
+}
+% ----------------------------
+% Usage: \XorBMatrix{8}
+% Prints ONLY entries above diagonal (c>r), removes r=c and r>c entries
+% ----------------------------
+\newcommand{\XorBBPair}[1]{%
+\begingroup
+\pgfmathtruncatemacro{\K}{#1}%
+\pgfmathsetmacro{\Kminus}{\K-1}%
+\pgfmathsetmacro{\Sep}{(\Kminus)+1.5}% horizontal separation in "cell units"
+
+\begin{tikzpicture}[
+  baseline=(current bounding box.center),
+  every node/.style={font=\small, inner sep=0pt, outer sep=0pt}
+]
+
+%========================
+% LEFT MATRIX: Bar version
+%========================
+\begin{scope}[x=3.25em, y=1.1em]
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\r=\c
+        \node at ({\c-1},{-(\r-1)}) {$\textcolor{red}{\cancel{b_{\r}b_{\c}}}$};
+      \else\ifnum\r>\c
+        \node at ({\c-1},{-(\r-1)}) {$\overline{b_{\r}}\,b_{\c}$};
+      \else
+        \node at ({\c-1},{-(\r-1)}) {$b_{\c}\,\overline{b_{\r}}$};
+      \fi\fi
+    }%
+  }%
+\end{scope}
+
+%========================
+% RIGHT MATRIX: XOR + diagonals
+% (REMOVED: r=c and r>c entries; ONLY draw c>r)
+%========================
+\begin{scope}[shift={(\Sep,0)}, x=3.5em, y=1.5em]
+  % entries: ONLY above diagonal (c>r)
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\c>\r
+        \node at ({\c-1},{-(\r-1)}) {$b_{\r}\!\oplus\! b_{\c}$};
+      \fi
+    }%
+  }%
+
+  % Aux diagonals (same as your latest)
+  \pgfmathsetmacro{\BorderOut}{0.35}
+  \def\LabelOff{6pt}
+
+  % TOP-start diagonals: labels 1..(K-1)
+  \foreach \i [evaluate=\i as \lab using int(\i)] in {1,...,\Kminus}{%
+    \pgfmathtruncatemacro{\tend}{ceil(\i/2)-1}%
+    \pgfmathsetmacro{\xe}{\i-\tend}%
+    \pgfmathsetmacro{\ye}{-\tend}%
+    \pgfmathsetmacro{\xs}{\i+\BorderOut}%
+    \pgfmathsetmacro{\ys}{0+\BorderOut}%
+    \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+    \node[anchor=south, yshift=\LabelOff] at (\xs,\ys)
+      {\scriptsize (\pgfmathprintnumber{\lab})};
+  }%
+
+  % RIGHT-start diagonals: labels (K)..(2K-2)  [LAST ONE REMOVED]
+  \foreach \j [evaluate=\j as \lab using int(\Kminus+\j)] in {1,...,\Kminus}{%
+    \ifnum\j<\Kminus % skip the last one (j = K-1)
+      \pgfmathtruncatemacro{\tend}{ceil((\Kminus-\j)/2)-1}%
+      \pgfmathsetmacro{\xe}{\Kminus-\tend}%
+      \pgfmathsetmacro{\ye}{-\j-\tend}%
+      \pgfmathsetmacro{\xs}{\Kminus+\BorderOut}%
+      \pgfmathsetmacro{\ys}{-\j+\BorderOut}%
+      \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+      \node[anchor=west, xshift=\LabelOff] at (\xs,\ys)
+        {\scriptsize (\pgfmathprintnumber{\lab})};
+    \fi
+  }%
+\end{scope}
+
+\end{tikzpicture}%
+\endgroup
+}
+
+% Usage: \XorBPair{8}
+% The argument sets the rendered size, but the last index is displayed as k.
+
+\newcommand{\XorBBBPair}[1]{%
+\begingroup
+\pgfmathtruncatemacro{\K}{#1}%
+\pgfmathtruncatemacro{\Kminus}{\K-1}%
+\pgfmathsetmacro{\Sep}{(\Kminus)+1.5}%
+
+% Print the last visible index as k
+\newcommand{\BitIdx}[1]{%
+  \ifnum#1=\K
+    k%
+  \else
+    #1%
+  \fi
+}%
+
+\begin{tikzpicture}[
+  baseline=(current bounding box.center),
+  every node/.style={font=\small, inner sep=0pt, outer sep=0pt}
+]
+
+%========================
+% LEFT MATRIX: product array
+%========================
+\begin{scope}[x=3em, y=1.5em]
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\r=\c
+        \node at ({\c-1},{-(\r-1)}) {$\textcolor{red}{\cancel{b_{\BitIdx{\r}}b_{\BitIdx{\c}}}}$};
+      \else\ifnum\r>\c
+        \node at ({\c-1},{-(\r-1)}) {$\overline{b_{\BitIdx{\r}}}\,b_{\BitIdx{\c}}$};
+      \else
+        \node at ({\c-1},{-(\r-1)}) {$b_{\BitIdx{\c}}\,\overline{b_{\BitIdx{\r}}}$};
+      \fi\fi
+    }%
+  }%
+\end{scope}
+
+%========================
+% RIGHT MATRIX: XOR + anti-diagonals
+%========================
+\begin{scope}[shift={(\Sep,0)}, x=3.5em, y=1.5em]
+  % entries
+  \foreach \r in {1,...,\K}{%
+    \foreach \c in {1,...,\K}{%
+      \ifnum\r=\c
+        \node at ({\c-1},{-(\r-1)}) {$\textcolor{white}{\cancel{b_{\BitIdx{\r}}\!\oplus\! b_{\BitIdx{\c}}}}$};
+      \else\ifnum\r>\c
+        \node at ({\c-1},{-(\r-1)}) {$\textcolor{white}{b_{\BitIdx{\r}}\!\oplus\! b_{\BitIdx{\c}}}$};
+      \else
+        \node at ({\c-1},{-(\r-1)}) {$b_{\BitIdx{\r}}\!\oplus\! b_{\BitIdx{\c}}$};
+      \fi\fi
+    }%
+  }%
+
+  % Aux diagonals
+  \pgfmathsetmacro{\BorderOut}{0.35}
+  \def\LabelOff{6pt}
+
+  % TOP-start diagonals: labels 1..(K-1)
+  \foreach \i [evaluate=\i as \lab using int(\i)] in {1,...,\Kminus}{%
+    \pgfmathtruncatemacro{\tend}{ceil(\i/2)-1}%
+    \pgfmathsetmacro{\xe}{\i-\tend}%
+    \pgfmathsetmacro{\ye}{-\tend}%
+    \pgfmathsetmacro{\xs}{\i+\BorderOut}%
+    \pgfmathsetmacro{\ys}{0+\BorderOut}%
+    \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+    \node[anchor=south, yshift=\LabelOff] at (\xs,\ys)
+      {\scriptsize (\pgfmathprintnumber{\lab})};
+  }%
+
+  % RIGHT-start diagonals: labels (K)..(2K-2), last removed
+  \foreach \j [evaluate=\j as \lab using int(\Kminus+\j)] in {1,...,\Kminus}{%
+    \ifnum\j<\Kminus
+      \pgfmathtruncatemacro{\tend}{ceil((\Kminus-\j)/2)-1}%
+      \pgfmathsetmacro{\xe}{\Kminus-\tend}%
+      \pgfmathsetmacro{\ye}{-\j-\tend}%
+      \pgfmathsetmacro{\xs}{\Kminus+\BorderOut}%
+      \pgfmathsetmacro{\ys}{-\j+\BorderOut}%
+      \draw[line width=0.6pt] (\xs,\ys) -- (\xe,\ye);
+      \node[anchor=west, xshift=\LabelOff] at (\xs,\ys)
+        {\scriptsize (\pgfmathprintnumber{\lab})};
+    \fi
+  }%
+\end{scope}
+
+\end{tikzpicture}%
+\endgroup
+}

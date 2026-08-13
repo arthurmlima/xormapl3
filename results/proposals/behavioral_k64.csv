@@ -1,0 +1,10 @@
+Mode,K,Vectors,XSIM_Result,Interface
+baseline,64,128,PASS,state
+ranked_linear,64,128,PASS,state
+shear,64,128,PASS,state
+chi3,64,128,PASS,state
+chi,64,128,PASS,state
+nl_antidiag,64,128,PASS,state
+nlmap,64,128,PASS,state
+filter,64,128,PASS,registered_filter_two_steps
+nlctr,64,128,PASS,state_with_private_counter

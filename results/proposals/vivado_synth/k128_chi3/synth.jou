@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Aug 13 13:43:15 2026
+# Process ID         : 713534
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_chi3/vivado_tmp -journal /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_chi3/synth.jou -log /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_chi3/synth.log -source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -tclargs /home/arthur/xormapverilog/Matlab/generated/proposals/chi3/Ben_xormap_128_chi3.vhd Ben_xormap_128_chi3 /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_chi3 10 xc7z007sclg225-1
+# Log file           : /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_chi3/synth.log
+# Journal file       : /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_chi3/synth.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 4298.751 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 112887 MB
+#-----------------------------------------------------------
+source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -notrace

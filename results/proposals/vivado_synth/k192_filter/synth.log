@@ -1,0 +1,618 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Aug 13 13:55:13 2026
+# Process ID         : 727816
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/vivado_tmp -journal /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/synth.jou -log /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/synth.log -source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -tclargs /home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd Ben_xormap_192_filter /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter 10 xc7z007sclg225-1
+# Log file           : /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/synth.log
+# Journal file       : /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/synth.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 4299.539 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 104510 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -notrace
+Command: synth_design -top Ben_xormap_192_filter -part xc7z007sclg225-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg225-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 727907
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2222.973 ; gain = 484.188 ; free physical = 16057 ; free virtual = 103034
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Ben_xormap_192_filter' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:21]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_0' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28168]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_1' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28171]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_2' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28174]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_3' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28177]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_4' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28180]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_5' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28183]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_6' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28186]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_7' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28189]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_8' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28192]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_9' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28195]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_10' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28198]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_11' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28201]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_12' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28204]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_13' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28207]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_14' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28210]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_15' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28213]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_16' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28216]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_17' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28219]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_18' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28222]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_19' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28225]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_20' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28228]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_21' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28231]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_22' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28234]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_23' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28237]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_24' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28240]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_25' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28243]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_26' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28246]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_27' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28249]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_28' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28252]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_29' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28255]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_30' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28258]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_31' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28261]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_32' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28264]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_33' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28267]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_34' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28270]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_35' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28273]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_36' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28276]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_37' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28279]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_38' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28282]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_39' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28285]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_40' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28288]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_41' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28291]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_42' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28294]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_43' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28297]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_44' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28300]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_45' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28303]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_46' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28306]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_47' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28309]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_48' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28312]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_49' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28315]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_50' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28318]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_51' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28321]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_52' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28324]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_53' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28327]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_54' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28330]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_55' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28333]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_56' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28336]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_57' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28339]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_58' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28342]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_59' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28345]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_60' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28348]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_61' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28351]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_62' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28354]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_63' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28357]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_64' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28360]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_65' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28363]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_66' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28366]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_67' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28369]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_68' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28372]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_69' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28375]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_70' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28378]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_71' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28381]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_72' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28384]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_73' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28387]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_74' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28390]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_75' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28393]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_76' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28396]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_77' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28399]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_78' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28402]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_79' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28405]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_80' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28408]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_81' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28411]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_82' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28414]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_83' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28417]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_84' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28420]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_85' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28423]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_86' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28426]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_87' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28429]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_88' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28432]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_89' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28435]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_90' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28438]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_91' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28441]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_92' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28444]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_93' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28447]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_94' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28450]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_95' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28453]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_96' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28456]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_97' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28459]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_98' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28462]
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-113] binding component instance 'filter_lut_99' to cell 'LUT5' [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:28465]
+INFO: [Common 17-14] Message 'Synth 8-113' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+	Parameter INIT bound to: 32'b10010101011010100110101001101010 
+INFO: [Synth 8-256] done synthesizing module 'Ben_xormap_192_filter' (0#1) [/home/arthur/xormapverilog/Matlab/generated/proposals/filter/Ben_xormap_192_filter.vhd:21]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2630.363 ; gain = 891.578 ; free physical = 14008 ; free virtual = 101034
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2636.301 ; gain = 897.516 ; free physical = 13351 ; free virtual = 100380
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2636.301 ; gain = 897.516 ; free physical = 13350 ; free virtual = 100379
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.15 . Memory (MB): peak = 2636.301 ; gain = 0.000 ; free physical = 12927 ; free virtual = 99962
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/core_clock.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2730.133 ; gain = 0.000 ; free physical = 12193 ; free virtual = 99234
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2742.055 ; gain = 0.000 ; free physical = 12133 ; free virtual = 99175
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2742.055 ; gain = 1003.270 ; free physical = 9684 ; free virtual = 96758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg225-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2750.059 ; gain = 1011.273 ; free physical = 9684 ; free virtual = 96758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2750.059 ; gain = 1011.273 ; free physical = 9683 ; free virtual = 96756
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:32 ; elapsed = 00:00:32 . Memory (MB): peak = 2750.059 ; gain = 1011.273 ; free physical = 6547 ; free virtual = 93657
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   3 Input      1 Bit         XORs := 28    
+	  38 Input      1 Bit         XORs := 4     
+	   2 Input      1 Bit         XORs := 49    
+	  31 Input      1 Bit         XORs := 3     
+	   7 Input      1 Bit         XORs := 5     
+	  18 Input      1 Bit         XORs := 7     
+	  19 Input      1 Bit         XORs := 4     
+	  25 Input      1 Bit         XORs := 5     
+	   5 Input      1 Bit         XORs := 12    
+	  21 Input      1 Bit         XORs := 2     
+	  22 Input      1 Bit         XORs := 3     
+	  24 Input      1 Bit         XORs := 3     
+	  23 Input      1 Bit         XORs := 3     
+	  17 Input      1 Bit         XORs := 2     
+	  36 Input      1 Bit         XORs := 6     
+	  70 Input      1 Bit         XORs := 8     
+	  50 Input      1 Bit         XORs := 3     
+	  15 Input      1 Bit         XORs := 2     
+	  54 Input      1 Bit         XORs := 1     
+	  41 Input      1 Bit         XORs := 5     
+	   4 Input      1 Bit         XORs := 17    
+	  93 Input      1 Bit         XORs := 1     
+	  43 Input      1 Bit         XORs := 3     
+	  94 Input      1 Bit         XORs := 1     
+	  86 Input      1 Bit         XORs := 1     
+	  13 Input      1 Bit         XORs := 3     
+	   9 Input      1 Bit         XORs := 3     
+	  57 Input      1 Bit         XORs := 4     
+	   6 Input      1 Bit         XORs := 6     
+	  72 Input      1 Bit         XORs := 9     
+	  30 Input      1 Bit         XORs := 2     
+	   8 Input      1 Bit         XORs := 8     
+	  59 Input      1 Bit         XORs := 4     
+	  61 Input      1 Bit         XORs := 1     
+	  35 Input      1 Bit         XORs := 1     
+	  53 Input      1 Bit         XORs := 2     
+	 114 Input      1 Bit         XORs := 1     
+	  51 Input      1 Bit         XORs := 4     
+	  40 Input      1 Bit         XORs := 2     
+	  10 Input      1 Bit         XORs := 2     
+	  34 Input      1 Bit         XORs := 3     
+	  42 Input      1 Bit         XORs := 4     
+	  48 Input      1 Bit         XORs := 3     
+	  52 Input      1 Bit         XORs := 3     
+	  29 Input      1 Bit         XORs := 2     
+	  28 Input      1 Bit         XORs := 4     
+	  37 Input      1 Bit         XORs := 1     
+	  45 Input      1 Bit         XORs := 1     
+	  27 Input      1 Bit         XORs := 1     
+	  16 Input      1 Bit         XORs := 4     
+	  78 Input      1 Bit         XORs := 3     
+	  20 Input      1 Bit         XORs := 2     
+	  32 Input      1 Bit         XORs := 2     
+	  26 Input      1 Bit         XORs := 2     
+	  33 Input      1 Bit         XORs := 2     
+	  14 Input      1 Bit         XORs := 2     
+	  46 Input      1 Bit         XORs := 2     
+	  44 Input      1 Bit         XORs := 2     
+	  56 Input      1 Bit         XORs := 1     
+	  58 Input      1 Bit         XORs := 6     
+	  11 Input      1 Bit         XORs := 4     
+	  60 Input      1 Bit         XORs := 1     
+	  62 Input      1 Bit         XORs := 5     
+	 102 Input      1 Bit         XORs := 1     
+	  64 Input      1 Bit         XORs := 8     
+	  69 Input      1 Bit         XORs := 5     
+	 118 Input      1 Bit         XORs := 1     
+	  79 Input      1 Bit         XORs := 4     
+	  82 Input      1 Bit         XORs := 1     
+	  85 Input      1 Bit         XORs := 1     
+	  81 Input      1 Bit         XORs := 2     
+	 129 Input      1 Bit         XORs := 3     
+	  77 Input      1 Bit         XORs := 2     
+	  76 Input      1 Bit         XORs := 1     
+	  75 Input      1 Bit         XORs := 1     
+	  39 Input      1 Bit         XORs := 1     
+	  74 Input      1 Bit         XORs := 1     
+	  68 Input      1 Bit         XORs := 10    
+	  73 Input      1 Bit         XORs := 1     
+	 127 Input      1 Bit         XORs := 1     
+	  71 Input      1 Bit         XORs := 5     
+	  67 Input      1 Bit         XORs := 5     
+	  66 Input      1 Bit         XORs := 5     
+	 148 Input      1 Bit         XORs := 1     
+	 147 Input      1 Bit         XORs := 1     
+	 146 Input      1 Bit         XORs := 1     
+	  65 Input      1 Bit         XORs := 4     
+	  63 Input      1 Bit         XORs := 9     
+	 123 Input      1 Bit         XORs := 1     
+	 121 Input      1 Bit         XORs := 1     
+	 122 Input      1 Bit         XORs := 1     
+	  89 Input      1 Bit         XORs := 2     
+	 107 Input      1 Bit         XORs := 1     
+	  83 Input      1 Bit         XORs := 1     
+	  96 Input      1 Bit         XORs := 1     
+	  12 Input      1 Bit         XORs := 1     
++---Registers : 
+	              192 Bit    Registers := 1     
++---Muxes : 
+	   2 Input  192 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:43 ; elapsed = 00:00:49 . Memory (MB): peak = 2754.145 ; gain = 1015.359 ; free physical = 3316 ; free virtual = 90510
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+Reading /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/vivado_tmp/.Xil_arthur/Vivado-727816-arthur-Precision-5820-Tower-X-Series/realtime/Ben_xormap_192_filter_synth.xdc
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:16 ; elapsed = 00:00:58 . Memory (MB): peak = 2758.062 ; gain = 1019.277 ; free physical = 911 ; free virtual = 88139
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:25 ; elapsed = 00:01:07 . Memory (MB): peak = 2765.145 ; gain = 1026.359 ; free physical = 7860 ; free virtual = 94843
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:25 ; elapsed = 00:01:08 . Memory (MB): peak = 2765.145 ; gain = 1026.359 ; free physical = 7789 ; free virtual = 94776
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2851.957 ; gain = 1113.172 ; free physical = 6350 ; free virtual = 93356
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2851.957 ; gain = 1113.172 ; free physical = 6341 ; free virtual = 93347
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2851.957 ; gain = 1113.172 ; free physical = 6334 ; free virtual = 93340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2851.957 ; gain = 1113.172 ; free physical = 6334 ; free virtual = 93340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2851.957 ; gain = 1113.172 ; free physical = 6285 ; free virtual = 93292
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2851.957 ; gain = 1113.172 ; free physical = 6285 ; free virtual = 93292
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |    36|
+|2     |LUT3 |    32|
+|3     |LUT4 |   106|
+|4     |LUT5 |   290|
+|5     |LUT6 |   168|
+|6     |FDRE |   383|
+|7     |FDSE |     1|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2851.957 ; gain = 1113.172 ; free physical = 6285 ; free virtual = 93291
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:26 ; elapsed = 00:01:10 . Memory (MB): peak = 2855.871 ; gain = 1011.332 ; free physical = 11076 ; free virtual = 98084
+Synthesis Optimization Complete : Time (s): cpu = 00:01:30 ; elapsed = 00:01:13 . Memory (MB): peak = 2855.871 ; gain = 1117.086 ; free physical = 11076 ; free virtual = 98084
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2855.871 ; gain = 0.000 ; free physical = 11083 ; free virtual = 98091
+WARNING: [Netlist 29-101] Netlist 'Ben_xormap_192_filter' is not ideal for floorplanning, since the cellview 'Ben_xormap_192_filter' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k192_filter/core_clock.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2909.887 ; gain = 0.000 ; free physical = 11087 ; free virtual = 98101
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 76e56476
+INFO: [Common 17-83] Releasing license: Synthesis
+115 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:36 ; elapsed = 00:01:19 . Memory (MB): peak = 2909.922 ; gain = 1333.582 ; free physical = 11086 ; free virtual = 98101
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 7240.684; main = 1776.804; forked = 5646.800
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 16715.855; main = 2909.891; forked = 13961.707
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 13 13:56:41 2026...

@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Aug 12 20:24:22 2026
+# Process ID         : 303126
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/vivado_arty_s7/k64_chi3/vivado_tmp -journal /home/arthur/xormapverilog/results/vivado_arty_s7/k64_chi3/route.jou -log /home/arthur/xormapverilog/results/vivado_arty_s7/k64_chi3/route.log -source /home/arthur/xormapverilog/vivado/route_core.tcl -tclargs /home/arthur/xormapverilog/Matlab/generated/Ben_xormap_64_chi3.vhd Ben_xormap_64_chi3 /home/arthur/xormapverilog/results/vivado_arty_s7/k64_chi3 10 xc7s25csga324-1
+# Log file           : /home/arthur/xormapverilog/results/vivado_arty_s7/k64_chi3/route.log
+# Journal file       : /home/arthur/xormapverilog/results/vivado_arty_s7/k64_chi3/route.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 1882.768 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 114387 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /home/arthur/xormapverilog/vivado/route_core.tcl -notrace
+Command: synth_design -top Ben_xormap_64_chi3 -part xc7s25csga324-1 -mode out_of_context
+WARNING: [Device 21-436] No parts matched 'xc7s25csga324-1'
+0 Infos, 1 Warnings, 0 Critical Warnings and 1 Errors encountered.
+synth_design failed
+ERROR: [Common 17-162] Invalid option value specified for '-part'.
+INFO: [Common 17-206] Exiting Vivado at Wed Aug 12 20:24:25 2026...

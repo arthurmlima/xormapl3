@@ -1,0 +1,58 @@
+\documentclass[11pt,hidelinks]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage[top=2cm, bottom=2.2cm, left=2.2cm, right=2.2cm]{geometry}
+\usepackage{hyperref}
+\usepackage{amsmath,amsthm,amsfonts}
+\usepackage{amssymb}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage{fancyhdr,lastpage}
+\usepackage[backend=biber,sorting=ynt]{biblatex}
+% Define date in European format
+\def \today{\number \day \space \ifcase \month \or
+    January \or February \or March \or April \or May \or June \or
+    July \or August \or September \or October \or November \or December \fi
+    \space \number \year}
+\setlength{\parskip}{0.15\baselineskip}
+\setlength{\parindent}{0cm}
+\definecolor{olivegreen}{rgb}{0.0, 0.5, 0.0}
+\pagestyle{fancy}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhf{}
+\lfoot{} \rfoot{ \hfill \small \thepage/\pageref{lastpage}} \cfoot{} \chead{}
+\begin{document}
+    \noindent
+    %\includegraphics[width=0.4\linewidth]{logo_ppmec_texto.png} \hfill
+   % \includegraphics[scale = 0.10]{macro_logo.pdf}
+    \hrule
+    \begin{flushright}
+        \begin{minipage}{5cm}
+           Arthur M. Lima\\
+            \scriptsize 
+            Hamilton Institute\\
+            Maynooth University \\
+            Maynooth, Ireland \\
+            (e): \href{mailto:arthur.lima.2027@mumail.ie}{arthur.lima.2027@mumail.ie} \\
+        \end{minipage}
+    \end{flushright}
+    
+\vspace{0.1cm}
+\begin{flushright}
+    \today
+\end{flushright}
+Dear Prof. Edoardo Bonizzoni,\\
+Editor-in-Chief, \textit{IEEE Transactions on Circuits and Systems II: Express Briefs}\\
+
+We are submitting our manuscript entitled ``\textit{Design of an Efficient High-Performance Low-Power PRNG from a Combinational Cross-Complement Product Array}'' for consideration as an Express Brief in \textit{IEEE Transactions on Circuits and Systems II}.
+
+The brief introduces a purely combinational PRNG derived from an algebraic reformulation of the discrete logistic map. By mapping the system into a cross-complement product array and reducing each Anti-Diagonal strictly modulo~2, both multiplication and carry propagation are eliminated at the algebraic level, yielding a Boolean realisation that differs fundamentally from prior multiplierless chaos-based designs, which remove arithmetic units only at the implementation level. The resulting architecture is multiplier- and DSP-free, with LUT count scaling near-linearly with bus width, passes the complete NIST~800-22 suite without post-processing from 64 to 256~bits, and achieves 27.8~Gbps at approximately 1~pJ/bit at 256-bit width, the lowest energy among the compared designs.
+
+We believe this work aligns well with the scope of TCAS-II, combining a compact algebraic formulation with measured FPGA results on a Xilinx Zynq-7007S device. The manuscript is original, has not been published previously, and is not under consideration elsewhere.
+
+Best regards, \\
+Arthur Mendes Lima, on behalf of all authors.
+\noindent
+\label{lastpage}
+\end{document}

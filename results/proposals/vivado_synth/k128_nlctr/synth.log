@@ -1,0 +1,639 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Aug 13 13:48:49 2026
+# Process ID         : 719134
+# Current directory  : /home/arthur/xormapverilog
+# Command line       : vivado -mode batch -notrace -tempDir /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/vivado_tmp -journal /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/synth.jou -log /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/synth.log -source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -tclargs /home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd Ben_xormap_128_nlctr /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr 10 xc7z007sclg225-1
+# Log file           : /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/synth.log
+# Journal file       : /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/synth.jou
+# Running On         : arthur-Precision-5820-Tower-X-Series
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
+# CPU Frequency      : 4299.997 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 67120 MB
+# Swap memory        : 64999 MB
+# Total Virtual      : 132119 MB
+# Available Virtual  : 104588 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source /home/arthur/xormapverilog/vivado/synth_proposal.tcl -notrace
+Command: synth_design -top Ben_xormap_128_nlctr -part xc7z007sclg225-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg225-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 719259
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2224.680 ; gain = 486.562 ; free physical = 17765 ; free virtual = 105054
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Ben_xormap_128_nlctr' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:21]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_0' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12522]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_1' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12525]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_2' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12528]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_3' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12531]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_4' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12534]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_5' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12537]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_6' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12540]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_7' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12543]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_8' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12546]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_9' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12549]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_10' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12552]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_11' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12555]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_12' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12558]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_13' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12561]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_14' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12564]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_15' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12567]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_16' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12570]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_17' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12573]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_18' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12576]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_19' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12579]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_20' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12582]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_21' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12585]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_22' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12588]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_23' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12591]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_24' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12594]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_25' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12597]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_26' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12600]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_27' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12603]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_28' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12606]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_29' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12609]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_30' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12612]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_31' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12615]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_32' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12618]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_33' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12621]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_34' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12624]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_35' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12627]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_36' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12630]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_37' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12633]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_38' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12636]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_39' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12639]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_40' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12642]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_41' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12645]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_42' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12648]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_43' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12651]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_44' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12654]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_45' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12657]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_46' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12660]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_47' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12663]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_48' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12666]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_49' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12669]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_50' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12672]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_51' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12675]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_52' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12678]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_53' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12681]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_54' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12684]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_55' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12687]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_56' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12690]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_57' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12693]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_58' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12696]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_59' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12699]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_60' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12702]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_61' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12705]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_62' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12708]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_63' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12711]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_64' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12714]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_65' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12717]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_66' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12720]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_67' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12723]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_68' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12726]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_69' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12729]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_70' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12732]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_71' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12735]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_72' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12738]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_73' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12741]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_74' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12744]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_75' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12747]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_76' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12750]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_77' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12753]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_78' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12756]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_79' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12759]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_80' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12762]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_81' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12765]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_82' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12768]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_83' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12771]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_84' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12774]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_85' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12777]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_86' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12780]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_87' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12783]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_88' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12786]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_89' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12789]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_90' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12792]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_91' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12795]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_92' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12798]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_93' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12801]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_94' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12804]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_95' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12807]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_96' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12810]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_97' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12813]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_98' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12816]
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-113] binding component instance 'nl1_lut_99' to cell 'LUT6' [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:12819]
+INFO: [Common 17-14] Message 'Synth 8-113' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+	Parameter INIT bound to: 64'b1010011010010101011001100101010110010110101010011010100101011010 
+INFO: [Synth 8-256] done synthesizing module 'Ben_xormap_128_nlctr' (0#1) [/home/arthur/xormapverilog/Matlab/generated/proposals/nlctr/Ben_xormap_128_nlctr.vhd:21]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2458.219 ; gain = 720.102 ; free physical = 17552 ; free virtual = 104873
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2464.156 ; gain = 726.039 ; free physical = 17491 ; free virtual = 104814
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2464.156 ; gain = 726.039 ; free physical = 17491 ; free virtual = 104814
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2467.125 ; gain = 0.000 ; free physical = 17490 ; free virtual = 104815
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/core_clock.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2562.895 ; gain = 0.000 ; free physical = 17332 ; free virtual = 104662
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2574.816 ; gain = 0.000 ; free physical = 17329 ; free virtual = 104659
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2574.816 ; gain = 836.699 ; free physical = 15230 ; free virtual = 102592
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg225-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2582.820 ; gain = 844.703 ; free physical = 15222 ; free virtual = 102584
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2582.820 ; gain = 844.703 ; free physical = 15227 ; free virtual = 102589
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 2582.820 ; gain = 844.703 ; free physical = 14337 ; free virtual = 101713
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   4 Input      1 Bit         XORs := 12    
+	   2 Input      1 Bit         XORs := 108   
+	  14 Input      1 Bit         XORs := 3     
+	  12 Input      1 Bit         XORs := 1     
+	  22 Input      1 Bit         XORs := 3     
+	   3 Input      1 Bit         XORs := 35    
+	  16 Input      1 Bit         XORs := 3     
+	  18 Input      1 Bit         XORs := 5     
+	  24 Input      1 Bit         XORs := 2     
+	  11 Input      1 Bit         XORs := 4     
+	  20 Input      1 Bit         XORs := 3     
+	  21 Input      1 Bit         XORs := 5     
+	  37 Input      1 Bit         XORs := 6     
+	  15 Input      1 Bit         XORs := 1     
+	  51 Input      1 Bit         XORs := 1     
+	  56 Input      1 Bit         XORs := 1     
+	  27 Input      1 Bit         XORs := 3     
+	  40 Input      1 Bit         XORs := 8     
+	  42 Input      1 Bit         XORs := 7     
+	  46 Input      1 Bit         XORs := 5     
+	  48 Input      1 Bit         XORs := 3     
+	   6 Input      1 Bit         XORs := 4     
+	  29 Input      1 Bit         XORs := 4     
+	   8 Input      1 Bit         XORs := 2     
+	  41 Input      1 Bit         XORs := 4     
+	  23 Input      1 Bit         XORs := 2     
+	   7 Input      1 Bit         XORs := 2     
+	  26 Input      1 Bit         XORs := 3     
+	  34 Input      1 Bit         XORs := 2     
+	  19 Input      1 Bit         XORs := 1     
+	  28 Input      1 Bit         XORs := 1     
+	  50 Input      1 Bit         XORs := 1     
+	  58 Input      1 Bit         XORs := 1     
+	  17 Input      1 Bit         XORs := 3     
+	  66 Input      1 Bit         XORs := 1     
+	  67 Input      1 Bit         XORs := 1     
+	  78 Input      1 Bit         XORs := 1     
+	  43 Input      1 Bit         XORs := 7     
+	  93 Input      1 Bit         XORs := 1     
+	  13 Input      1 Bit         XORs := 1     
+	  45 Input      1 Bit         XORs := 4     
+	  92 Input      1 Bit         XORs := 1     
+	  47 Input      1 Bit         XORs := 3     
+	  25 Input      1 Bit         XORs := 14    
+	 113 Input      1 Bit         XORs := 1     
+	   9 Input      1 Bit         XORs := 2     
+	   5 Input      1 Bit         XORs := 1     
+	  49 Input      1 Bit         XORs := 2     
+	 120 Input      1 Bit         XORs := 1     
+	  52 Input      1 Bit         XORs := 1     
+	  44 Input      1 Bit         XORs := 4     
+	  63 Input      1 Bit         XORs := 1     
+	  39 Input      1 Bit         XORs := 7     
+	  10 Input      1 Bit         XORs := 1     
+	  38 Input      1 Bit         XORs := 3     
+	  36 Input      1 Bit         XORs := 5     
+	  35 Input      1 Bit         XORs := 1     
+	  32 Input      1 Bit         XORs := 3     
+	  31 Input      1 Bit         XORs := 1     
++---Registers : 
+	               64 Bit    Registers := 1     
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:35 . Memory (MB): peak = 2586.906 ; gain = 848.789 ; free physical = 4506 ; free virtual = 91965
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+Reading /home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/vivado_tmp/.Xil_arthur/Vivado-719134-arthur-Precision-5820-Tower-X-Series/realtime/Ben_xormap_128_nlctr_synth.xdc
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:58 ; elapsed = 00:00:43 . Memory (MB): peak = 2590.824 ; gain = 852.707 ; free physical = 1651 ; free virtual = 89132
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:01 ; elapsed = 00:00:46 . Memory (MB): peak = 2620.938 ; gain = 882.820 ; free physical = 867 ; free virtual = 88077
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:02 ; elapsed = 00:00:47 . Memory (MB): peak = 2620.938 ; gain = 882.820 ; free physical = 831 ; free virtual = 88042
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:06 ; elapsed = 00:00:50 . Memory (MB): peak = 2741.750 ; gain = 1003.633 ; free physical = 975 ; free virtual = 87920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:06 ; elapsed = 00:00:50 . Memory (MB): peak = 2741.750 ; gain = 1003.633 ; free physical = 976 ; free virtual = 87921
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:06 ; elapsed = 00:00:50 . Memory (MB): peak = 2741.750 ; gain = 1003.633 ; free physical = 975 ; free virtual = 87920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:06 ; elapsed = 00:00:50 . Memory (MB): peak = 2741.750 ; gain = 1003.633 ; free physical = 974 ; free virtual = 87919
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:06 ; elapsed = 00:00:51 . Memory (MB): peak = 2741.750 ; gain = 1003.633 ; free physical = 940 ; free virtual = 87885
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:06 ; elapsed = 00:00:51 . Memory (MB): peak = 2741.750 ; gain = 1003.633 ; free physical = 937 ; free virtual = 87882
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |    18|
+|2     |LUT3 |    85|
+|3     |LUT4 |   112|
+|4     |LUT5 |    67|
+|5     |LUT6 |   332|
+|6     |FDRE |   191|
+|7     |FDSE |     1|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:06 ; elapsed = 00:00:51 . Memory (MB): peak = 2741.750 ; gain = 1003.633 ; free physical = 934 ; free virtual = 87879
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:03 ; elapsed = 00:00:50 . Memory (MB): peak = 2745.664 ; gain = 896.887 ; free physical = 5927 ; free virtual = 92880
+Synthesis Optimization Complete : Time (s): cpu = 00:01:06 ; elapsed = 00:00:53 . Memory (MB): peak = 2745.664 ; gain = 1007.547 ; free physical = 5929 ; free virtual = 92882
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2745.664 ; gain = 0.000 ; free physical = 5928 ; free virtual = 92881
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/core_clock.xdc]
+Finished Parsing XDC File [/home/arthur/xormapverilog/results/proposals/vivado_synth/k128_nlctr/core_clock.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2789.773 ; gain = 0.000 ; free physical = 5887 ; free virtual = 92847
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 7f9e0bca
+INFO: [Common 17-83] Releasing license: Synthesis
+115 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:11 ; elapsed = 00:00:58 . Memory (MB): peak = 2789.809 ; gain = 1175.324 ; free physical = 5884 ; free virtual = 92846
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 7000.925; main = 1625.570; forked = 5572.622
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 16421.547; main = 2789.777; forked = 13842.641
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2821.773 ; gain = 31.965 ; free physical = 8050 ; free virtual = 95039
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 13 13:49:59 2026...

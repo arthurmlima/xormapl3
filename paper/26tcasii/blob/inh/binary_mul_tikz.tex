@@ -1,0 +1,135 @@
+% Binary multiplication TikZ helper (font matched to IEEEtran normalsize)
+% Usage: \BinaryMulTikZ{<k>}
+%
+% Controls:
+%   \def\PPStartOffset{2.3}   % partial-products start baseline: y = -PPStartOffset - r
+%   \def\XorStartOffset{3.8}  % XOR block start baseline:        y = -XorStartOffset - N
+%
+% Matrix-bracket controls for the XOR block (NEW):
+%   \def\XorMatrixLabel{$M$}   % label placed at lower-right of the bracketed block
+%   \def\BracketOut{0.28}      % horizontal "arm" length (how far bracket sticks out)
+%   \def\BracketPadTop{0.55}   % extra height above the top XOR row
+%   \def\BracketPadBot{0.10}   % extra depth below the lowest XOR row
+
+\newcommand{\BinaryMulTikZ}[1]{%
+  \begin{tikzpicture}[
+    x=2.8em,
+    y=1.2em,
+    every node/.style={anchor=base,font=\fontsize{8}{10.8}\selectfont,inner sep=0pt,outer sep=0pt},
+    line width=0.5pt
+  ]
+    \pgfmathtruncatemacro{\N}{#1-1}%
+    \newcount\colrow
+
+    % -----------------------------
+    % Parameters (tweak once)
+    % -----------------------------
+    \pgfmathsetmacro{\GapAfterPP}{0.35}   % gap below partial-products line
+    \pgfmathsetmacro{\GapAfterXOR}{0.35}  % gap below XOR block line
+
+    % >>> Continuous spacing controls (REAL values allowed)
+    \def\PPStartOffset{2.3}   % was effectively 2.0 before (via -2-\r)
+    \def\XorStartOffset{3.8}  % between 3 and 4 works
+
+    % -----------------------------
+    % XOR block as MATRIX: bracket style controls (REAL values)
+    % -----------------------------
+    \def\XorMatrixLabel{$M_{r,8}$}
+    %\def\XorMatrixLabel{$M$}  % matrix index label
+    \def\BracketOut{0.1}     % horizontal arm length of [ ]
+    \def\BracketPadTop{0.75}  % padding above top
+    \def\BracketPadBot{0.60}  % padding below bottom
+
+    % -----------------------------
+    % ONLY TWO vertical boundaries (used to anchor the matrix brackets)
+    % -----------------------------
+    \pgfmathtruncatemacro{\FirstXorCol}{3} % column where b1⊕b2 appears (i+k=3)
+    \def\XorVLineWidth{0.9pt}              % <-- WITH UNITS
+
+    % Top row: b_0...b_N
+    \foreach \i in {0,...,\N}{%
+      \node at (\i,0) {$b_{\i}$};
+    }
+
+    % Second row: × b_0, \overline{b_1}...\overline{b_N}
+    \node at (-0.5,-0.5) {$\times$};
+    \foreach \i in {0,...,\N}{%
+      \ifnum\i=0
+        \node at (\i,-0.9) {$b_{0}$};
+      \else
+        \node at (\i,-0.9) {$\overline{b_{\i}}$};
+      \fi
+    }
+
+    % underline under multiplicand row
+    \pgfmathsetmacro{\Ytopline}{-1.2}
+    \draw (-0.5,\Ytopline) -- (+0.5+\N,\Ytopline);
+
+    % ------------------------------------------------------------
+    % Partial products with crosses
+    %   y = -PPStartOffset - r
+    % ------------------------------------------------------------
+    \foreach \r in {0,...,\N}{%
+      \pgfmathtruncatemacro{\k}{\N-\r}%
+      \pgfmathsetmacro{\y}{-\PPStartOffset-\r}%
+      \foreach \i in {0,...,\N}{%
+        \pgfmathtruncatemacro{\x}{\i+\k-\N}%
+        \ifnum\k=0
+          \node (p-\i-\k) at (\x,\y) {$b_{\i}\,b_{0}$};
+        \else
+          \node (p-\i-\k) at (\x,\y) {$b_{\i}\,\overline{b_{\k}}$};
+        \fi
+        \ifnum\i=\k
+          \draw (p-\i-\k.south west) -- (p-\i-\k.north east);
+        \else\ifnum\i=0
+          \draw (p-\i-\k.south west) -- (p-\i-\k.north east);
+        \else\ifnum\k=0
+          \draw (p-\i-\k.south west) -- (p-\i-\k.north east);
+        \fi\fi\fi
+      }%
+    }%
+
+    % Bottom line AFTER partial products
+    \pgfmathsetmacro{\YppLast}{-\PPStartOffset-\N}
+    \pgfmathsetmacro{\YppLine}{\YppLast-\GapAfterPP}
+    \draw (-0.5-\N,\YppLine) -- (+0.5+\N,\YppLine);
+
+    % XOR per column, EXCLUDING b_0
+    \pgfmathtruncatemacro{\Jmax}{2*\N}%
+
+    % XOR start baseline
+    \pgfmathsetmacro{\Ystart}{-\XorStartOffset-\N}
+
+    % ----- track the TRUE maximum number of XOR rows actually placed
+    \newcount\XORmaxrows
+    \XORmaxrows=0\relax
+
+    \foreach \col in {0,...,\Jmax}{%
+      \pgfmathtruncatemacro{\xcol}{\col-\N}%
+      \colrow=0\relax
+
+      \foreach \i in {1,...,\N}{%
+        \foreach \k in {1,...,\N}{%
+          \ifnum\i<\k\relax
+            \pgfmathtruncatemacro{\sum}{\i+\k}%
+            \ifnum\sum=\col\relax
+              \pgfmathsetmacro{\ypos}{\Ystart - \the\colrow}
+              \node at (\xcol,\ypos) {$b_{\i}\!\oplus\!b_{\k}$};
+              \global\advance\colrow by 1\relax
+            \fi
+          \fi
+        }%
+      }%
+
+      \ifnum\colrow>\XORmaxrows
+       \global\XORmaxrows=\colrow\relax
+      \fi
+
+      \ifnum\colrow=0
+       \node at (\xcol,\Ystart) {$0$};
+      \fi
+    }%
+
+    
+  \end{tikzpicture}%
+}

@@ -1,0 +1,23 @@
+\begin{tikzpicture}[
+    font=\normalsize,
+    >=Latex,
+    block/.style={draw, rounded corners=1.5pt, align=center,
+                  minimum height=1.12cm, inner xsep=2pt},
+    bus/.style={-Latex, line width=0.75pt},
+    tap/.style={-Latex, line width=0.55pt, dashed}
+]
+\node[block, minimum width=1.08cm] (state) at (0,0) {state\\register\\$\mathbf b_n$};
+\node[block, minimum width=1.65cm] (anti) at (2.00,0) {anti-diagonal\\network\\$\mathcal W_k$};
+\node[block, minimum width=1.45cm] (rank) at (4.27,0) {minimum\\rank\\completion};
+\node[block, minimum width=1.12cm] (chi) at (6.13,0) {central\\$\chi_3$};
+
+\draw[bus] (state) -- node[above] {$\mathbf b_n$} (anti);
+\draw[bus] (anti) -- node[above] {$\mathbf y_n$} (rank);
+\draw[bus] (rank) -- node[above] {$\mathbf u_n$} (chi);
+\draw[bus] (chi.east) -- ++(0.50,0) node[right] {$\mathbf v_n$};
+
+\draw[bus] (chi.south) -- (6.13,-1.28) -- node[below] {$\mathbf b_{n+1}=\mathbf v_n$}
+           (-0.62,-1.28) -- (-0.62,0) -- (state.west);
+
+\draw[tap] (state.north) -- ++(0,0.63) -- node[above] {$d_k$ raw taps} (rank.north);
+\end{tikzpicture}

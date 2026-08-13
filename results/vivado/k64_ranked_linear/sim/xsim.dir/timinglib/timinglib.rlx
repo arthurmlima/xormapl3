@@ -1,0 +1,6 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/arthur/xormapverilog/results/vivado/k64_ranked_linear/post_timesim.v,1786556341,verilog,,/home/arthur/xormapverilog/vivado/tb_post.v,,glbl;xormap_post,,,,PERIOD_PS=10000;XORMAP_K=64,,,,
+/home/arthur/xormapverilog/vivado/tb_post.v,1786555813,verilog,,,,tb_post,,,,PERIOD_PS=10000;XORMAP_K=64,,,,

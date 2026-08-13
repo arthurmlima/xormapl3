@@ -1,0 +1,10 @@
+the code Matlab/Genvhd_xormap.m generates a hardware module that is being studied in the paper. 
+
+Discussing with some AI models the issue arises due the system not being "Chaotic" that is simply a GF(2)-linear. 
+
+So I would like for you to exploit some most interesting and minimal interference manner of making nonlinear chaotic structure that will incur in the least amount of energy consumption and overhead. 
+* important notice is that the structure up until the ANTIDIAGONAL MUST NOT BE CHANGED. that is a very elegant structure that provides free-diffusion. 
+
+Your suggestions must be implemented in matlab script, executed and synth/impl to a vivado system to get power and resource consumption. 
+
+the vivado is available in the system as for the matlab

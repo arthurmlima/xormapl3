@@ -1,0 +1,1 @@
+--debug "typical" --nolog -s "behavior_sim" "work.tb_behavior" 

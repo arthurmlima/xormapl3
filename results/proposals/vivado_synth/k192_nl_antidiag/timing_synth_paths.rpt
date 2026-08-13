@@ -1,0 +1,627 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Thu Aug 13 13:56:58 2026
+| Host         : arthur-Precision-5820-Tower-X-Series running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_timing -delay_type max -max_paths 10 -file /home/arthur/xormapverilog/results/proposals/vivado_synth/k192_nl_antidiag/timing_synth_paths.rpt
+| Design       : Ben_xormap_192_nl_antidiag
+| Device       : 7z007s-clg225
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.737ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[102]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        8.241ns  (logic 1.675ns (20.325%)  route 6.566ns (79.675%))
+  Logic Levels:           8  (LUT3=3 LUT4=1 LUT5=1 LUT6=3)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.968     5.853    tri_l1_b93_i_2_n_0
+                         LUT5 (Prop_lut5_I1_O)        0.124     5.977 r  tri_l1_b100_i_2/O
+                         net (fo=2, unplaced)         0.460     6.437    tri_l1_b100_i_2_n_0
+                         LUT6 (Prop_lut6_I2_O)        0.124     6.561 r  tri_l1_b100_i_1/O
+                         net (fo=3, unplaced)         0.920     7.481    I2263_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.605 r  tri_l1_b102/O
+                         net (fo=3, unplaced)         0.920     8.525    x_nl1_102
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.649 r  tri_l2_b102/O
+                         net (fo=1, unplaced)         0.449     9.098    tri_l2_b102_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.116     9.214 r  x_reg[102]_i_1/O
+                         net (fo=1, unplaced)         0.000     9.214    x_reg[102]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[102]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[102]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[102]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -9.214    
+  -------------------------------------------------------------------
+                         slack                                  1.737    
+
+Slack (MET) :             1.737ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[104]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        8.241ns  (logic 1.675ns (20.325%)  route 6.566ns (79.675%))
+  Logic Levels:           8  (LUT3=3 LUT4=1 LUT5=1 LUT6=3)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.968     5.853    tri_l1_b93_i_2_n_0
+                         LUT5 (Prop_lut5_I1_O)        0.124     5.977 r  tri_l1_b100_i_2/O
+                         net (fo=2, unplaced)         0.460     6.437    tri_l1_b100_i_2_n_0
+                         LUT6 (Prop_lut6_I2_O)        0.124     6.561 r  tri_l1_b102_i_1/O
+                         net (fo=3, unplaced)         0.920     7.481    I2265_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.605 r  tri_l1_b104/O
+                         net (fo=3, unplaced)         0.920     8.525    x_nl1_104
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.649 r  tri_l2_b104/O
+                         net (fo=1, unplaced)         0.449     9.098    tri_l2_b104_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.116     9.214 r  x_reg[104]_i_1/O
+                         net (fo=1, unplaced)         0.000     9.214    x_reg[104]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[104]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[104]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[104]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -9.214    
+  -------------------------------------------------------------------
+                         slack                                  1.737    
+
+Slack (MET) :             2.136ns  (required time - arrival time)
+  Source:                 x_reg_reg[104]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[119]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.842ns  (logic 1.659ns (21.155%)  route 6.183ns (78.845%))
+  Logic Levels:           8  (LUT3=4 LUT6=4)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[104]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[104]/Q
+                         net (fo=5, unplaced)         0.993     2.462    s[104]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.757 r  tri_l1_b174_i_2/O
+                         net (fo=13, unplaced)        0.952     3.709    tri_l1_b174_i_2_n_0
+                         LUT6 (Prop_lut6_I0_O)        0.124     3.833 r  tri_l1_b155_i_3/O
+                         net (fo=21, unplaced)        0.510     4.343    tri_l1_b155_i_3_n_0
+                         LUT6 (Prop_lut6_I5_O)        0.124     4.467 r  tri_l1_b148_i_2/O
+                         net (fo=15, unplaced)        0.502     4.969    tri_l1_b148_i_2_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     5.093 r  tri_l1_b12_i_3/O
+                         net (fo=7, unplaced)         0.937     6.030    tri_l1_b12_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     6.154 r  tri_l1_b117_i_1/O
+                         net (fo=3, unplaced)         0.920     7.074    I2280_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.198 r  tri_l1_b119/O
+                         net (fo=3, unplaced)         0.920     8.118    x_nl1_119
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.242 r  tri_l2_b119/O
+                         net (fo=1, unplaced)         0.449     8.691    tri_l2_b119_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.815 r  x_reg[119]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.815    x_reg[119]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[119]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[119]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[119]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.815    
+  -------------------------------------------------------------------
+                         slack                                  2.136    
+
+Slack (MET) :             2.141ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[145]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.837ns  (logic 1.675ns (21.373%)  route 6.162ns (78.627%))
+  Logic Levels:           8  (LUT2=1 LUT3=3 LUT4=1 LUT6=3)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.515     5.400    tri_l1_b93_i_2_n_0
+                         LUT2 (Prop_lut2_I0_O)        0.116     5.516 r  tri_l1_b141_i_2/O
+                         net (fo=20, unplaced)        0.509     6.025    tri_l1_b141_i_2_n_0
+                         LUT6 (Prop_lut6_I5_O)        0.124     6.149 r  tri_l1_b143_i_1/O
+                         net (fo=3, unplaced)         0.920     7.069    I2306_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.193 r  tri_l1_b145/O
+                         net (fo=3, unplaced)         0.920     8.113    x_nl1_145
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.237 r  tri_l2_b145/O
+                         net (fo=1, unplaced)         0.449     8.686    tri_l2_b145_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.810 r  x_reg[145]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.810    x_reg[145]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[145]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[145]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[145]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.810    
+  -------------------------------------------------------------------
+                         slack                                  2.141    
+
+Slack (MET) :             2.141ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[147]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.837ns  (logic 1.675ns (21.373%)  route 6.162ns (78.627%))
+  Logic Levels:           8  (LUT2=1 LUT3=3 LUT4=2 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.515     5.400    tri_l1_b93_i_2_n_0
+                         LUT2 (Prop_lut2_I0_O)        0.116     5.516 r  tri_l1_b141_i_2/O
+                         net (fo=20, unplaced)        0.509     6.025    tri_l1_b141_i_2_n_0
+                         LUT4 (Prop_lut4_I3_O)        0.124     6.149 r  tri_l1_b145_i_1/O
+                         net (fo=3, unplaced)         0.920     7.069    I2308_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.193 r  tri_l1_b147/O
+                         net (fo=3, unplaced)         0.920     8.113    x_nl1_147
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.237 r  tri_l2_b147/O
+                         net (fo=1, unplaced)         0.449     8.686    tri_l2_b147_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.810 r  x_reg[147]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.810    x_reg[147]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[147]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[147]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[147]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.810    
+  -------------------------------------------------------------------
+                         slack                                  2.141    
+
+Slack (MET) :             2.141ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[151]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.837ns  (logic 1.675ns (21.373%)  route 6.162ns (78.627%))
+  Logic Levels:           8  (LUT2=1 LUT3=3 LUT4=1 LUT6=3)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.515     5.400    tri_l1_b93_i_2_n_0
+                         LUT2 (Prop_lut2_I0_O)        0.116     5.516 r  tri_l1_b141_i_2/O
+                         net (fo=20, unplaced)        0.509     6.025    tri_l1_b141_i_2_n_0
+                         LUT6 (Prop_lut6_I3_O)        0.124     6.149 r  tri_l1_b149_i_1/O
+                         net (fo=3, unplaced)         0.920     7.069    I2312_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.193 r  tri_l1_b151/O
+                         net (fo=3, unplaced)         0.920     8.113    x_nl1_151
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.237 r  tri_l2_b151/O
+                         net (fo=1, unplaced)         0.449     8.686    tri_l2_b151_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.810 r  x_reg[151]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.810    x_reg[151]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[151]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[151]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[151]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.810    
+  -------------------------------------------------------------------
+                         slack                                  2.141    
+
+Slack (MET) :             2.141ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[153]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.837ns  (logic 1.675ns (21.373%)  route 6.162ns (78.627%))
+  Logic Levels:           8  (LUT2=1 LUT3=3 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.515     5.400    tri_l1_b93_i_2_n_0
+                         LUT2 (Prop_lut2_I0_O)        0.116     5.516 r  tri_l1_b141_i_2/O
+                         net (fo=20, unplaced)        0.509     6.025    tri_l1_b141_i_2_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.124     6.149 r  tri_l1_b151_i_1/O
+                         net (fo=3, unplaced)         0.920     7.069    I2314_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.193 r  tri_l1_b153/O
+                         net (fo=3, unplaced)         0.920     8.113    x_nl1_153
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.237 r  tri_l2_b153/O
+                         net (fo=1, unplaced)         0.449     8.686    tri_l2_b153_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.810 r  x_reg[153]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.810    x_reg[153]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[153]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[153]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[153]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.810    
+  -------------------------------------------------------------------
+                         slack                                  2.141    
+
+Slack (MET) :             2.141ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[157]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.837ns  (logic 1.675ns (21.373%)  route 6.162ns (78.627%))
+  Logic Levels:           8  (LUT2=1 LUT3=3 LUT4=1 LUT6=3)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.515     5.400    tri_l1_b93_i_2_n_0
+                         LUT2 (Prop_lut2_I0_O)        0.116     5.516 r  tri_l1_b141_i_2/O
+                         net (fo=20, unplaced)        0.509     6.025    tri_l1_b141_i_2_n_0
+                         LUT6 (Prop_lut6_I4_O)        0.124     6.149 r  tri_l1_b155_i_1/O
+                         net (fo=3, unplaced)         0.920     7.069    I2318_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.193 r  tri_l1_b157/O
+                         net (fo=3, unplaced)         0.920     8.113    x_nl1_157
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.237 r  tri_l2_b157/O
+                         net (fo=1, unplaced)         0.449     8.686    tri_l2_b157_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.810 r  x_reg[157]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.810    x_reg[157]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[157]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[157]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[157]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.810    
+  -------------------------------------------------------------------
+                         slack                                  2.141    
+
+Slack (MET) :             2.141ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[159]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.837ns  (logic 1.675ns (21.373%)  route 6.162ns (78.627%))
+  Logic Levels:           8  (LUT2=1 LUT3=3 LUT4=2 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.515     5.400    tri_l1_b93_i_2_n_0
+                         LUT2 (Prop_lut2_I0_O)        0.116     5.516 r  tri_l1_b141_i_2/O
+                         net (fo=20, unplaced)        0.509     6.025    tri_l1_b141_i_2_n_0
+                         LUT4 (Prop_lut4_I3_O)        0.124     6.149 r  tri_l1_b157_i_1/O
+                         net (fo=3, unplaced)         0.920     7.069    I2320_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.193 r  tri_l1_b159/O
+                         net (fo=3, unplaced)         0.920     8.113    x_nl1_159
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.237 r  tri_l2_b159/O
+                         net (fo=1, unplaced)         0.449     8.686    tri_l2_b159_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.810 r  x_reg[159]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.810    x_reg[159]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[159]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[159]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[159]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.810    
+  -------------------------------------------------------------------
+                         slack                                  2.141    
+
+Slack (MET) :             2.141ns  (required time - arrival time)
+  Source:                 x_reg_reg[42]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            x_reg_reg[163]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        7.837ns  (logic 1.675ns (21.373%)  route 6.162ns (78.627%))
+  Logic Levels:           8  (LUT2=1 LUT3=3 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.973     0.973    clk
+                         FDRE                                         r  x_reg_reg[42]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.496     1.469 r  x_reg_reg[42]/Q
+                         net (fo=8, unplaced)         0.779     2.248    s[42]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.567 r  tri_l1_b65_i_4/O
+                         net (fo=2, unplaced)         1.122     3.689    tri_l1_b65_i_4_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.813 r  tri_l1_b65_i_3/O
+                         net (fo=11, unplaced)        0.948     4.761    tri_l1_b65_i_3_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.885 r  tri_l1_b93_i_2/O
+                         net (fo=26, unplaced)        0.515     5.400    tri_l1_b93_i_2_n_0
+                         LUT2 (Prop_lut2_I0_O)        0.116     5.516 r  tri_l1_b141_i_2/O
+                         net (fo=20, unplaced)        0.509     6.025    tri_l1_b141_i_2_n_0
+                         LUT5 (Prop_lut5_I1_O)        0.124     6.149 r  tri_l1_b161_i_1/O
+                         net (fo=3, unplaced)         0.920     7.069    I2324_out
+                         LUT3 (Prop_lut3_I0_O)        0.124     7.193 r  tri_l1_b163/O
+                         net (fo=3, unplaced)         0.920     8.113    x_nl1_163
+                         LUT3 (Prop_lut3_I0_O)        0.124     8.237 r  tri_l2_b163/O
+                         net (fo=1, unplaced)         0.449     8.686    tri_l2_b163_n_0
+                         LUT3 (Prop_lut3_I1_O)        0.124     8.810 r  x_reg[163]_i_1/O
+                         net (fo=1, unplaced)         0.000     8.810    x_reg[163]_i_1_n_0
+                         FDRE                                         r  x_reg_reg[163]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=191, unset)          0.924    10.924    clk
+                         FDRE                                         r  x_reg_reg[163]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+                         FDRE (Setup_fdre_C_D)        0.062    10.951    x_reg_reg[163]
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -8.810    
+  -------------------------------------------------------------------
+                         slack                                  2.141    
+
+
+
+

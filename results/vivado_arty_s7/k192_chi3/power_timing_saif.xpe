@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<POWERDATA author="Vivado Power Analysis" dataVersion="2025.2" design="Ben_xormap_192_chi3" designState="routed" date="Wed Aug 12 20:38:34 2026" pwrOpt="BRAMPwropt" activityLevel="simulation">
+	<ENVIRONMENT>
+		<DEVICE part="xc7s25" grade="commercial" package="csga324" speed="-1" process="typical" vid="No">
+		</DEVICE>
+		<VOLTAGESOURCES>
+			<SOURCE name="Vccbram" voltage="1.000000" icc="0.000000" iccq="0.000099" power="0.000099">
+			</SOURCE>
+			<SOURCE name="Vccint" voltage="1.000000" icc="0.134581" iccq="0.004884" power="0.139465">
+			</SOURCE>
+			<SOURCE name="Vccaux" voltage="1.800000" icc="0.000000" iccq="0.009466" power="0.017039">
+			</SOURCE>
+			<SOURCE name="Vccadc" voltage="1.800000" icc="0.000000" iccq="0.020000" power="0.036000">
+			</SOURCE>
+		</VOLTAGESOURCES>
+		<THERMAL>
+			<AMBIENT value="25.000000">
+			</AMBIENT>
+			<AIRFLOW value="250.000000">
+			</AIRFLOW>
+			<HEATSINK value="medium (Medium Profile)">
+			</HEATSINK>
+			<BOARDSELECTION value="medium (10&quot;x10&quot;)">
+			</BOARDSELECTION>
+			<BOARDLAYERS value="12to15 (12 to 15 Layers)">
+			</BOARDLAYERS>
+			<TSA value="4.600000">
+			</TSA>
+			<TJB value="9.400000">
+			</TJB>
+			<BOARDTEMP value="25.0 (C)">
+			</BOARDTEMP>
+			<JUNCTION value="26.0 (C)">
+			</JUNCTION>
+		</THERMAL>
+	</ENVIRONMENT>
+	<BLOCKDETAILS>
+		<BYTYPE>
+			<BLOCKTYPE name="Clocks">
+				<CLOCK name="clk" freq="100.000000" belFanout="192" sliceFanout="109" FoPerSite="1.761468" sliceEnableRate="1.000000" leafs="0.000000" hrows="0.000000" power="0.002253">
+				</CLOCK>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="LOGIC">
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="100.000000" clockFreq2="100.000000" toggleRate="804.392276" toggleRate2="98.222933" totalRate="739042.901014" name="clk" hierName="Ben_xormap_192_chi3" writeRate="0.000000" enableRate="0.000000" fanout="3.028340" ru="9.829191" fanout2="3.028340" totalFanout="748.000000" fanoutRate="428209.551139" numNets="435" extNets="247" luts="372" logicCap="204218003" signalCap="101870.000000" power="0.070073" sp="0.059476">
+				</LOGIC>
+				<LOGIC clock="clk" clockFreq="100.000000" clockFreq2="100.000000" toggleRate="50.111980" toggleRate2="50.111979" totalRate="9621.500036" name="clk" hierName="Ben_xormap_192_chi3" writeRate="0.000000" enableRate="1.000000" fanout="4.885417" ru="11.704756" fanout2="4.885417" totalFanout="938.000000" fanoutRate="23489.600053" numNets="192" extNets="192" ffs="192" logicCap="8640000" signalCap="102408.000000" power="0.000216" sp="0.002563">
+				</LOGIC>
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="100.000000" clockFreq2="0.000000" toggleRate="0.000000" toggleRate2="0.000000" totalRate="0.000000" name="High_Fanout_Nets" hierName="Ben_xormap_192_chi3" writeRate="0.000000" enableRate="0.000000" fanout="192.000000" ru="25.599066" fanout2="0.000000" totalFanout="192.000000" fanoutRate="0.000000" numNets="1" extNets="1" luts="1" logicCap="0" signalCap="10031.000000" power="0.000000" sp="0.000000">
+				</LOGIC>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="IOBANK">
+				<IOBANK numInternalVref="0" numDelayControl="0" numLVDSBanks="0">
+				</IOBANK>
+			</BLOCKTYPE>
+		</BYTYPE>
+	</BLOCKDETAILS>
+</POWERDATA>
+

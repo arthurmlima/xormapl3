@@ -1,0 +1,29 @@
+\begin{table}[t]
+\caption{Results of the NIST statistical test suite for the PRNGs under evaluation. \textsuperscript{\textdagger} Indicates the smallest number of passing bitstreams.}
+\label{tab:nist}
+\renewcommand{\arraystretch}{1.5}{
+\begin{tabular}{lccccccc}
+\hline
+Test/\(k\)(bits)           & 64   & 96   & 128  & 160  & 192  & 224  & 256  \\ \hline
+Approx. Ent.   & 100    & 99 & 100    & 100    & 99 & 99 & 97 \\
+Block Freq.    & 99 & 97 & 100    & 99 & 98 & 97 & 100    \\
+Cumul. Sums\textsuperscript{\textdagger}   % dagger †
+   & 100    & 100    & 98 & 97 & 99 & 99 & 99 \\
+FFT            & 100    & 98 & 99 & 97 & 98 & 98 & 100    \\
+Frequency      & 100    & 100    & 97 & 98 & 100    & 100    & 99 \\
+Linear Compl.  & 100    & 99 & 98 & 99 & 99 & 99 & 98 \\
+Longest Run    & 100    & 99 & 98 & 98 & 100    & 100    & 99 \\
+NonOvla. Temp. & 97 & 97 & 96 & 96 & 96 & 97 & 96 \\
+Ovla. Temp     & 100    & 100    & 100    & 100    & 100    & 100    & 100    \\
+Universal      & 98   & 96   & 97  & 98  & 99  & 98 & 97 \\ 
+
+Rand Ex\textsuperscript{\textdagger}   % dagger †
+       & 98 & 98 & 98 & 98 & 98 & 97 & 98 \\
+Rand Ex. Var\textsuperscript{\textdagger}   % dagger †
+  & 96 & 99 & 97 & 96 & 96 & 99 & 97 \\
+Rank           & 99 & 98 & 99 & 99 & 99 & 99 & 97 \\
+Runs           & 98 & 99 & 99 & 100    & 98 & 100    & 100    \\
+Serial\textsuperscript{\textdagger}   % dagger †
+        & 98 & 98 & 100    & 96 & 100    & 100    & 97 \\ \hline
+\end{tabular}}
+\end{table}

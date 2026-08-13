@@ -1,0 +1,3 @@
+Mode,K,SliceLUTs,Registers,DSPs,DataPath_ns,Fmax_MHz,VccintDynamic_mW,Energy_pJ_per_bit,SAIFMatched
+baseline,256,508,256,0,9.503,105.230,190.666,7.448,100%(1089/1089)
+chi3,256,493,256,0,9.239,108.237,194.800,7.609,100%(1098/1098)
