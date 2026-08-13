@@ -1,0 +1,15 @@
+{
+  "name": "all-tests-smoke",
+  "sequence_bits": 1000000,
+  "modes": ["chi3"],
+  "widths": [64],
+  "serializations": [
+    {"word_order": "msb", "selection": "all"}
+  ],
+  "burn_in_cycles": [0],
+  "seeds": {
+    "master": "xormap-all-tests-smoke-v1",
+    "explicit": [],
+    "random_count": 10
+  }
+}

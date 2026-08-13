@@ -1,0 +1,702 @@
+{
+  "campaign": "hardware-matrix",
+  "configurations": [
+    {
+      "configuration": "baseline__k128__all__msb__burn0",
+      "elapsed_seconds": 665.4911,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/baseline__k128__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "baseline__k160__all__msb__burn0",
+      "elapsed_seconds": 669.298078,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/baseline__k160__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "baseline__k192__all__msb__burn0",
+      "elapsed_seconds": 674.530366,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/baseline__k192__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "baseline__k224__all__msb__burn0",
+      "elapsed_seconds": 675.592981,
+      "failed_rows": 3,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/baseline__k224__all__msb__burn0",
+      "passed_rows": 185,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "baseline__k256__all__msb__burn0",
+      "elapsed_seconds": 673.47411,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/baseline__k256__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "baseline__k64__all__msb__burn0",
+      "elapsed_seconds": 673.177158,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/baseline__k64__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "baseline__k96__all__msb__burn0",
+      "elapsed_seconds": 674.82536,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/baseline__k96__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi3__k128__all__msb__burn0",
+      "elapsed_seconds": 667.801299,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi3__k128__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi3__k160__all__msb__burn0",
+      "elapsed_seconds": 668.114365,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi3__k160__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi3__k192__all__msb__burn0",
+      "elapsed_seconds": 676.957253,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi3__k192__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi3__k224__all__msb__burn0",
+      "elapsed_seconds": 676.654208,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi3__k224__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi3__k256__all__msb__burn0",
+      "elapsed_seconds": 674.298106,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi3__k256__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi3__k64__all__msb__burn0",
+      "elapsed_seconds": 670.073833,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi3__k64__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi3__k96__all__msb__burn0",
+      "elapsed_seconds": 670.263621,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi3__k96__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi__k128__all__msb__burn0",
+      "elapsed_seconds": 677.540524,
+      "failed_rows": 9,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi__k128__all__msb__burn0",
+      "passed_rows": 179,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi__k160__all__msb__burn0",
+      "elapsed_seconds": 673.866507,
+      "failed_rows": 6,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi__k160__all__msb__burn0",
+      "passed_rows": 182,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi__k192__all__msb__burn0",
+      "elapsed_seconds": 674.160744,
+      "failed_rows": 3,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi__k192__all__msb__burn0",
+      "passed_rows": 185,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi__k224__all__msb__burn0",
+      "elapsed_seconds": 671.053653,
+      "failed_rows": 3,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi__k224__all__msb__burn0",
+      "passed_rows": 185,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi__k256__all__msb__burn0",
+      "elapsed_seconds": 672.496914,
+      "failed_rows": 5,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi__k256__all__msb__burn0",
+      "passed_rows": 183,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi__k64__all__msb__burn0",
+      "elapsed_seconds": 675.389006,
+      "failed_rows": 4,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi__k64__all__msb__burn0",
+      "passed_rows": 184,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "chi__k96__all__msb__burn0",
+      "elapsed_seconds": 670.332956,
+      "failed_rows": 4,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/chi__k96__all__msb__burn0",
+      "passed_rows": 184,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "filter__k128__all__msb__burn0",
+      "elapsed_seconds": 676.494355,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/filter__k128__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "filter__k160__all__msb__burn0",
+      "elapsed_seconds": 681.16952,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/filter__k160__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "filter__k192__all__msb__burn0",
+      "elapsed_seconds": 683.532529,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/filter__k192__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "filter__k224__all__msb__burn0",
+      "elapsed_seconds": 681.178226,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/filter__k224__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "filter__k256__all__msb__burn0",
+      "elapsed_seconds": 681.482847,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/filter__k256__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "filter__k64__all__msb__burn0",
+      "elapsed_seconds": 683.815789,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/filter__k64__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "filter__k96__all__msb__burn0",
+      "elapsed_seconds": 672.906963,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/filter__k96__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nl_antidiag__k128__all__msb__burn0",
+      "elapsed_seconds": 673.438797,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nl_antidiag__k128__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nl_antidiag__k160__all__msb__burn0",
+      "elapsed_seconds": 667.841887,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nl_antidiag__k160__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nl_antidiag__k192__all__msb__burn0",
+      "elapsed_seconds": 670.355379,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nl_antidiag__k192__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nl_antidiag__k224__all__msb__burn0",
+      "elapsed_seconds": 677.617927,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nl_antidiag__k224__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nl_antidiag__k256__all__msb__burn0",
+      "elapsed_seconds": 679.713015,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nl_antidiag__k256__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nl_antidiag__k64__all__msb__burn0",
+      "elapsed_seconds": 677.266429,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nl_antidiag__k64__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nl_antidiag__k96__all__msb__burn0",
+      "elapsed_seconds": 674.19263,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nl_antidiag__k96__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k128__ctr16__all__msb__burn0",
+      "elapsed_seconds": 679.924211,
+      "failed_rows": 4,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k128__ctr16__all__msb__burn0",
+      "passed_rows": 184,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k128__ctr32__all__msb__burn0",
+      "elapsed_seconds": 682.269976,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k128__ctr32__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k128__ctr64__all__msb__burn0",
+      "elapsed_seconds": 678.312573,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k128__ctr64__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k160__ctr16__all__msb__burn0",
+      "elapsed_seconds": 677.412463,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k160__ctr16__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k160__ctr32__all__msb__burn0",
+      "elapsed_seconds": 681.041232,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k160__ctr32__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k160__ctr64__all__msb__burn0",
+      "elapsed_seconds": 682.600212,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k160__ctr64__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k192__ctr16__all__msb__burn0",
+      "elapsed_seconds": 676.392843,
+      "failed_rows": 6,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k192__ctr16__all__msb__burn0",
+      "passed_rows": 182,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k192__ctr32__all__msb__burn0",
+      "elapsed_seconds": 683.143445,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k192__ctr32__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k192__ctr64__all__msb__burn0",
+      "elapsed_seconds": 675.716346,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k192__ctr64__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k224__ctr16__all__msb__burn0",
+      "elapsed_seconds": 678.449576,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k224__ctr16__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k224__ctr32__all__msb__burn0",
+      "elapsed_seconds": 413.782434,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k224__ctr32__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k224__ctr64__all__msb__burn0",
+      "elapsed_seconds": 412.267219,
+      "failed_rows": 3,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k224__ctr64__all__msb__burn0",
+      "passed_rows": 185,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k256__ctr16__all__msb__burn0",
+      "elapsed_seconds": 412.620848,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k256__ctr16__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k256__ctr32__all__msb__burn0",
+      "elapsed_seconds": 412.207604,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k256__ctr32__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k256__ctr64__all__msb__burn0",
+      "elapsed_seconds": 411.255776,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k256__ctr64__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k64__ctr16__all__msb__burn0",
+      "elapsed_seconds": 676.92838,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k64__ctr16__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k64__ctr32__all__msb__burn0",
+      "elapsed_seconds": 677.022366,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k64__ctr32__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k64__ctr64__all__msb__burn0",
+      "elapsed_seconds": 680.772191,
+      "failed_rows": 3,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k64__ctr64__all__msb__burn0",
+      "passed_rows": 185,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k96__ctr16__all__msb__burn0",
+      "elapsed_seconds": 683.267397,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k96__ctr16__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k96__ctr32__all__msb__burn0",
+      "elapsed_seconds": 676.740631,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k96__ctr32__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlctr__k96__ctr64__all__msb__burn0",
+      "elapsed_seconds": 678.206024,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlctr__k96__ctr64__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlmap__k128__all__msb__burn0",
+      "elapsed_seconds": 674.791908,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlmap__k128__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlmap__k160__all__msb__burn0",
+      "elapsed_seconds": 672.610499,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlmap__k160__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlmap__k192__all__msb__burn0",
+      "elapsed_seconds": 672.894448,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlmap__k192__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlmap__k224__all__msb__burn0",
+      "elapsed_seconds": 676.86851,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlmap__k224__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlmap__k256__all__msb__burn0",
+      "elapsed_seconds": 683.044922,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlmap__k256__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlmap__k64__all__msb__burn0",
+      "elapsed_seconds": 669.721149,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlmap__k64__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "nlmap__k96__all__msb__burn0",
+      "elapsed_seconds": 673.849888,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/nlmap__k96__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "ranked_linear__k128__all__msb__burn0",
+      "elapsed_seconds": 673.834244,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/ranked_linear__k128__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "ranked_linear__k160__all__msb__burn0",
+      "elapsed_seconds": 671.638854,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/ranked_linear__k160__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "ranked_linear__k192__all__msb__burn0",
+      "elapsed_seconds": 670.742571,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/ranked_linear__k192__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "ranked_linear__k224__all__msb__burn0",
+      "elapsed_seconds": 671.113611,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/ranked_linear__k224__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "ranked_linear__k256__all__msb__burn0",
+      "elapsed_seconds": 672.88437,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/ranked_linear__k256__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "ranked_linear__k64__all__msb__burn0",
+      "elapsed_seconds": 675.404293,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/ranked_linear__k64__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "ranked_linear__k96__all__msb__burn0",
+      "elapsed_seconds": 673.032097,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/ranked_linear__k96__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "shear__k128__all__msb__burn0",
+      "elapsed_seconds": 673.995849,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/shear__k128__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "shear__k160__all__msb__burn0",
+      "elapsed_seconds": 668.536115,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/shear__k160__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "shear__k192__all__msb__burn0",
+      "elapsed_seconds": 674.164946,
+      "failed_rows": 1,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/shear__k192__all__msb__burn0",
+      "passed_rows": 187,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "shear__k224__all__msb__burn0",
+      "elapsed_seconds": 668.733131,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/shear__k224__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "shear__k256__all__msb__burn0",
+      "elapsed_seconds": 667.523596,
+      "failed_rows": 2,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/shear__k256__all__msb__burn0",
+      "passed_rows": 186,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "shear__k64__all__msb__burn0",
+      "elapsed_seconds": 672.188987,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/shear__k64__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    },
+    {
+      "configuration": "shear__k96__all__msb__burn0",
+      "elapsed_seconds": 673.174915,
+      "failed_rows": 0,
+      "output": "/home/arthur/xormapverilog/results/nist_sts/hardware-matrix/shear__k96__all__msb__burn0",
+      "passed_rows": 188,
+      "rows": 188,
+      "unevaluated_rows": 0
+    }
+  ],
+  "elapsed_seconds": 2433.345247,
+  "schema": "xormap-nist-campaign-v1",
+  "source_manifest": "/home/arthur/xormapverilog/results/bitstreams/hardware-matrix/campaign_manifest.json",
+  "workers": 24
+}

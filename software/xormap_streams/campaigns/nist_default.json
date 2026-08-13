@@ -1,0 +1,26 @@
+{
+  "name": "nist-default",
+  "sequence_bits": 1000000,
+  "modes": [
+    "baseline",
+    "ranked_linear",
+    "shear",
+    "chi3",
+    "chi",
+    "nl_antidiag",
+    "nlmap",
+    "filter",
+    "nlctr"
+  ],
+  "widths": [64, 96, 128, 160, 192, 224, 256],
+  "nlctr_counter_widths": [64],
+  "serializations": [
+    {"word_order": "msb", "selection": "all"}
+  ],
+  "burn_in_cycles": [0],
+  "seeds": {
+    "master": "xormap-nist-default-v1",
+    "explicit": [],
+    "random_count": 100
+  }
+}

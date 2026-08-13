@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+# Locally built NIST STS reference artifacts.
+software/nist_sts/vendor/assess
+software/nist_sts/vendor/obj/
+
+# Generated bitstreams and statistical campaign output.
+results/bitstreams/
+results/nist_sts/

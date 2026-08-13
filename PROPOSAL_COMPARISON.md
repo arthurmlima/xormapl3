@@ -9,6 +9,13 @@ linear core after FPGA optimization, and had the best sampled K=16 orbit of
 the feedback-only proposals. It does not, however, prove a production-width
 period.
 
+The completed 77-configuration, 7.7-Gbit NIST SP 800-22 campaign refines this
+choice: `nlmap` has the cleanest observed statistics (2/1,316 failed rows),
+while `chi3` has 8/1,316 but remains far smaller and faster. Full `chi` is now
+deprioritized because it has 34 failures, including recurring Universal and
+template-uniformity failures. See `NIST_EVALUATION.md` for every result and
+its interpretation.
+
 Choose `filter` when an exact nonzero-state period of `2^K-1` and
 equidistribution matter more than nonlinear feedback. Choose `nlctr` only when
 both nonlinear feedback and a formal period floor/no-bad-seed guarantee are

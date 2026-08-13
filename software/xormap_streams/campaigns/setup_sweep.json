@@ -1,0 +1,20 @@
+{
+  "name": "setup-sweep-k64",
+  "sequence_bits": 1000000,
+  "modes": ["chi3", "nl_antidiag", "nlmap", "filter", "nlctr"],
+  "widths": [64],
+  "nlctr_counter_widths": [16, 32, 64],
+  "serializations": [
+    {"word_order": "msb", "selection": "all"},
+    {"word_order": "lsb", "selection": "all"},
+    {"word_order": "msb", "selection": "lane:0"},
+    {"word_order": "msb", "selection": "lane:31"},
+    {"word_order": "msb", "selection": "lane:63"}
+  ],
+  "burn_in_cycles": [0, 1000],
+  "seeds": {
+    "master": "xormap-setup-sweep-v1",
+    "explicit": ["one", "all-ones", "alternating-a", "alternating-5"],
+    "random_count": 100
+  }
+}

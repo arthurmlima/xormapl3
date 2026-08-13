@@ -1,0 +1,2 @@
+results/bitstreams/**/*.bin filter=lfs diff=lfs merge=lfs -text
+results/archives/*.tar.zst filter=lfs diff=lfs merge=lfs -text

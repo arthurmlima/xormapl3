@@ -1,0 +1,74 @@
+{
+  "schema": "xormap-software-validation-v1",
+  "date": "2026-08-13",
+  "host": {
+    "cpu": "Intel Core i9-10920X @ 3.50 GHz",
+    "logical_cpus": 24,
+    "physical_cores": 12,
+    "threads_per_core": 2
+  },
+  "automated_tests": {
+    "command": "software/run_tests.sh",
+    "passed": 10,
+    "failed": 0
+  },
+  "hardware_reference_vectors": {
+    "width": 64,
+    "modes": 9,
+    "seeds_per_mode": 128,
+    "cases_passed": 1152,
+    "cases_failed": 0,
+    "filter_second_edge_checked": true
+  },
+  "parallel_smoke": {
+    "workers": 24,
+    "configurations": 9,
+    "streams": 90,
+    "sequence_bits": 32768,
+    "selected_nist_report_rows": 90,
+    "evaluable_rows_passed": 90,
+    "evaluable_rows_failed": 0,
+    "note": "Integration-only sample; Serial m=10 was used for n=32768."
+  },
+  "all_15_tests_integration": {
+    "mode": "chi3",
+    "width": 64,
+    "sequences": 10,
+    "sequence_bits": 1000000,
+    "report_rows": 188,
+    "evaluable_rows_passed": 162,
+    "evaluable_rows_failed": 0,
+    "unevaluated_rows": 26,
+    "unevaluated_reason": "Only eight sequences met random-excursion eligibility; second-level uniformity was unavailable.",
+    "reference_elapsed_seconds": 38.672914,
+    "note": "This verifies all-test execution and parsing, not statistical qualification."
+  },
+  "non_overlapping_template_m2_integration": {
+    "sequences": 10,
+    "sequence_bits": 1000000,
+    "expected_report_rows": 2,
+    "actual_report_rows": 2,
+    "passed_rows": 2,
+    "failed_rows": 0,
+    "note": "Covers the audited dynamic template-count compatibility fix."
+  },
+  "production_nist_campaign": {
+    "campaign": "hardware-matrix",
+    "workers": 24,
+    "configurations": 77,
+    "streams": 7700,
+    "sequence_bits": 1000000,
+    "generated_bits": 7700000000,
+    "report_rows": 14476,
+    "passed_rows": 14374,
+    "failed_rows": 102,
+    "unevaluated_rows": 0,
+    "uniformity_failures": 14,
+    "proportion_failures": 98,
+    "generation_wall_seconds": 227.07,
+    "generation_user_cpu_seconds": 5203.81,
+    "nist_wall_seconds": 2433.41,
+    "nist_user_cpu_seconds": 48522.33,
+    "findings": "NIST_EVALUATION.md"
+  }
+}

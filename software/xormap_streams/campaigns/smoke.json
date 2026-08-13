@@ -1,0 +1,26 @@
+{
+  "name": "smoke",
+  "sequence_bits": 32768,
+  "modes": [
+    "baseline",
+    "ranked_linear",
+    "shear",
+    "chi3",
+    "chi",
+    "nl_antidiag",
+    "nlmap",
+    "filter",
+    "nlctr"
+  ],
+  "widths": [64],
+  "nlctr_counter_widths": [64],
+  "serializations": [
+    {"word_order": "msb", "selection": "all"}
+  ],
+  "burn_in_cycles": [0],
+  "seeds": {
+    "master": "xormap-smoke-v1",
+    "explicit": ["one", "all-ones"],
+    "random_count": 8
+  }
+}
