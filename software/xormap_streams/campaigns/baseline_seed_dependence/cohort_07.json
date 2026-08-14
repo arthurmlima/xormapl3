@@ -1,0 +1,13 @@
+{
+  "name": "baseline-seed-dependence-cohort-07",
+  "sequence_bits": 1000000,
+  "modes": ["baseline"],
+  "widths": [160, 192, 224],
+  "serializations": [{"word_order": "msb", "selection": "all"}],
+  "burn_in_cycles": [0],
+  "seeds": {
+    "master": "xormap-baseline-seed-dependence-v1",
+    "random_start_index": 600,
+    "random_count": 100
+  }
+}

@@ -1,0 +1,4 @@
+width,batches_including_original,sequences_including_original,original_batch_clean,clean_retest_batches,failing_retest_batches,batch_outcome_depended_on_cohort,new_seeds_with_no_individual_rejections,new_seeds_with_individual_rejections,new_eligible_individual_p_values,new_rejected_individual_p_values,seeds_with_no_individual_rejections,seeds_with_individual_rejections,eligible_individual_p_values,rejected_individual_p_values
+160,9,900,False,5,3,True,152,648,142158,1484,170,730,159970,1668
+192,9,900,False,6,2,True,159,641,142366,1492,176,724,160074,1702
+224,9,900,False,3,5,True,161,639,142548,1428,176,724,160334,1618

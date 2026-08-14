@@ -13,6 +13,7 @@ from xormap_nist.runner import (
     NistParameters, _stdin_script, parse_report, validate_run,
 )
 from xormap_nist.aggregate import _configuration_fields
+from xormap_nist.seed_dependence import _test_layout
 
 
 class ReportParserTests(unittest.TestCase):
@@ -61,6 +62,11 @@ class ReportParserTests(unittest.TestCase):
             _configuration_fields("nlctr__k256__ctr32__all__msb__burn0"),
             ("nlctr", 256, 32, "nlctr-32"),
         )
+
+    def test_seed_dependence_layout_has_all_188_component_rows(self) -> None:
+        templates = REPOSITORY / "software" / "nist_sts" / "vendor" / "templates" / "template9"
+        layout = _test_layout(templates)
+        self.assertEqual(sum(len(subtests) for subtests in layout.values()), 188)
 
 
 if __name__ == "__main__":

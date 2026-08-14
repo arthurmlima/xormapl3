@@ -131,6 +131,13 @@ configuration. Keeping individual files doubles bitstream storage.
 | `setup_sweep.json` | nonlinear modes, orders, lanes, burns, counters | 70 | 7,280 | 867.8 MiB |
 | `lane_sweep_k64.json` | every K64 output lane, every mode, 100 seeds | 576 | 57,600 | 6.71 GiB |
 
+The directory `campaigns/baseline_seed_dependence/` contains eight additional
+100-seed cohorts for the formerly failing baseline widths K=160, 192, and 224.
+Together they define 24 configurations, 2,400 streams, and 286.1 MiB of bundle
+data. Run and analyze them across all logical CPUs with
+`python3 software/run_baseline_seed_retest.py --workers 24`; see
+`BASELINE_SEED_DEPENDENCE.md` for the completed results.
+
 The first two are integration checks, not sufficient statistical campaigns.
 The standard second-level assessment is `nist_default.json`: 100 sequences of
 1,000,000 bits for each of the 63 synthesized mode/width combinations. The

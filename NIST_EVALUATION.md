@@ -261,6 +261,27 @@ recommended guarantee-oriented design.
 No NIST result changes algebraic guarantees. Conversely, a NIST pass cannot
 create a guarantee of unpredictability, cryptographic security, or period.
 
+## Disjoint-seed replication of the failing baseline widths
+
+The baseline K=160, 192, and 224 configurations were subsequently rerun with
+eight new, disjoint 100-seed cohorts per width while holding every other
+setting fixed. Of the 24 new batches, 14 passed all 188 report rows: 5/8 at
+K=160, 6/8 at K=192, and 3/8 at K=224. All 13 failures in the remaining ten
+batches were proportion failures and none was a p-value-uniformity failure.
+
+At the individual level, 472/2,400 new seed streams had no applicable
+component p-value below 0.01, while 1,928 had one or more. The overall
+first-level rejection rate was 4,404/427,072 (1.031%), close to the nominal
+1%. This confirms that a clean *batch* never meant that all 100 seeds passed
+every component test and demonstrates cohort-dependent outcomes at all three
+formerly failing widths.
+
+The full design, per-cohort table, per-seed mapping, examples, raw failure
+list, verification, and reproduction command are in
+[`BASELINE_SEED_DEPENDENCE.md`](BASELINE_SEED_DEPENDENCE.md). This replication
+does not alter the baseline's rank deficiency or establish cryptographic
+security.
+
 ## Files and reproducibility
 
 Compact campaign findings:
