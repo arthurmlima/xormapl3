@@ -17,6 +17,7 @@ script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 mkdir -p "$outdir" "$outdir/vivado_tmp" "$outdir/sim"
 
 period_ps=$(awk -v p="$period_ns" 'BEGIN { printf "%d", p*1000 }')
+simulation_threads=${XORMAP_VIVADO_THREADS:-8}
 
 XILINX_LOCAL_USER_DATA=no vivado -mode batch -notrace \
   -tempDir "$outdir/vivado_tmp" \
@@ -29,6 +30,7 @@ xvlog --nolog --work timinglib \
   -d XORMAP_K="$k" -d PERIOD_PS="$period_ps" \
   "$outdir/post_timesim.v" "$script_dir/tb_post.v"
 xelab --debug typical --maxdelay --transport_int_delays --nolog \
+  -mt "$simulation_threads" \
   -L simprims_ver -L secureip -s timing_sim \
   timinglib.tb_post timinglib.glbl
 

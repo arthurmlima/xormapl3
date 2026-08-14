@@ -92,10 +92,10 @@ Run the complete resource sweep and collect its CSV:
 ```bash
 vivado/run_nlctr_resource_sweep.sh 10 results/vivado xc7z007sclg225-1
 vivado/collect_nlctr_resources.sh results/vivado \
-  results/vivado_nlctr_resources.csv
+  results/vivado/summaries/vivado_nlctr_resources.csv
 ```
 
-The machine-readable summary is `results/vivado_nlctr_resources.csv`; detailed
+The machine-readable summary is `results/vivado/summaries/vivado_nlctr_resources.csv`; detailed
 reports are under `results/vivado/k*_nlctr_lut6/`.
 
 These runs measure FPGA resources and vectorless power only. A routed SAIF

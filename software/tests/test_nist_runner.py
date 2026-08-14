@@ -32,6 +32,18 @@ class ReportParserTests(unittest.TestCase):
         self.assertIs(rows[1]["overall_pass"], False)
         self.assertIs(rows[2]["overall_pass"], None)
 
+    def test_parser_trusts_unrounded_uniformity_star(self) -> None:
+        report_text = """\
+ 10  10  10  10  10  10  10  10  10  10  0.000100 *   99/100      Frequency
+"""
+        with tempfile.TemporaryDirectory() as directory:
+            report = Path(directory) / "report.txt"
+            report.write_text(report_text)
+            rows = parse_report(report)
+        self.assertEqual(rows[0]["uniformity_p_value"], 0.0001)
+        self.assertIs(rows[0]["uniformity_pass"], False)
+        self.assertIs(rows[0]["overall_pass"], False)
+
     def test_menu_script_has_all_six_parameters(self) -> None:
         script = _stdin_script(
             Path("/tmp/input.bin"), 100, tuple([
@@ -52,6 +64,17 @@ class ReportParserTests(unittest.TestCase):
             validate_run(
                 32_768, 10, ("Serial",), NistParameters(serial_length=16)
             )
+        legacy = validate_run(
+            1_000_000, 100, ("BlockFrequency",), NistParameters()
+        )
+        self.assertTrue(any("N=floor(n/M)<100" in warning for warning in legacy))
+        compliant = validate_run(
+            1_000_000,
+            100,
+            ("BlockFrequency",),
+            NistParameters(block_frequency_length=20_000),
+        )
+        self.assertFalse(any("BlockFrequency" in warning for warning in compliant))
 
     def test_configuration_name_parser(self) -> None:
         self.assertEqual(

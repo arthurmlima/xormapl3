@@ -47,7 +47,7 @@ annotated 100% of implemented nets and obtained High confidence.
 | 256 | 1 | 493 | 256 | 0 | 9.239 | 108.237 | 27.709 | 194.800 | 7.609 |
 
 The machine-readable summary is
-[`results/vivado_chi3_all_widths.csv`](results/vivado_chi3_all_widths.csv), and
+[`results/vivado/summaries/vivado_chi3_all_widths.csv`](results/vivado/summaries/vivado_chi3_all_widths.csv), and
 the detailed timing, utilization, SAIF, and power reports are under
 [`results/vivado/`](results/vivado/).
 
@@ -91,7 +91,7 @@ Collect the complete width sweep:
 
 ```bash
 vivado/collect_width_sweep.sh 10 results/vivado \
-  results/vivado_chi3_all_widths.csv
+  results/vivado/summaries/vivado_chi3_all_widths.csv
 ```
 
 The editable manuscript is

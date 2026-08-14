@@ -13,7 +13,11 @@ set part      [expr {$argc == 5 ? [lindex $argv 4] : "xc7z007sclg225-1"}]
 set sim_top   xormap_post
 
 file mkdir $outdir
-set_param general.maxThreads 8
+set vivado_threads 8
+if {[info exists ::env(XORMAP_VIVADO_THREADS)]} {
+    set vivado_threads $::env(XORMAP_VIVADO_THREADS)
+}
+set_param general.maxThreads $vivado_threads
 
 set xdc [file join $outdir core_clock.xdc]
 set fh [open $xdc w]

@@ -1,0 +1,9 @@
+-------------------------------------
+| Tool Version : Vivado v.2025.2
+| Date         : Fri Aug 14 19:21:41 2026
+| Host         : arthur-Precision-5820-Tower-X-Series
+| Design       : design_1
+| Device       : xc7z007s-clg225-1--
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US

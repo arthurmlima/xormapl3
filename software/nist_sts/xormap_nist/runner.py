@@ -77,11 +77,11 @@ def validate_run(
     if "LinearComplexity" in tests and p.linear_complexity_length > sequence_bits:
         raise ValueError("linear-complexity length cannot exceed sequence_bits")
     if "ApproximateEntropy" in tests:
-        maximum = math.floor(math.log2(sequence_bits)) - 5
-        if p.approximate_entropy_length > maximum:
+        strict_limit = math.floor(math.log2(sequence_bits)) - 5
+        if p.approximate_entropy_length >= strict_limit:
             raise ValueError(
-                "approximate-entropy length must be <= floor(log2(n))-5 "
-                f"({maximum} for n={sequence_bits})"
+                "approximate-entropy length must be < floor(log2(n))-5 "
+                f"({strict_limit} for n={sequence_bits})"
             )
     if "Serial" in tests:
         maximum = math.floor(math.log2(sequence_bits)) - 2
@@ -104,9 +104,14 @@ def validate_run(
         )
     if "BlockFrequency" in tests:
         blocks = sequence_bits // p.block_frequency_length
-        if p.block_frequency_length < 20 or blocks < 100:
+        if (
+            p.block_frequency_length < 20
+            or p.block_frequency_length <= 0.01 * sequence_bits
+            or blocks >= 100
+        ):
             warnings.append(
-                "BlockFrequency is outside the recommended M>=20 and N>=100 regime"
+                "BlockFrequency is outside SP 800-22 Rev. 1a section 2.2.7: "
+                "M>=20, M>0.01n, and N=floor(n/M)<100"
             )
     if "Rank" in tests and sequence_bits // 1024 < 38:
         warnings.append("Rank has fewer than the recommended 38 complete 32x32 matrices")
@@ -114,9 +119,14 @@ def validate_run(
         warnings.append("Universal requires at least 387,840 bits for its smallest table")
     if "LinearComplexity" in tests:
         blocks = sequence_bits // p.linear_complexity_length
-        if p.linear_complexity_length < 500 or blocks < 200:
+        if (
+            p.linear_complexity_length < 500
+            or p.linear_complexity_length > 5000
+            or blocks < 200
+        ):
             warnings.append(
-                "LinearComplexity is outside the recommended M>=500 and N>=200 regime"
+                "LinearComplexity is outside the recommended "
+                "500<=M<=5000 and N>=200 regime"
             )
     if "RandomExcursions" in tests or "RandomExcursionsVariant" in tests:
         warnings.append(
@@ -217,13 +227,23 @@ def parse_report(report: Path) -> list[dict]:
         pvalue = float(values["pvalue"]) if values["pvalue"] else None
         passed = int(values["passed"]) if values["passed"] else None
         total = int(values["total"]) if values["total"] else None
-        uniformity_pass = None if pvalue is None else pvalue >= 0.0001
+        # Trust the reference program's unrounded star marker.  Recomputing
+        # from the six-decimal display can turn a rounded ``0.000100 *`` into
+        # a false pass.
+        uniformity_pass = (
+            None if pvalue is None else not bool(values["uniform_star"])
+        )
         proportion_pass = (
             None if total is None else not bool(values["proportion_star"])
         )
+        uniformity_meaningful = total is not None and total >= 55
         overall_pass = (
             None
-            if uniformity_pass is None or proportion_pass is None
+            if (
+                uniformity_pass is None
+                or proportion_pass is None
+                or not uniformity_meaningful
+            )
             else uniformity_pass and proportion_pass
         )
         rows.append({
@@ -236,6 +256,7 @@ def parse_report(report: Path) -> list[dict]:
             "eligible_sequences": total,
             "pass_fraction": (passed / total) if total else None,
             "proportion_pass": proportion_pass,
+            "uniformity_meaningful": uniformity_meaningful,
             "overall_pass": overall_pass,
         })
     return rows
@@ -245,7 +266,7 @@ def _write_csv(path: Path, rows: list[dict]) -> None:
     fields = (
         "test", "subtest", "uniformity_p_value", "uniformity_pass",
         "passed_sequences", "eligible_sequences", "pass_fraction",
-        "proportion_pass", "overall_pass",
+        "proportion_pass", "uniformity_meaningful", "overall_pass",
     )
     with path.open("w", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields)

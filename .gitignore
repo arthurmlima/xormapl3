@@ -14,3 +14,11 @@ software/testu01/native/*.o
 results/bitstreams/
 results/nist_sts/
 results/testu01/
+
+# Unified evaluation working data. Compact manifests/tables remain trackable;
+# archive complete raw campaigns as results/archives/*.tar.zst (Git LFS).
+results/vivado/campaigns/*/hdl/
+results/vivado/campaigns/*/raw/
+results/statistical/campaigns/*/bitstreams/
+results/statistical/campaigns/*/nist/
+results/statistical/campaigns/*/testu01/

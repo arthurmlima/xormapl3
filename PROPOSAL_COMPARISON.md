@@ -189,10 +189,10 @@ The non-monotonic LUT points are legal synthesis outcomes: logic factoring and
 the two-tap rank-repair widths change the optimized network. They should not be
 smoothed or replaced with an arithmetic LUT model.
 
-Detailed reports are under `results/proposals/vivado_synth/` and
-`results/proposals/vivado_route/`. Machine-readable summaries are
-`results/proposals/synthesis_resources.csv` and
-`results/proposals/k64_routed_resources.csv`.
+Detailed reports are under `results/vivado/proposals/vivado_synth/` and
+`results/vivado/proposals/vivado_route/`. Machine-readable summaries are
+`results/vivado/proposals/synthesis_resources.csv` and
+`results/vivado/proposals/k64_routed_resources.csv`.
 
 ## Selection guide
 
@@ -230,12 +230,12 @@ Run and collect the full synthesis matrix, then route and collect K=64:
 
 ```bash
 vivado/run_proposal_synthesis_parallel.sh 10 \
-  results/proposals/vivado_synth xc7z007sclg225-1
-vivado/collect_proposal_synthesis.sh results/proposals/vivado_synth \
-  results/proposals/synthesis_resources.csv
+  results/vivado/proposals/vivado_synth xc7z007sclg225-1
+vivado/collect_proposal_synthesis.sh results/vivado/proposals/vivado_synth \
+  results/vivado/proposals/synthesis_resources.csv
 
 vivado/run_proposal_k64_route_parallel.sh 10 \
-  results/proposals/vivado_route xc7z007sclg225-1
-vivado/collect_proposal_route.sh results/proposals/vivado_route \
-  results/proposals/k64_routed_resources.csv
+  results/vivado/proposals/vivado_route xc7z007sclg225-1
+vivado/collect_proposal_route.sh results/vivado/proposals/vivado_route \
+  results/vivado/proposals/k64_routed_resources.csv
 ```

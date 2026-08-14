@@ -10,8 +10,8 @@ k=$1
 vector_count=${2:-128}
 repo_root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 generator_dir="$repo_root/Matlab/proposal_generators"
-vector_root="$repo_root/results/proposals/vectors"
-sim_root="$repo_root/results/proposals/sim"
+vector_root="$repo_root/results/vivado/proposals/vectors"
+sim_root="$repo_root/results/vivado/proposals/sim"
 modes=(baseline ranked_linear shear chi3 chi nl_antidiag nlmap filter nlctr)
 
 matlab -batch "addpath('$generator_dir'); generate_reference_vectors($k,$vector_count,'$vector_root');"

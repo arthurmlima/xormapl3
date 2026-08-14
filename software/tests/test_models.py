@@ -18,7 +18,7 @@ from xormap_streams.stream import (
 
 class ReferenceVectorTests(unittest.TestCase):
     def test_all_k64_hardware_vectors(self) -> None:
-        vectors = REPOSITORY / "results" / "proposals" / "vectors"
+        vectors = REPOSITORY / "results" / "vivado" / "proposals" / "vectors"
         cases = 0
         for mode in MODES:
             path = vectors / f"k64_{mode}.vec"
