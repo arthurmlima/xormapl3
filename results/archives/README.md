@@ -53,6 +53,17 @@ The archive is routed through Git LFS by `.gitattributes`. The uncompressed
 working trees under `results/testu01/` are reproducible and intentionally
 ignored.
 
+For literal workspace preservation,
+`testu01-superseded-smallcrush-cohorts-2026-08-14.tar.zst` contains the two
+pre-hardening one-seed SmallCrush campaign directories excluded from the final
+screening archive. These historical results use an earlier driver and lack the
+final provenance fields, so they must not be mixed into the reported final
+findings. Verify the preservation archive from `results/archives/` with:
+
+```bash
+sha256sum -c testu01-superseded-smallcrush-cohorts-2026-08-14.tar.zst.sha256
+```
+
 `testu01-baseline-rabbit-alphabit-20-seeds-2026-08-14.tar.zst` contains the
 baseline-only Rabbit and Alphabit replication: seven widths, 20 distinct
 derived seeds per width, 280 completed jobs, and 7,840 reported statistics.
