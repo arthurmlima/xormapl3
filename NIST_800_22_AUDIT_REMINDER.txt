@@ -1,0 +1,165 @@
+NIST SP 800-22 EXECUTION AUDIT REMINDER
+=======================================
+
+Verdict
+-------
+
+The campaign is useful and largely sound as a legacy SP 800-22 statistical screening experiment, but it is not fully compliant with the publication, and several conclusions are too strong.
+
+The existing streams and most results remain valuable. However, I would not publish statements such as “K passed NIST,” “this seed passed,” “seed dependence was demonstrated,” or “the FPGA passed NIST” until the issues below are corrected.
+
+This audit was based exclusively on official NIST publications, software, source code, and current NIST status pages—not on the article.
+
+Current official status
+-----------------------
+
+As of 14 August 2026:
+
+- The latest final publication is still NIST SP 800-22 Rev. 1a, published in April 2010:
+  https://csrc.nist.gov/pubs/sp/800/22/r1/upd1/final
+- The latest official software remains STS 2.1.2, updated on 9 July 2014. The source archive used locally has the correct official SHA-256 and includes NIST’s corrected non-overlapping and overlapping-template tests:
+  https://csrc.nist.gov/projects/random-bit-generation/documentation-and-software
+- No Rev. 2 or public Rev. 2 draft was found in NIST’s current publication catalogue:
+  https://csrc.nist.gov/projects/random-bit-generation/publications
+- In 2022, NIST decided to revise SP 800-22 and explicitly stated that the revision would reject using it to assess cryptographic RNGs. NIST also identified problems involving two-level testing, test independence, and the software:
+  https://www.nist.gov/news-events/news/2022/04/decision-revise-nist-sp-800-22-rev-1a
+
+The detailed methodology below comes from Sections 1.1.6, 2, and 4 of the official SP 800-22 Rev. 1a PDF:
+https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-22r1a.pdf
+
+What was done correctly
+-----------------------
+
+The core experimental setup is defensible:
+
+- 100 distinct sequences per configuration.
+- 1,000,000 bits per sequence.
+- Significance level alpha = 0.01.
+- All 15 tests executed.
+- Both second-level measurements recorded:
+  - proportion of passing sequences;
+  - uniformity of the first-level p-values.
+- Uniformity threshold p_T >= 0.0001.
+- Fresh seed cohorts used when initial cohorts produced flags.
+- Packed binary data is read MSB-first, matching the official STS reader.
+- SHAKE256-derived, domain-separated, nonzero seeds provide a reproducible exploratory sample.
+
+NIST says the sample count should be on the order of alpha^-1. Therefore, 100 sequences at alpha = 0.01 is a reasonable minimum, and it exceeds the minimum 55 required for meaningful second-level uniformity—except for some Random Excursions results discussed below.
+
+All selected test parameters satisfy the documented constraints at n = 1,000,000, except Block Frequency.
+
+Problems that materially affect the results
+-------------------------------------------
+
+1. Block Frequency used an inappropriate parameter
+
+The campaign used:
+
+    M = 128
+    N = floor(1,000,000 / 128) = 7812
+
+Section 2.2.7 requires:
+
+    M >= 20
+    M > 0.01n
+    N < 100
+
+Therefore, at n = 1,000,000, M must exceed 10,000. A suitable value is, for example:
+
+    M = 20,000
+    N = 50
+
+The official program’s default M = 128 conflicts with the publication’s recommendation. NIST’s software page recommends defaults specifically for reproducing Appendix B, not as universal parameters.
+
+The local validator also has this condition reversed: it treats N >= 100 as desirable, whereas NIST specifies N < 100. That explains why the campaign emitted no warning.
+
+Consequently, all current Block Frequency results should be rerun with a compliant M. The other fourteen tests do not need to be discarded because of this.
+
+2. Random Excursions aggregation is not fully valid
+
+For chi K=160, only 53 of the 100 sequences were eligible for the Random Excursions tests. NIST requires at least 55 sequences for meaningful second-level uniformity.
+
+Nevertheless, all 26 excursion rows were classified as evaluated and passing. They should instead be labelled insufficient or unevaluated.
+
+There is also a discrepancy inside official STS 2.1.2:
+
+- The publication calculates the expected histogram count as the real number s/10.
+- The official C source uses integer division, sampleSize/10.
+
+In the 77-configuration matrix, this numerically affects 1,715 of 2,002 excursion report rows. Recomputing the saved histograms using the publication’s formula changes two classifications:
+
+- chi3 K=160, Random Excursions subtest 3: 0.000082 -> 0.000614, therefore fail becomes pass.
+- nlmap K=192, Excursions Variant subtest 3: 0.000097 -> 0.001261, therefore fail becomes pass.
+
+In the baseline retest, 598 of 624 excursion rows have non-multiple-of-ten eligibility counts, although none crosses the 0.0001 boundary after correction.
+
+The best practice is to preserve the original STS 2.1.2 output for reproducibility and also publish a document-faithful recomputation using real s/10.
+
+3. “All 188 rows clean” is not an official NIST pass rule
+
+NIST evaluates each statistical-test row using proportion and uniformity. It does not define a global rule saying that all 188 report rows must pass before a generator or configuration “passes NIST.”
+
+The tests and their subtests are also correlated.
+
+Therefore:
+
+- “K=64 passed NIST” is not an appropriate statement.
+- “All 100 seeds passed NIST” is incorrect.
+- Counting the number of clean configurations is a study-defined, conservative statistic, not a NIST classification.
+- Selecting the “best method” solely by the lowest number of failed rows among 77 configurations has multiple-comparison and winner-selection bias.
+
+A defensible statement is:
+
+    This 100-sequence cohort produced no flagged STS 2.1.2 report rows under the selected parameters.
+
+4. The retest does not demonstrate seed dependence
+
+The retest produced 13 flagged rows among 24 cohorts, and 14 of 24 cohorts were completely clean under the study-defined rule.
+
+This is almost exactly what ordinary Type-I statistical variation predicts:
+
+- With the official STS rounding rule, a row fails proportion when at least 5 of 100 sequences have p < 0.01.
+- Under an ideal generator, that probability is approximately 0.003432 per row.
+- Across the 24 cohorts’ 162 non-excursion rows, the expected number of proportion flags is approximately 13.34.
+- The observed total was 13, all proportion flags.
+- The expected number of completely clean cohorts under an illustrative independence calculation is approximately 13.8 of 24; the observed number was 14.
+
+Likewise, the observed first-level rejection rate was 4,404/427,072 = 1.031%, very close to the nominal 1%.
+
+Thus the result demonstrates expected cohort-to-cohort variability, not that certain seeds are intrinsically good or bad. Retesting only the initially failing K values also introduces selection/regression-to-the-mean bias.
+
+To investigate genuine seed dependence, every K and method should receive the same predeclared cohorts, preferably with multiple disjoint windows per seed, paired analysis across methods, multiplicity control, and a held-out confirmation cohort.
+
+5. This evaluated the software model, not yet the FPGA implementation
+
+SP 800-22 does not care whether the input originated in software or hardware, so using a bit-exact software model is acceptable for screening the mathematical generator.
+
+However:
+
+- Current HDL equivalence testing covers the K=64 vectors.
+- The billion-bit campaigns were generated by the software model.
+- They were not captured from RTL simulation or a physical FPGA.
+
+Therefore, the current evidence supports the algorithm/software model—not every FPGA realization. Before making an FPGA claim, the software stream should be cross-validated against HDL at every K, mode, and counter width, followed by representative physical FPGA captures.
+
+Full-bus MSB-first serialization tests only that particular flattening. Because the hardware is parallel, lane-over-time streams, slices, delayed windows, decimation choices, and the actual deployed word order should also be tested.
+
+Finally, zero was deliberately excluded from the random seed cohorts. For the linear baseline, the all-zero state remains permanently zero. If the hardware interface permits zero, it must either be formally rejected/remapped or reported separately as a known failing corner case.
+
+Final conclusion
+----------------
+
+Keep the campaign as exploratory statistical characterization, but regard the previous global pass counts, seed-dependence claim, and “best method” ranking as provisional.
+
+Before publication, the minimum corrections are:
+
+1. Rerun Block Frequency with a compliant value such as M = 20,000.
+2. Enforce at least 55 excursion-eligible sequences—preferably 100 or more.
+3. Recompute excursion uniformity using real s/10, while retaining official 2.1.2 results for comparison.
+4. Report results per test row, not as “passed NIST.”
+5. Retest every K with equal, predeclared cohorts.
+6. Validate every hardware configuration against HDL/device output.
+7. Add an Appendix-B known-answer regression for the STS wrapper.
+
+For cryptographic validation, SP 800-22 is insufficient. NIST’s current validation basis is the SP 800-90 series, covering DRBG mechanisms, entropy sources, and RBG constructions:
+https://csrc.nist.gov/projects/random-bit-generation

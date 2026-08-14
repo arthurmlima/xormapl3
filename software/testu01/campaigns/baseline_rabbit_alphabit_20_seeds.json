@@ -1,0 +1,14 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "baseline-rabbit-alphabit-20-seeds",
+  "generator_spec": "../../xormap_streams/campaigns/baseline_testu01_20_seeds.json",
+  "batteries": [
+    {"name": "rabbit", "bits": 33554432},
+    {"name": "alphabit", "bits": 33554432, "r": 0, "s": 32}
+  ],
+  "seed_master": "xormap-testu01-hardware-matrix-v1",
+  "seed_indices": [
+    0, 1, 2, 3, 4, 5, 6, 7, 8, 9,
+    10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+  ]
+}

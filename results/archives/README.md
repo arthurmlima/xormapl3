@@ -35,3 +35,42 @@ The 24 ordered retest bitstream bundles are separate Git LFS objects under
 Their manifests retain every seed, bundle offset, stream hash, and bundle
 hash. Compact per-width, per-cohort, and per-seed findings are tracked directly
 under `results/baseline_seed_dependence/`.
+
+`testu01-screening-2026-08-14.tar.zst` contains the 12 final-provenance
+TestU01 campaign trees used by `TESTU01_EVALUATION.md`: 3,004 completed jobs,
+68,854 reported statistics, and every raw TestU01 log, exact generator
+configuration, campaign manifest, seed, and aggregate table. It excludes two
+superseded pre-hardening one-seed campaign directories. Verify and inspect it
+with:
+
+```bash
+cd results/archives
+sha256sum -c testu01-screening-2026-08-14.tar.zst.sha256
+tar --zstd -tf testu01-screening-2026-08-14.tar.zst
+```
+
+The archive is routed through Git LFS by `.gitattributes`. The uncompressed
+working trees under `results/testu01/` are reproducible and intentionally
+ignored.
+
+`testu01-baseline-rabbit-alphabit-20-seeds-2026-08-14.tar.zst` contains the
+baseline-only Rabbit and Alphabit replication: seven widths, 20 distinct
+derived seeds per width, 280 completed jobs, and 7,840 reported statistics.
+It includes every raw report, generator configuration, exact seed, p-value,
+campaign manifest, and aggregate table. Verify it from `results/archives/`
+with:
+
+```bash
+sha256sum -c testu01-baseline-rabbit-alphabit-20-seeds-2026-08-14.tar.zst.sha256
+```
+
+That 20-seed checkpoint is superseded by
+`testu01-baseline-rabbit-alphabit-100-seeds-2026-08-14.tar.zst`. The expanded
+archive contains seven widths, 100 distinct derived seeds per width, 1,400
+completed Rabbit/Alphabit jobs, and 39,200 reported statistics. It includes
+all raw reports, exact seeds and generator configurations, p-values, campaign
+provenance, and aggregate tables. Verify it from `results/archives/` with:
+
+```bash
+sha256sum -c testu01-baseline-rabbit-alphabit-100-seeds-2026-08-14.tar.zst.sha256
+```

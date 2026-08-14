@@ -1,0 +1,15 @@
+{
+  "name": "baseline-testu01-100-seeds",
+  "sequence_bits": 1000000,
+  "modes": ["baseline"],
+  "widths": [64, 96, 128, 160, 192, 224, 256],
+  "serializations": [
+    {"word_order": "msb", "selection": "all"}
+  ],
+  "burn_in_cycles": [0],
+  "seeds": {
+    "master": "xormap-testu01-hardware-matrix-v1",
+    "explicit": [],
+    "random_count": 100
+  }
+}

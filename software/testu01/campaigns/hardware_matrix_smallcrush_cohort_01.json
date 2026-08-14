@@ -1,0 +1,8 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "hardware-matrix-smallcrush-cohort-01",
+  "generator_spec": "../../xormap_streams/campaigns/hardware_matrix.json",
+  "batteries": ["smallcrush"],
+  "seed_master": "xormap-testu01-hardware-matrix-v1",
+  "seed_indices": [0]
+}

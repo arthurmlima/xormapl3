@@ -5,6 +5,12 @@ __pycache__/
 software/nist_sts/vendor/assess
 software/nist_sts/vendor/obj/
 
+# Reproducible local TestU01 source, libraries, and native executable.
+software/testu01/.build/
+software/testu01/native/xormap_testu01
+software/testu01/native/*.o
+
 # Generated bitstreams and statistical campaign output.
 results/bitstreams/
 results/nist_sts/
+results/testu01/

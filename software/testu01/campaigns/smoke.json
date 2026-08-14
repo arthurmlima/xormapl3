@@ -1,0 +1,13 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "testu01-smoke",
+  "generator_spec": "../../xormap_streams/campaigns/smoke.json",
+  "batteries": [
+    "smallcrush",
+    {"name": "rabbit", "bits": 1048576},
+    {"name": "alphabit", "bits": 1048576, "r": 0, "s": 32},
+    {"name": "blockalphabit", "bits": 1048576, "r": 0, "s": 32}
+  ],
+  "seed_master": "xormap-testu01-smoke-v1",
+  "seed_indices": [0]
+}

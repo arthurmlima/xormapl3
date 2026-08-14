@@ -1,0 +1,8 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "hardware-matrix-crush",
+  "generator_spec": "../../xormap_streams/campaigns/hardware_matrix.json",
+  "batteries": ["crush"],
+  "seed_master": "xormap-testu01-hardware-matrix-v1",
+  "seed_indices": [0, 1]
+}

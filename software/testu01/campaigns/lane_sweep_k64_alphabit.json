@@ -1,0 +1,10 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "lane-sweep-k64-alphabit",
+  "generator_spec": "../../xormap_streams/campaigns/lane_sweep_k64.json",
+  "batteries": [
+    {"name": "alphabit", "bits": 1048576, "r": 0, "s": 32}
+  ],
+  "seed_master": "xormap-testu01-lane-sweep-k64-v1",
+  "seed_indices": [0]
+}

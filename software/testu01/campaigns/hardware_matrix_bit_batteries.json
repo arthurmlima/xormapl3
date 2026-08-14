@@ -1,0 +1,12 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "hardware-matrix-bit-batteries",
+  "generator_spec": "../../xormap_streams/campaigns/hardware_matrix.json",
+  "batteries": [
+    {"name": "rabbit", "bits": 33554432},
+    {"name": "alphabit", "bits": 33554432, "r": 0, "s": 32},
+    {"name": "blockalphabit", "bits": 33554432, "r": 0, "s": 32}
+  ],
+  "seed_master": "xormap-testu01-hardware-matrix-v1",
+  "seed_indices": [0, 1]
+}

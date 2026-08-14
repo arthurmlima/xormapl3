@@ -1,0 +1,10 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "hardware-matrix-alphabit-r8-s8",
+  "generator_spec": "../../../xormap_streams/campaigns/hardware_matrix.json",
+  "batteries": [
+    {"name": "alphabit", "bits": 1048576, "r": 8, "s": 8}
+  ],
+  "seed_master": "xormap-testu01-bit-windows-v1",
+  "seed_indices": [0]
+}

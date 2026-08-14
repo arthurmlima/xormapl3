@@ -1,0 +1,16 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "hardware-matrix-smallcrush-corner-seeds",
+  "generator_spec": "../../xormap_streams/campaigns/hardware_matrix.json",
+  "batteries": ["smallcrush"],
+  "explicit_seeds": [
+    "zero",
+    "one",
+    "all-ones",
+    "alternating-a",
+    "alternating-5",
+    "onehot:1",
+    "onehot:31",
+    "onehot:63"
+  ]
+}

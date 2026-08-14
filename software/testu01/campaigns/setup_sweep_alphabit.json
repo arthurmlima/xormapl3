@@ -1,0 +1,10 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "setup-sweep-alphabit",
+  "generator_spec": "../../xormap_streams/campaigns/setup_sweep.json",
+  "batteries": [
+    {"name": "alphabit", "bits": 1048576, "r": 0, "s": 32}
+  ],
+  "seed_master": "xormap-testu01-setup-sweep-v1",
+  "seed_indices": [0]
+}

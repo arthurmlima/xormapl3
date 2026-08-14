@@ -1,0 +1,10 @@
+{
+  "schema": "xormap-testu01-campaign-v1",
+  "name": "nlctr-low-width-blockalphabit-followup",
+  "generator_spec": "../../xormap_streams/campaigns/nlctr_low_width_testu01.json",
+  "batteries": [
+    {"name": "blockalphabit", "bits": 33554432, "r": 0, "s": 32}
+  ],
+  "seed_master": "xormap-testu01-hardware-matrix-v1",
+  "seed_indices": [2, 3, 4, 5, 6, 7, 8, 9]
+}
