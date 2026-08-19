@@ -6,6 +6,7 @@ import json
 import sys
 import tempfile
 import unittest
+from argparse import Namespace
 from pathlib import Path
 
 
@@ -21,6 +22,7 @@ SPEC.loader.exec_module(full)
 def configuration() -> full.EvaluationConfig:
     return full.EvaluationConfig(
         name="unit-evaluation",
+        modes=full.MODES,
         cohorts=5,
         nist_sequences_per_cohort=100,
         nist_sequence_bits=1_000_000,
@@ -36,6 +38,49 @@ def configuration() -> full.EvaluationConfig:
 
 
 class CompleteEvaluationTests(unittest.TestCase):
+    def test_new_named_campaigns_get_distinct_automatic_seed_masters(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            repository = Path(directory)
+            first_paths = full.EvaluationPaths(repository, "campaign-a")
+            second_paths = full.EvaluationPaths(repository, "campaign-b")
+            first = full._resolve_seed_master(
+                Namespace(command="run", seed_master=None, name="campaign-a"),
+                first_paths,
+            )
+            second = full._resolve_seed_master(
+                Namespace(command="run", seed_master=None, name="campaign-b"),
+                second_paths,
+            )
+        self.assertNotEqual(first, second)
+        self.assertIn(":campaign-a:", first)
+        self.assertIn(":campaign-b:", second)
+
+    def test_resume_reuses_stored_automatic_seed_master(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            paths = full.EvaluationPaths(Path(directory), "campaign-a")
+            paths.inputs.mkdir(parents=True)
+            (paths.inputs / "evaluation_config.json").write_text(json.dumps({
+                "seed_master": "stored-master",
+            }))
+            resolved = full._resolve_seed_master(
+                Namespace(command="run", seed_master=None, name="campaign-a"),
+                paths,
+            )
+        self.assertEqual(resolved, "stored-master")
+
+    def test_explicit_seed_master_overrides_automatic_selection(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            paths = full.EvaluationPaths(Path(directory), "campaign-a")
+            resolved = full._resolve_seed_master(
+                Namespace(
+                    command="run",
+                    seed_master="deliberately-reproducible",
+                    name="campaign-a",
+                ),
+                paths,
+            )
+        self.assertEqual(resolved, "deliberately-reproducible")
+
     def test_plan_has_complete_matrix_and_five_valid_nist_cohorts(self) -> None:
         config = configuration()
         config.validate()
@@ -50,6 +95,30 @@ class CompleteEvaluationTests(unittest.TestCase):
         self.assertEqual(cohort["seeds"]["random_start_index"], 300)
         self.assertEqual(cohort["seeds"]["random_count"], 100)
         self.assertEqual(len(full.expand_spec(cohort)), 77)
+
+    def test_chi3_only_plan_and_campaign_inputs(self) -> None:
+        base = configuration()
+        config = full.EvaluationConfig(**{**full.asdict(base), "modes": ("chi3",)})
+        config.validate()
+        plan = full.campaign_plan(config)
+        self.assertEqual(plan["modes"], ["chi3"])
+        self.assertEqual(plan["configuration_count"], 7)
+        self.assertEqual(plan["nist_processes"], 35)
+        self.assertEqual(plan["nist_independent_sequences"], 3_500)
+        self.assertEqual(plan["testu01_jobs"], 70)
+
+        cohort = full._nist_spec(config, 0)
+        self.assertEqual(cohort["modes"], ["chi3"])
+        self.assertEqual(len(full.expand_spec(cohort)), 7)
+
+        generator, campaign = full._testu01_specs(config)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "testu01_generator.json").write_text(json.dumps(generator))
+            (root / "testu01_campaign.json").write_text(json.dumps(campaign))
+            testu01_plan = full.plan_testu01_campaign(root / "testu01_campaign.json")
+        self.assertEqual(testu01_plan["configuration_count"], 7)
+        self.assertEqual(testu01_plan["job_count"], 70)
 
     def test_dynamic_testu01_campaign_expands_to_rabbit_and_alphabit(self) -> None:
         config = configuration()

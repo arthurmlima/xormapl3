@@ -40,6 +40,13 @@ The full run is resumable. Completed jobs with matching provenance are reused.
 Use a new `--name` for a distinct experiment. `--force` is intentionally
 required before replacing stale or incomplete campaign data.
 
+Every new named campaign receives a fresh, system-random 256-bit seed master.
+The actual master is saved in `inputs/evaluation_config.json`, so resuming the
+same campaign name reproduces and reuses its seeds. Consequently, two new
+campaign names do not silently start from the same initial states. Supply
+`--seed-master <text>` only when deliberately reproducing the same seed set
+across campaigns.
+
 The default campaign uses all 24 logical CPUs. Hardware work runs three Vivado
 processes concurrently with eight threads assigned to each process. NIST and
 TestU01 parallelize independent complete jobs across 24 worker processes.
@@ -49,6 +56,10 @@ Useful examples:
 ```bash
 # Ten NIST cohorts (1,000 seeded sequences/configuration) and ten TestU01 streams.
 software/run_complete_evaluation.sh run --name complete-10-cohorts --cohorts 10
+
+# Chi3 only: software-generated statistical streams and tests, with no hardware stage.
+software/run_complete_evaluation.sh run --name chi3-10-cohorts --modes chi3 \
+  --cohorts 10 --stages bitstreams,nist,testu01,report
 
 # Run stages separately while keeping one campaign name.
 software/run_complete_evaluation.sh run --name experiment-a --stages hardware
@@ -118,6 +129,28 @@ Outputs are organized under:
 ```text
 results/statistical/campaigns/<name>/
 ```
+
+After NIST finishes, compile the per-configuration
+`finalAnalysisReport.txt` files into one K-comparison table per cohort:
+
+```bash
+python3 software/compile_nist_cohort_tables.py \
+  results/statistical/campaigns/chi3-10-cohorts/nist --mode chi3
+```
+
+The script writes Markdown, CSV, and LaTeX versions under the NIST result
+directory's `cohort_tables/` subdirectory. It requires every K result in every
+cohort by default; `--allow-incomplete` writes only currently complete cohorts.
+NIST cells are colored red and suffixed with `*` only when the corresponding
+test category contains a starred row in `finalAnalysisReport.txt`; a low pass
+percentage alone is not marked as a failure. Rabbit and Alphabit tables are
+included automatically when the campaign's TestU01 `summary.csv` is present,
+with cells reported as ordinary p-values/statistics (for example, `17/17` and
+`39/39`).
+
+The complete evaluation's `report` stage invokes this compiler automatically;
+the standalone command is available for regenerating tables without rerunning
+the statistical batteries.
 
 The principal tables are:
 

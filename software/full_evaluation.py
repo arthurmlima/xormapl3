@@ -11,6 +11,7 @@ import json
 import math
 import os
 import re
+import secrets
 import shutil
 import subprocess
 import sys
@@ -22,6 +23,7 @@ from typing import Any, Iterable
 
 
 REPOSITORY = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPOSITORY / "software"))
 sys.path.insert(0, str(REPOSITORY / "software" / "xormap_streams"))
 sys.path.insert(0, str(REPOSITORY / "software" / "nist_sts"))
 sys.path.insert(0, str(REPOSITORY / "software" / "testu01"))
@@ -41,6 +43,9 @@ from xormap_testu01.runner import (  # noqa: E402
     default_driver,
     plan_campaign as plan_testu01_campaign,
     run_campaign as run_testu01_campaign,
+)
+from compile_nist_cohort_tables import (  # noqa: E402
+    compile_tables as compile_nist_cohort_tables,
 )
 
 
@@ -88,6 +93,7 @@ HARDWARE_COLUMNS = (
 @dataclass(frozen=True)
 class EvaluationConfig:
     name: str
+    modes: tuple[str, ...]
     cohorts: int
     nist_sequences_per_cohort: int
     nist_sequence_bits: int
@@ -103,6 +109,15 @@ class EvaluationConfig:
     def validate(self) -> None:
         if not SAFE_NAME.fullmatch(self.name):
             raise ValueError("campaign name must contain lowercase letters, digits, or '-' only")
+        if not self.modes:
+            raise ValueError("modes must contain at least one generator mode")
+        unknown_modes = set(self.modes) - set(MODES)
+        if unknown_modes:
+            raise ValueError(f"unknown generator modes: {sorted(unknown_modes)}")
+        if len(set(self.modes)) != len(self.modes):
+            raise ValueError("modes must not contain duplicates")
+        if not isinstance(self.seed_master, str) or not self.seed_master:
+            raise ValueError("seed_master must be a non-empty string")
         for label, value in (
             ("cohorts", self.cohorts),
             ("nist_sequences_per_cohort", self.nist_sequences_per_cohort),
@@ -168,6 +183,41 @@ class EvaluationPaths:
         return self.statistical / "COMPREHENSIVE_REPORT.md"
 
 
+def _stored_seed_master(paths: EvaluationPaths) -> str | None:
+    config_path = paths.inputs / "evaluation_config.json"
+    if not config_path.is_file():
+        return None
+    document = json.loads(config_path.read_text())
+    seed_master = document.get("seed_master")
+    if not isinstance(seed_master, str) or not seed_master:
+        raise RuntimeError(f"stored campaign has no valid seed_master: {config_path}")
+    return seed_master
+
+
+def _resolve_seed_master(
+    args: argparse.Namespace, paths: EvaluationPaths
+) -> str:
+    if args.seed_master is not None:
+        return args.seed_master
+
+    stored = _stored_seed_master(paths)
+    if stored is not None:
+        return stored
+
+    if args.command == "report":
+        raise FileNotFoundError(
+            f"cannot recover seed master; campaign configuration is missing: "
+            f"{paths.inputs / 'evaluation_config.json'}"
+        )
+    if args.command == "plan":
+        return "xormap-complete-evaluation-plan-only"
+
+    return (
+        f"xormap-complete-evaluation-v2:{args.name}:"
+        f"{secrets.token_hex(32)}"
+    )
+
+
 def _now() -> str:
     return datetime.now(timezone.utc).isoformat()
 
@@ -219,7 +269,7 @@ def _base_generator_spec(config: EvaluationConfig, name: str) -> dict[str, Any]:
     return {
         "name": name,
         "sequence_bits": config.nist_sequence_bits,
-        "modes": list(MODES),
+        "modes": list(config.modes),
         "widths": list(WIDTHS),
         "nlctr_counter_widths": list(COUNTER_WIDTHS),
         "serializations": [{"word_order": "msb", "selection": "all"}],
@@ -298,14 +348,13 @@ def campaign_plan(config: EvaluationConfig) -> dict[str, Any]:
         "random_count": config.nist_sequences_per_cohort,
     }
     configuration_count = len(expand_spec(matrix_spec))
-    if configuration_count != 77:
-        raise RuntimeError(f"complete matrix expanded to {configuration_count}, expected 77")
     nist_streams = (
         configuration_count * config.cohorts * config.nist_sequences_per_cohort
     )
     return {
         "schema": SCHEMA,
         "campaign": config.name,
+        "modes": list(config.modes),
         "logical_cpus": os.cpu_count(),
         "configuration_count": configuration_count,
         "hardware_flows": configuration_count,
@@ -345,7 +394,21 @@ def generate_hardware_sources(config: EvaluationConfig, paths: EvaluationPaths) 
     document = json.loads(manifest.read_text())
     if document.get("configuration_count") != 77:
         raise RuntimeError("hardware manifest does not contain all 77 configurations")
-    return manifest
+    selected = [
+        entry for entry in document["configurations"]
+        if entry["mode"] in config.modes
+    ]
+    selected_manifest = hdl_root / "selected_hardware_matrix_manifest.json"
+    _atomic_json(
+        selected_manifest,
+        {
+            **document,
+            "selected_modes": list(config.modes),
+            "configuration_count": len(selected),
+            "configurations": selected,
+        },
+    )
+    return selected_manifest
 
 
 def _hardware_complete(output: Path) -> bool:
@@ -508,6 +571,8 @@ def collect_hardware(config: EvaluationConfig, paths: EvaluationPaths) -> list[d
     manifest = json.loads(manifest_path.read_text())
     rows: list[dict[str, Any]] = []
     for entry in manifest["configurations"]:
+        if entry["mode"] not in config.modes:
+            continue
         output = paths.hardware / "raw" / entry["id"]
         mode, width, counter_width = _configuration_fields(entry["id"])
         row: dict[str, Any] = {
@@ -747,6 +812,33 @@ def run_testu01(
     return result
 
 
+def compile_cohort_tables(
+    config: EvaluationConfig,
+    paths: EvaluationPaths,
+) -> list[Path]:
+    methods: list[str] = []
+    for mode in config.modes:
+        if mode == "nlctr":
+            methods.extend(f"nlctr-{counter}" for counter in COUNTER_WIDTHS)
+        else:
+            methods.append(mode)
+    testu01_summary = (
+        paths.testu01 / f"{config.name}-rabbit-alphabit" / "summary.csv"
+    )
+    table_root = paths.nist / "cohort_tables"
+    outputs: list[Path] = []
+    for method in methods:
+        output = table_root if len(methods) == 1 else table_root / method
+        compile_nist_cohort_tables(
+            paths.nist,
+            output,
+            mode=method,
+            testu01_summary=(testu01_summary if testu01_summary.is_file() else None),
+        )
+        outputs.append(output)
+    return outputs
+
+
 def _nist_seed_metadata(
     paths: EvaluationPaths, config: EvaluationConfig
 ) -> dict[tuple[str, int], dict[str, Any]]:
@@ -940,7 +1032,7 @@ Generated by `software/run_complete_evaluation.sh` for campaign
 
 - FPGA: `{config.fpga_part}`
 - Vivado constraint and power-simulation period: `{config.period_ns}` ns
-- Architectures: {', '.join(MODES)}
+- Architectures: {', '.join(config.modes)}
 - K values: {', '.join(map(str, WIDTHS))}
 - NLCTR counter widths: {', '.join(map(str, COUNTER_WIDTHS))}
 - Independent NIST cohorts per configuration: {config.cohorts}
@@ -978,6 +1070,8 @@ because their batteries require substantially more data than a NIST bundle.
 All cohort/seed scores and best flags are in
 `{paths.statistical / 'statistical_cohort_scores.csv'}`. The compact table is
 `{paths.statistical / 'statistical_best_by_model_k.csv'}`.
+Per-cohort K-comparison tables for NIST, Rabbit, and Alphabit are under
+`{paths.nist / 'cohort_tables'}` in Markdown, CSV, and LaTeX formats.
 
 ## Interpretation limits
 
@@ -1005,6 +1099,20 @@ def _parse_stages(text: str) -> tuple[str, ...]:
     return stages
 
 
+def _parse_modes(text: str) -> tuple[str, ...]:
+    if text == "all":
+        return MODES
+    modes = tuple(value.strip() for value in text.split(",") if value.strip())
+    if not modes:
+        raise argparse.ArgumentTypeError("at least one generator mode is required")
+    unknown = set(modes) - set(MODES)
+    if unknown:
+        raise argparse.ArgumentTypeError(f"unknown generator modes: {sorted(unknown)}")
+    if len(set(modes)) != len(modes):
+        raise argparse.ArgumentTypeError("generator modes must not contain duplicates")
+    return modes
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Run the complete XORmap FPGA/NIST/TestU01 evaluation"
@@ -1013,11 +1121,24 @@ def build_parser() -> argparse.ArgumentParser:
     for command in ("plan", "run", "report"):
         item = commands.add_parser(command)
         item.add_argument("--name", default="complete-evaluation")
+        item.add_argument(
+            "--modes",
+            type=_parse_modes,
+            default=MODES,
+            help="comma-separated generator modes, or 'all' (default: all)",
+        )
         item.add_argument("--cohorts", type=int, default=5)
         item.add_argument("--nist-sequences-per-cohort", type=int, default=100)
         item.add_argument("--nist-sequence-bits", type=int, default=1_000_000)
         item.add_argument("--testu01-bits", type=int, default=1 << 25)
-        item.add_argument("--seed-master", default="xormap-complete-evaluation-v1")
+        item.add_argument(
+            "--seed-master",
+            default=None,
+            help=(
+                "explicit reproducibility seed; by default a fresh master is "
+                "generated for a new named campaign and reused when it is resumed"
+            ),
+        )
         item.add_argument("--workers", type=int, default=os.cpu_count() or 1)
         item.add_argument("--hardware-jobs", type=int, default=3)
         item.add_argument("--vivado-threads", type=int, default=8)
@@ -1030,14 +1151,15 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-def _config(args: argparse.Namespace) -> EvaluationConfig:
+def _config(args: argparse.Namespace, seed_master: str) -> EvaluationConfig:
     config = EvaluationConfig(
         name=args.name,
+        modes=args.modes,
         cohorts=args.cohorts,
         nist_sequences_per_cohort=args.nist_sequences_per_cohort,
         nist_sequence_bits=args.nist_sequence_bits,
         testu01_bits=args.testu01_bits,
-        seed_master=args.seed_master,
+        seed_master=seed_master,
         workers=args.workers,
         hardware_jobs=args.hardware_jobs,
         vivado_threads=args.vivado_threads,
@@ -1051,8 +1173,8 @@ def _config(args: argparse.Namespace) -> EvaluationConfig:
 
 def main() -> int:
     args = build_parser().parse_args()
-    config = _config(args)
-    paths = EvaluationPaths(REPOSITORY, config.name)
+    paths = EvaluationPaths(REPOSITORY, args.name)
+    config = _config(args, _resolve_seed_master(args, paths))
     plan = campaign_plan(config)
     if args.command == "plan":
         print(json.dumps(plan, indent=2, sort_keys=True))
@@ -1061,6 +1183,7 @@ def main() -> int:
         hardware_rows = collect_hardware(config, paths)
         cohort_rows, best_rows = collect_statistical(config, paths)
         write_report(config, paths, hardware_rows, cohort_rows, best_rows)
+        compile_cohort_tables(config, paths)
         print(paths.report)
         return 0
 
@@ -1099,6 +1222,7 @@ def main() -> int:
         hardware_rows = collect_hardware(config, paths)
         cohort_rows, best_rows = collect_statistical(config, paths)
         write_report(config, paths, hardware_rows, cohort_rows, best_rows)
+        compile_cohort_tables(config, paths)
         stage_status["report"] = "complete"
     run_manifest = {
         "schema": SCHEMA,
